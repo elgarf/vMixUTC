@@ -63,7 +63,7 @@ namespace vMixUTCStreamDeck
                 }
 
                 //Thread.Sleep(5000);
-                Task.Run(() =>
+                _ = Task.Run(() =>
                 {
                     device = new vMixStreamDeckLibrary.StreamDeckAPI();
                     device.EventReceived += Device_EventReceived;

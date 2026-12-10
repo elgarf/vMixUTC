@@ -23,7 +23,14 @@ namespace vMixController.Converters
         public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
         {
             var val = (string)value;
-            var ts = val.Split('@');
+            // Guard against a null binding source; the sibling ListItemTagConverter already
+            // handles this (Helpers.EscapeAt returns "" for null).
+            if (val == null)
+                return new Thickness();
+            // Use the same separator as the sibling ListItemTag converters ('~', Helpers.EscapeSymbol)
+            // instead of the hard-coded '@'. The tag data is delimited by '~', so '@' never matched
+            // and the thickness always fell back to the default (all-zero) margin.
+            var ts = val.Split(Helpers.EscapeSymbol[0]);
 
             if (ts.Length >= 2)
                 val = ts[1];

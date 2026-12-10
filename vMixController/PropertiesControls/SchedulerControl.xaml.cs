@@ -19,11 +19,22 @@ namespace vMixController.PropertiesControls
                 nameof(Events),
                 typeof(ObservableCollection<ScheduledEvent>),
                 typeof(SchedulerControl),
-                new PropertyMetadata(new ObservableCollection<ScheduledEvent>()));
+                new PropertyMetadata(null));
 
         public ObservableCollection<ScheduledEvent> Events
         {
-            get => (ObservableCollection<ScheduledEvent>)GetValue(EventsProperty);
+            get
+            {
+                var v = (ObservableCollection<ScheduledEvent>)GetValue(EventsProperty);
+                if (v == null)
+                {
+                    // Create a per-instance collection so multiple controls never share the
+                    // DP default instance. SetCurrentValue keeps any binding intact.
+                    v = new ObservableCollection<ScheduledEvent>();
+                    SetCurrentValue(EventsProperty, v);
+                }
+                return v;
+            }
             set => SetValue(EventsProperty, value);
         }
 

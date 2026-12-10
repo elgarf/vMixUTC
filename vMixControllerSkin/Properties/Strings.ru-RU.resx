@@ -370,6 +370,9 @@
   <data name="MainWindow.Tab.Layout" xml:space="preserve">
     <value>Холст</value>
   </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>vMix Universal Title Controller</value>
+  </data>
   <data name="MainWindow.Settings.WindowProperties" xml:space="preserve">
     <value>Свойства окна</value>
   </data>
@@ -518,6 +521,9 @@
   <data name="PropertyEditor.ExternalData.LoopData" xml:space="preserve">
     <value>Зациклить данные</value>
   </data>
+  <data name="PropertyEditor.ExternalData.SelectionSource" xml:space="preserve">
+    <value>Источник выбора (имя виджета списка)</value>
+  </data>
   <data name="PropertyEditor.Timer.SplitText" xml:space="preserve">
     <value>Разделить текст</value>
   </data>
@@ -535,6 +541,12 @@
   </data>
   <data name="PropertyEditor.Timer.RecoverOnSync.Help" xml:space="preserve">
     <value>Восстановить значение таймера из состояния vMix при синхронизации, может работать не со всеми строками форматирования</value>
+  </data>
+  <data name="PropertyEditor.Timer.DisplayZeroWhenStopped" xml:space="preserve">
+    <value>Показывать 00:00:00 при остановке</value>
+  </data>
+  <data name="PropertyEditor.Timer.DisplayZeroWhenStopped.Help" xml:space="preserve">
+    <value>Если выключено, таймер сохраняет текущее время после остановки</value>
   </data>
   <data name="PropertyEditor.Timer.Events" xml:space="preserve">
     <value>События</value>
@@ -583,6 +595,9 @@
   </data>
   <data name="Widget.Playlist.ToolTip.Next" xml:space="preserve">
     <value>Следующий</value>
+  </data>
+  <data name="Widget.CopyNameSuffix" xml:space="preserve">
+    <value>копия</value>
   </data>
   <data name="Widget.Button.ToolTip.PossibleLoopDetected" xml:space="preserve">
     <value>Возможный цикл обнаружен</value>
@@ -677,6 +692,9 @@
   <data name="ScriptEditor.Field.Index" xml:space="preserve">
     <value>Индекс</value>
   </data>
+  <data name="ScriptEditor.Field.Name" xml:space="preserve">
+    <value>Имя</value>
+  </data>
   <data name="ScriptEditor.Field.Duration" xml:space="preserve">
     <value>Продолжительность</value>
   </data>
@@ -751,6 +769,2511 @@
   </data>
   <data name="ScriptEditor.Help.CodeEditor.3" xml:space="preserve">
     <value>Начните с визуального конструктора, затем переключитесь на код.</value>
+  </data>
+  <data name="WidgetType.Label" xml:space="preserve">
+    <value>Метка</value>
+  </data>
+  <data name="WidgetType.External Data" xml:space="preserve">
+    <value>Внешние данные</value>
+  </data>
+  <data name="WidgetType.MIDI Device" xml:space="preserve">
+    <value>MIDI устройство</value>
+  </data>
+  <data name="WidgetType.List" xml:space="preserve">
+    <value>Список</value>
+  </data>
+  <data name="WidgetType.Container" xml:space="preserve">
+    <value>Контейнер</value>
+  </data>
+  <data name="WidgetType.Stream Deck Device" xml:space="preserve">
+    <value>Устройство Stream Deck</value>
+  </data>
+  <data name="WidgetType.TBar" xml:space="preserve">
+    <value>TBar</value>
+  </data>
+  <data name="WidgetType.Clock" xml:space="preserve">
+    <value>Часы</value>
+  </data>
+  <data name="WidgetType.Score" xml:space="preserve">
+    <value>Счёт</value>
+  </data>
+  <data name="WidgetType.Button" xml:space="preserve">
+    <value>Кнопка</value>
+  </data>
+  <data name="WidgetType.Playlist" xml:space="preserve">
+    <value>Плейлист</value>
+  </data>
+  <data name="WidgetType.Multi State" xml:space="preserve">
+    <value>Мультисостояние</value>
+  </data>
+  <data name="WidgetType.Region" xml:space="preserve">
+    <value>Область</value>
+  </data>
+  <data name="WidgetType.Timer" xml:space="preserve">
+    <value>Таймер</value>
+  </data>
+  <data name="WidgetType.Text Field" xml:space="preserve">
+    <value>Текстовое поле</value>
+  </data>
+  <data name="WidgetType.VariableViewer" xml:space="preserve">
+    <value>Просмотр переменных</value>
+  </data>
+  <data name="WidgetType.Volume" xml:space="preserve">
+    <value>Громкость</value>
+  </data>
+  <data name="WidgetColor.Gray" xml:space="preserve">
+    <value>Серый</value>
+  </data>
+  <data name="WidgetColor.Slate Gray" xml:space="preserve">
+    <value>Сланцево-серый</value>
+  </data>
+  <data name="WidgetColor.Blue" xml:space="preserve">
+    <value>Синий</value>
+  </data>
+  <data name="WidgetColor.Aqua" xml:space="preserve">
+    <value>Аква</value>
+  </data>
+  <data name="WidgetColor.Aquamarine" xml:space="preserve">
+    <value>Аквамарин</value>
+  </data>
+  <data name="WidgetColor.Fuchsia" xml:space="preserve">
+    <value>Фуксия</value>
+  </data>
+  <data name="WidgetColor.Purple" xml:space="preserve">
+    <value>Пурпурный</value>
+  </data>
+  <data name="WidgetColor.Orange" xml:space="preserve">
+    <value>Оранжевый</value>
+  </data>
+  <data name="WidgetColor.Green" xml:space="preserve">
+    <value>Зелёный</value>
+  </data>
+  <data name="WidgetColor.Emerald" xml:space="preserve">
+    <value>Изумрудный</value>
+  </data>
+  <data name="WidgetColor.Red" xml:space="preserve">
+    <value>Красный</value>
+  </data>
+  <data name="WidgetColor.Yellow" xml:space="preserve">
+    <value>Жёлтый</value>
+  </data>
+  <data name="WidgetColor.White" xml:space="preserve">
+    <value>Белый</value>
+  </data>
+  <data name="WidgetColor.Brown" xml:space="preserve">
+    <value>Коричневый</value>
+  </data>
+  <data name="WidgetColor.Rose" xml:space="preserve">
+    <value>Розовый</value>
+  </data>
+  <data name="WidgetColor.Indigo" xml:space="preserve">
+    <value>Индиго</value>
+  </data>
+  <data name="WidgetColor.Olive" xml:space="preserve">
+    <value>Оливковый</value>
+  </data>
+  <data name="WidgetColor.Dark Teal" xml:space="preserve">
+    <value>Тёмно-бирюзовый</value>
+  </data>
+  <data name="WidgetColor.Dark Taupe" xml:space="preserve">
+    <value>Тёмно-серо-коричневый</value>
+  </data>
+  <data name="WidgetColor.Dark Periwinkle" xml:space="preserve">
+    <value>Тёмный перванш</value>
+  </data>
+  <data name="Function.ActivatorRefresh" xml:space="preserve">
+    <value>Обновить все устройства активатора</value>
+  </data>
+  <data name="Function.ActiveInput" xml:space="preserve">
+    <value>Отправить в выход</value>
+  </data>
+  <data name="Function.AddInput" xml:space="preserve">
+    <value>Создать новый вход</value>
+  </data>
+  <data name="Function.AdjustCountdown" xml:space="preserve">
+    <value>Скорректировать отсчёт</value>
+  </data>
+  <data name="Function.API" xml:space="preserve">
+    <value>Вызов API</value>
+  </data>
+  <data name="Function.APIPOST" xml:space="preserve">
+    <value>Вызов API (POST)</value>
+  </data>
+  <data name="Function.Audio" xml:space="preserve">
+    <value>Переключить звук</value>
+  </data>
+  <data name="Function.AudioAuto" xml:space="preserve">
+    <value>Звук авто</value>
+  </data>
+  <data name="Function.AudioAutoOff" xml:space="preserve">
+    <value>Звук авто выкл</value>
+  </data>
+  <data name="Function.AudioAutoOn" xml:space="preserve">
+    <value>Звук авто вкл</value>
+  </data>
+  <data name="Function.AudioBus" xml:space="preserve">
+    <value>Шина звука</value>
+  </data>
+  <data name="Function.AudioBusOff" xml:space="preserve">
+    <value>Шина звука выкл</value>
+  </data>
+  <data name="Function.AudioBusOn" xml:space="preserve">
+    <value>Шина звука вкл</value>
+  </data>
+  <data name="Function.AudioChannelMatrixApplyPreset" xml:space="preserve">
+    <value>Применить пресет матрицы каналов</value>
+  </data>
+  <data name="Function.AudioMixerShowHide" xml:space="preserve">
+    <value>Показать/скрыть микшер</value>
+  </data>
+  <data name="Function.AudioOff" xml:space="preserve">
+    <value>Звук выкл</value>
+  </data>
+  <data name="Function.AudioOn" xml:space="preserve">
+    <value>Звук вкл</value>
+  </data>
+  <data name="Function.AudioPluginOff" xml:space="preserve">
+    <value>Плагин выкл</value>
+  </data>
+  <data name="Function.AudioPluginOn" xml:space="preserve">
+    <value>Плагин вкл</value>
+  </data>
+  <data name="Function.AudioPluginOnOff" xml:space="preserve">
+    <value>Переключить плагин</value>
+  </data>
+  <data name="Function.AudioPluginShow" xml:space="preserve">
+    <value>Показать редактор плагина</value>
+  </data>
+  <data name="Function.AutoPauseOff" xml:space="preserve">
+    <value>Автопауза выкл</value>
+  </data>
+  <data name="Function.AutoPauseOn" xml:space="preserve">
+    <value>Автопауза вкл</value>
+  </data>
+  <data name="Function.AutoPlayFirst" xml:space="preserve">
+    <value>Авто первый элемент</value>
+  </data>
+  <data name="Function.AutoPlayFirstOff" xml:space="preserve">
+    <value>Авто первый выкл</value>
+  </data>
+  <data name="Function.AutoPlayFirstOn" xml:space="preserve">
+    <value>Авто первый вкл</value>
+  </data>
+  <data name="Function.AutoPlayNext" xml:space="preserve">
+    <value>Авто следующий элемент</value>
+  </data>
+  <data name="Function.AutoPlayNextOff" xml:space="preserve">
+    <value>Авто следующий выкл</value>
+  </data>
+  <data name="Function.AutoPlayNextOn" xml:space="preserve">
+    <value>Авто следующий вкл</value>
+  </data>
+  <data name="Function.AutoPlayOff" xml:space="preserve">
+    <value>Автовоспроизведение выкл</value>
+  </data>
+  <data name="Function.AutoPlayOn" xml:space="preserve">
+    <value>Автовоспроизведение вкл</value>
+  </data>
+  <data name="Function.AutoRestartOff" xml:space="preserve">
+    <value>Автоперезапуск выкл</value>
+  </data>
+  <data name="Function.AutoRestartOn" xml:space="preserve">
+    <value>Автоперезапуск вкл</value>
+  </data>
+  <data name="Function.BrowserBack" xml:space="preserve">
+    <value>Браузер назад</value>
+  </data>
+  <data name="Function.BrowserForward" xml:space="preserve">
+    <value>Браузер вперёд</value>
+  </data>
+  <data name="Function.BrowserKeyboardDisabled" xml:space="preserve">
+    <value>Клавиатура браузера выкл</value>
+  </data>
+  <data name="Function.BrowserKeyboardEnabled" xml:space="preserve">
+    <value>Клавиатура браузера вкл</value>
+  </data>
+  <data name="Function.BrowserMouseDisabled" xml:space="preserve">
+    <value>Мышь браузера выкл</value>
+  </data>
+  <data name="Function.BrowserMouseEnabled" xml:space="preserve">
+    <value>Мышь браузера вкл</value>
+  </data>
+  <data name="Function.BrowserNavigate" xml:space="preserve">
+    <value>Браузер навигация</value>
+  </data>
+  <data name="Function.BrowserReload" xml:space="preserve">
+    <value>Браузер обновить</value>
+  </data>
+  <data name="Function.BusAAudio" xml:space="preserve">
+    <value>Шина A звук</value>
+  </data>
+  <data name="Function.BusAAudioOff" xml:space="preserve">
+    <value>Шина A звук выкл</value>
+  </data>
+  <data name="Function.BusAAudioOn" xml:space="preserve">
+    <value>Шина A звук вкл</value>
+  </data>
+  <data name="Function.BusAAudioPluginOff" xml:space="preserve">
+    <value>Шина A плагин выкл</value>
+  </data>
+  <data name="Function.BusAAudioPluginOn" xml:space="preserve">
+    <value>Шина A плагин вкл</value>
+  </data>
+  <data name="Function.BusAAudioPluginOnOff" xml:space="preserve">
+    <value>Шина A плагин перекл.</value>
+  </data>
+  <data name="Function.BusAAudioPluginShow" xml:space="preserve">
+    <value>Шина A плагин</value>
+  </data>
+  <data name="Function.BusBAudio" xml:space="preserve">
+    <value>Шина B звук</value>
+  </data>
+  <data name="Function.BusBAudioOff" xml:space="preserve">
+    <value>Шина B звук выкл</value>
+  </data>
+  <data name="Function.BusBAudioOn" xml:space="preserve">
+    <value>Шина B звук вкл</value>
+  </data>
+  <data name="Function.BusBAudioPluginOff" xml:space="preserve">
+    <value>Шина B плагин выкл</value>
+  </data>
+  <data name="Function.BusBAudioPluginOn" xml:space="preserve">
+    <value>Шина B плагин вкл</value>
+  </data>
+  <data name="Function.BusBAudioPluginOnOff" xml:space="preserve">
+    <value>Шина B плагин перекл.</value>
+  </data>
+  <data name="Function.BusBAudioPluginShow" xml:space="preserve">
+    <value>Шина B плагин</value>
+  </data>
+  <data name="Function.BusXAudio" xml:space="preserve">
+    <value>Шина X звук</value>
+  </data>
+  <data name="Function.BusXAudioOff" xml:space="preserve">
+    <value>Шина X звук выкл</value>
+  </data>
+  <data name="Function.BusXAudioOn" xml:space="preserve">
+    <value>Шина X звук вкл</value>
+  </data>
+  <data name="Function.BusXAudioPluginOff" xml:space="preserve">
+    <value>Шина X плагин выкл</value>
+  </data>
+  <data name="Function.BusXAudioPluginOn" xml:space="preserve">
+    <value>Шина X плагин вкл</value>
+  </data>
+  <data name="Function.BusXAudioPluginOnOff" xml:space="preserve">
+    <value>Шина X плагин перекл.</value>
+  </data>
+  <data name="Function.BusXAudioPluginShow" xml:space="preserve">
+    <value>Шина X плагин</value>
+  </data>
+  <data name="Function.BusXSendToMaster" xml:space="preserve">
+    <value>Шина X в мастер</value>
+  </data>
+  <data name="Function.BusXSendToMasterOff" xml:space="preserve">
+    <value>Шина X в мастер выкл</value>
+  </data>
+  <data name="Function.BusXSendToMasterOn" xml:space="preserve">
+    <value>Шина X в мастер вкл</value>
+  </data>
+  <data name="Function.BusXSolo" xml:space="preserve">
+    <value>Шина X соло</value>
+  </data>
+  <data name="Function.BusXSoloOff" xml:space="preserve">
+    <value>Шина X соло выкл</value>
+  </data>
+  <data name="Function.BusXSoloOn" xml:space="preserve">
+    <value>Шина X соло вкл</value>
+  </data>
+  <data name="Function.CallManagerShowHide" xml:space="preserve">
+    <value>Показать/скрыть менеджер вызовов</value>
+  </data>
+  <data name="Function.ChangeCountdown" xml:space="preserve">
+    <value>Изменить отсчёт</value>
+  </data>
+  <data name="Function.ColourCorrectionAuto" xml:space="preserve">
+    <value>Автокоррекция цвета</value>
+  </data>
+  <data name="Function.ColourCorrectionReset" xml:space="preserve">
+    <value>Сброс коррекции цвета</value>
+  </data>
+  <data name="Function.CreateVirtualInput" xml:space="preserve">
+    <value>Создать виртуальный вход</value>
+  </data>
+  <data name="Function.CutDirect" xml:space="preserve">
+    <value>Прямая врезка в выход</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOff" xml:space="preserve">
+    <value>Авто следующая строка выкл</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOn" xml:space="preserve">
+    <value>Авто следующая строка вкл</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOnOff" xml:space="preserve">
+    <value>Авто следующая строка перекл.</value>
+  </data>
+  <data name="Function.DataSourceNextRow" xml:space="preserve">
+    <value>Источник данных следующая строка</value>
+  </data>
+  <data name="Function.DataSourcePause" xml:space="preserve">
+    <value>Источник данных пауза</value>
+  </data>
+  <data name="Function.DataSourcePlay" xml:space="preserve">
+    <value>Источник данных воспроизвести</value>
+  </data>
+  <data name="Function.DataSourcePlayPause" xml:space="preserve">
+    <value>Источник данных воспроизв./пауза</value>
+  </data>
+  <data name="Function.DataSourcePreviousRow" xml:space="preserve">
+    <value>Источник данных предыдущая строка</value>
+  </data>
+  <data name="Function.DataSourceSelectRow" xml:space="preserve">
+    <value>Источник данных выбрать строку</value>
+  </data>
+  <data name="Function.DeinterlaceOff" xml:space="preserve">
+    <value>Деинтерлейс выкл</value>
+  </data>
+  <data name="Function.DeinterlaceOn" xml:space="preserve">
+    <value>Деинтерлейс вкл</value>
+  </data>
+  <data name="Function.Delay" xml:space="preserve">
+    <value>Задержка</value>
+  </data>
+  <data name="Function.Effect1" xml:space="preserve">
+    <value>Эффект 1</value>
+  </data>
+  <data name="Function.Effect1Off" xml:space="preserve">
+    <value>Эффект 1 выкл</value>
+  </data>
+  <data name="Function.Effect1On" xml:space="preserve">
+    <value>Эффект 1 вкл</value>
+  </data>
+  <data name="Function.Effect2" xml:space="preserve">
+    <value>Эффект 2</value>
+  </data>
+  <data name="Function.Effect2Off" xml:space="preserve">
+    <value>Эффект 2 выкл</value>
+  </data>
+  <data name="Function.Effect2On" xml:space="preserve">
+    <value>Эффект 2 вкл</value>
+  </data>
+  <data name="Function.Effect3" xml:space="preserve">
+    <value>Эффект 3</value>
+  </data>
+  <data name="Function.Effect3Off" xml:space="preserve">
+    <value>Эффект 3 выкл</value>
+  </data>
+  <data name="Function.Effect3On" xml:space="preserve">
+    <value>Эффект 3 вкл</value>
+  </data>
+  <data name="Function.Effect4" xml:space="preserve">
+    <value>Эффект 4</value>
+  </data>
+  <data name="Function.Effect4Off" xml:space="preserve">
+    <value>Эффект 4 выкл</value>
+  </data>
+  <data name="Function.Effect4On" xml:space="preserve">
+    <value>Эффект 4 вкл</value>
+  </data>
+  <data name="Function.Else" xml:space="preserve">
+    <value>Иначе (ELSE)</value>
+  </data>
+  <data name="Function.EndIf" xml:space="preserve">
+    <value>Конец условия (ENDIF)</value>
+  </data>
+  <data name="Function.ExecLink" xml:space="preserve">
+    <value>Выполнить ссылку</value>
+  </data>
+  <data name="Function.FadeToBlack" xml:space="preserve">
+    <value>Затемнение (FTB)</value>
+  </data>
+  <data name="Function.Fullscreen" xml:space="preserve">
+    <value>Переключить полный экран</value>
+  </data>
+  <data name="Function.FullscreenOff" xml:space="preserve">
+    <value>Полный экран выкл</value>
+  </data>
+  <data name="Function.FullscreenOn" xml:space="preserve">
+    <value>Полный экран вкл</value>
+  </data>
+  <data name="Function.GO" xml:space="preserve">
+    <value>Запустить действие GO</value>
+  </data>
+  <data name="Function.GoTo" xml:space="preserve">
+    <value>Перейти</value>
+  </data>
+  <data name="Function.HasVariable" xml:space="preserve">
+    <value>Существует ли переменная</value>
+  </data>
+  <data name="Function.If" xml:space="preserve">
+    <value>Условие (IF)</value>
+  </data>
+  <data name="Function.InputPreviewHide" xml:space="preserve">
+    <value>Скрыть большое превью</value>
+  </data>
+  <data name="Function.InputPreviewShow" xml:space="preserve">
+    <value>Показать большое превью</value>
+  </data>
+  <data name="Function.InputPreviewShowHide" xml:space="preserve">
+    <value>Переключить большое превью</value>
+  </data>
+  <data name="Function.IsPressed" xml:space="preserve">
+    <value>Нажата ли кнопка</value>
+  </data>
+  <data name="Function.KeyPress" xml:space="preserve">
+    <value>Нажать клавишу</value>
+  </data>
+  <data name="Function.LastPreset" xml:space="preserve">
+    <value>Загрузить последний пресет</value>
+  </data>
+  <data name="Function.LayerOff" xml:space="preserve">
+    <value>Слой выкл</value>
+  </data>
+  <data name="Function.LayerOn" xml:space="preserve">
+    <value>Слой вкл</value>
+  </data>
+  <data name="Function.LayerOnOff" xml:space="preserve">
+    <value>Переключить слой</value>
+  </data>
+  <data name="Function.ListAdd" xml:space="preserve">
+    <value>Добавить файл в список</value>
+  </data>
+  <data name="Function.ListExport" xml:space="preserve">
+    <value>Экспорт списка (M3U)</value>
+  </data>
+  <data name="Function.ListPlayOut" xml:space="preserve">
+    <value>Воспроизвести список в выход</value>
+  </data>
+  <data name="Function.ListRemove" xml:space="preserve">
+    <value>Удалить из списка</value>
+  </data>
+  <data name="Function.ListRemoveAll" xml:space="preserve">
+    <value>Очистить список</value>
+  </data>
+  <data name="Function.ListShowHide" xml:space="preserve">
+    <value>Показать/скрыть список</value>
+  </data>
+  <data name="Function.ListShuffle" xml:space="preserve">
+    <value>Перемешать список</value>
+  </data>
+  <data name="Function.LIVEOff" xml:space="preserve">
+    <value>LIVE выкл</value>
+  </data>
+  <data name="Function.LIVEOn" xml:space="preserve">
+    <value>LIVE вкл</value>
+  </data>
+  <data name="Function.LivePlayPause" xml:space="preserve">
+    <value>LIVE воспроизведение/пауза</value>
+  </data>
+  <data name="Function.LIVEToggle" xml:space="preserve">
+    <value>LIVE переключить</value>
+  </data>
+  <data name="Function.Loop" xml:space="preserve">
+    <value>Переключить цикл</value>
+  </data>
+  <data name="Function.LoopOff" xml:space="preserve">
+    <value>Цикл выкл</value>
+  </data>
+  <data name="Function.LoopOn" xml:space="preserve">
+    <value>Цикл вкл</value>
+  </data>
+  <data name="Function.MarkIn" xml:space="preserve">
+    <value>Отметить вход</value>
+  </data>
+  <data name="Function.MarkOut" xml:space="preserve">
+    <value>Отметить выход</value>
+  </data>
+  <data name="Function.MarkReset" xml:space="preserve">
+    <value>Сбросить отметки</value>
+  </data>
+  <data name="Function.MarkResetIn" xml:space="preserve">
+    <value>Сбросить отметку входа</value>
+  </data>
+  <data name="Function.MarkResetOut" xml:space="preserve">
+    <value>Сбросить отметку выхода</value>
+  </data>
+  <data name="Function.MasterAudio" xml:space="preserve">
+    <value>Главный звук</value>
+  </data>
+  <data name="Function.MasterAudioOff" xml:space="preserve">
+    <value>Главный звук выкл</value>
+  </data>
+  <data name="Function.MasterAudioOn" xml:space="preserve">
+    <value>Главный звук вкл</value>
+  </data>
+  <data name="Function.MasterAudioPluginOff" xml:space="preserve">
+    <value>Главный плагин выкл</value>
+  </data>
+  <data name="Function.MasterAudioPluginOn" xml:space="preserve">
+    <value>Главный плагин вкл</value>
+  </data>
+  <data name="Function.MasterAudioPluginOnOff" xml:space="preserve">
+    <value>Главный плагин перекл.</value>
+  </data>
+  <data name="Function.MasterAudioPluginShow" xml:space="preserve">
+    <value>Главный плагин</value>
+  </data>
+  <data name="Function.MirrorOff" xml:space="preserve">
+    <value>Зеркало выкл</value>
+  </data>
+  <data name="Function.MirrorOn" xml:space="preserve">
+    <value>Зеркало вкл</value>
+  </data>
+  <data name="Function.MoveInput" xml:space="preserve">
+    <value>Переместить вход</value>
+  </data>
+  <data name="Function.MoveLayer" xml:space="preserve">
+    <value>Переместить слой</value>
+  </data>
+  <data name="Function.MoveMultiViewOverlay" xml:space="preserve">
+    <value>Переместить наложение мульти-вида</value>
+  </data>
+  <data name="Function.MultiViewOverlay" xml:space="preserve">
+    <value>Переключить наложение мульти-вида</value>
+  </data>
+  <data name="Function.MultiViewOverlayOff" xml:space="preserve">
+    <value>Наложение мульти-вида выкл</value>
+  </data>
+  <data name="Function.MultiViewOverlayOn" xml:space="preserve">
+    <value>Наложение мульти-вида вкл</value>
+  </data>
+  <data name="Function.NDICommand" xml:space="preserve">
+    <value>Отправить NDI команду</value>
+  </data>
+  <data name="Function.NDISelectSourceByIndex" xml:space="preserve">
+    <value>Выбрать NDI источник по индексу</value>
+  </data>
+  <data name="Function.NDISelectSourceByName" xml:space="preserve">
+    <value>Выбрать NDI источник по имени</value>
+  </data>
+  <data name="Function.NDIStartRecording" xml:space="preserve">
+    <value>NDI начать запись</value>
+  </data>
+  <data name="Function.NDIStopRecording" xml:space="preserve">
+    <value>NDI остановить запись</value>
+  </data>
+  <data name="Function.NextItem" xml:space="preserve">
+    <value>Следующий элемент списка</value>
+  </data>
+  <data name="Function.NextPage" xml:space="preserve">
+    <value>Следующая страница</value>
+  </data>
+  <data name="Function.NextPicture" xml:space="preserve">
+    <value>Следующее изображение</value>
+  </data>
+  <data name="Function.NextPlayListEntry" xml:space="preserve">
+    <value>Следующий элемент плейлиста</value>
+  </data>
+  <data name="Function.NextTitlePreset" xml:space="preserve">
+    <value>Следующий пресет титров</value>
+  </data>
+  <data name="Function.OMTSelectSourceByIndex" xml:space="preserve">
+    <value>Выбрать OMT источник по индексу</value>
+  </data>
+  <data name="Function.OMTSelectSourceByName" xml:space="preserve">
+    <value>Выбрать OMT источник по имени</value>
+  </data>
+  <data name="Function.OpenPreset" xml:space="preserve">
+    <value>Загрузить пресет</value>
+  </data>
+  <data name="Function.OverlayInput1" xml:space="preserve">
+    <value>Наложение 1</value>
+  </data>
+  <data name="Function.OverlayInput1In" xml:space="preserve">
+    <value>Наложение 1 вход</value>
+  </data>
+  <data name="Function.OverlayInput1Last" xml:space="preserve">
+    <value>Наложение 1 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput1Off" xml:space="preserve">
+    <value>Наложение 1 выкл</value>
+  </data>
+  <data name="Function.OverlayInput1Out" xml:space="preserve">
+    <value>Наложение 1 выход</value>
+  </data>
+  <data name="Function.OverlayInput1Zoom" xml:space="preserve">
+    <value>Наложение 1 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput2" xml:space="preserve">
+    <value>Наложение 2</value>
+  </data>
+  <data name="Function.OverlayInput2In" xml:space="preserve">
+    <value>Наложение 2 вход</value>
+  </data>
+  <data name="Function.OverlayInput2Last" xml:space="preserve">
+    <value>Наложение 2 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput2Off" xml:space="preserve">
+    <value>Наложение 2 выкл</value>
+  </data>
+  <data name="Function.OverlayInput2Out" xml:space="preserve">
+    <value>Наложение 2 выход</value>
+  </data>
+  <data name="Function.OverlayInput2Zoom" xml:space="preserve">
+    <value>Наложение 2 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput3" xml:space="preserve">
+    <value>Наложение 3</value>
+  </data>
+  <data name="Function.OverlayInput3In" xml:space="preserve">
+    <value>Наложение 3 вход</value>
+  </data>
+  <data name="Function.OverlayInput3Last" xml:space="preserve">
+    <value>Наложение 3 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput3Off" xml:space="preserve">
+    <value>Наложение 3 выкл</value>
+  </data>
+  <data name="Function.OverlayInput3Out" xml:space="preserve">
+    <value>Наложение 3 выход</value>
+  </data>
+  <data name="Function.OverlayInput3Zoom" xml:space="preserve">
+    <value>Наложение 3 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput4" xml:space="preserve">
+    <value>Наложение 4</value>
+  </data>
+  <data name="Function.OverlayInput4In" xml:space="preserve">
+    <value>Наложение 4 вход</value>
+  </data>
+  <data name="Function.OverlayInput4Last" xml:space="preserve">
+    <value>Наложение 4 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput4Off" xml:space="preserve">
+    <value>Наложение 4 выкл</value>
+  </data>
+  <data name="Function.OverlayInput4Out" xml:space="preserve">
+    <value>Наложение 4 выход</value>
+  </data>
+  <data name="Function.OverlayInput4Zoom" xml:space="preserve">
+    <value>Наложение 4 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput5" xml:space="preserve">
+    <value>Наложение 5</value>
+  </data>
+  <data name="Function.OverlayInput5In" xml:space="preserve">
+    <value>Наложение 5 вход</value>
+  </data>
+  <data name="Function.OverlayInput5Last" xml:space="preserve">
+    <value>Наложение 5 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput5Off" xml:space="preserve">
+    <value>Наложение 5 выкл</value>
+  </data>
+  <data name="Function.OverlayInput5Out" xml:space="preserve">
+    <value>Наложение 5 выход</value>
+  </data>
+  <data name="Function.OverlayInput5Zoom" xml:space="preserve">
+    <value>Наложение 5 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput6" xml:space="preserve">
+    <value>Наложение 6</value>
+  </data>
+  <data name="Function.OverlayInput6In" xml:space="preserve">
+    <value>Наложение 6 вход</value>
+  </data>
+  <data name="Function.OverlayInput6Last" xml:space="preserve">
+    <value>Наложение 6 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput6Off" xml:space="preserve">
+    <value>Наложение 6 выкл</value>
+  </data>
+  <data name="Function.OverlayInput6Out" xml:space="preserve">
+    <value>Наложение 6 выход</value>
+  </data>
+  <data name="Function.OverlayInput6Zoom" xml:space="preserve">
+    <value>Наложение 6 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput7" xml:space="preserve">
+    <value>Наложение 7</value>
+  </data>
+  <data name="Function.OverlayInput7In" xml:space="preserve">
+    <value>Наложение 7 вход</value>
+  </data>
+  <data name="Function.OverlayInput7Last" xml:space="preserve">
+    <value>Наложение 7 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput7Off" xml:space="preserve">
+    <value>Наложение 7 выкл</value>
+  </data>
+  <data name="Function.OverlayInput7Out" xml:space="preserve">
+    <value>Наложение 7 выход</value>
+  </data>
+  <data name="Function.OverlayInput7Zoom" xml:space="preserve">
+    <value>Наложение 7 масштаб</value>
+  </data>
+  <data name="Function.OverlayInput8" xml:space="preserve">
+    <value>Наложение 8</value>
+  </data>
+  <data name="Function.OverlayInput8In" xml:space="preserve">
+    <value>Наложение 8 вход</value>
+  </data>
+  <data name="Function.OverlayInput8Last" xml:space="preserve">
+    <value>Наложение 8 последний вход</value>
+  </data>
+  <data name="Function.OverlayInput8Off" xml:space="preserve">
+    <value>Наложение 8 выкл</value>
+  </data>
+  <data name="Function.OverlayInput8Out" xml:space="preserve">
+    <value>Наложение 8 выход</value>
+  </data>
+  <data name="Function.OverlayInput8Zoom" xml:space="preserve">
+    <value>Наложение 8 масштаб</value>
+  </data>
+  <data name="Function.OverlayInputAllOff" xml:space="preserve">
+    <value>Выключить все наложения</value>
+  </data>
+  <data name="Function.Pause" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Function.PauseCountdown" xml:space="preserve">
+    <value>Пауза/продолжить отсчёт</value>
+  </data>
+  <data name="Function.PauseRender" xml:space="preserve">
+    <value>Приостановить рендер</value>
+  </data>
+  <data name="Function.Play" xml:space="preserve">
+    <value>Воспроизвести</value>
+  </data>
+  <data name="Function.PlayPause" xml:space="preserve">
+    <value>Воспроизведение/пауза</value>
+  </data>
+  <data name="Function.PreviewInput" xml:space="preserve">
+    <value>Отправить в превью</value>
+  </data>
+  <data name="Function.PreviewInputNext" xml:space="preserve">
+    <value>Превью следующего входа</value>
+  </data>
+  <data name="Function.PreviewInputPrevious" xml:space="preserve">
+    <value>Превью предыдущего входа</value>
+  </data>
+  <data name="Function.PreviewOverlayInput1" xml:space="preserve">
+    <value>Превью наложения 1</value>
+  </data>
+  <data name="Function.PreviewOverlayInput2" xml:space="preserve">
+    <value>Превью наложения 2</value>
+  </data>
+  <data name="Function.PreviewOverlayInput3" xml:space="preserve">
+    <value>Превью наложения 3</value>
+  </data>
+  <data name="Function.PreviewOverlayInput4" xml:space="preserve">
+    <value>Превью наложения 4</value>
+  </data>
+  <data name="Function.PreviewOverlayInput5" xml:space="preserve">
+    <value>Превью наложения 5</value>
+  </data>
+  <data name="Function.PreviewOverlayInput6" xml:space="preserve">
+    <value>Превью наложения 6</value>
+  </data>
+  <data name="Function.PreviewOverlayInput7" xml:space="preserve">
+    <value>Превью наложения 7</value>
+  </data>
+  <data name="Function.PreviewOverlayInput8" xml:space="preserve">
+    <value>Превью наложения 8</value>
+  </data>
+  <data name="Function.PreviousItem" xml:space="preserve">
+    <value>Предыдущий элемент списка</value>
+  </data>
+  <data name="Function.PreviousPicture" xml:space="preserve">
+    <value>Предыдущее изображение</value>
+  </data>
+  <data name="Function.PreviousPlayListEntry" xml:space="preserve">
+    <value>Предыдущий элемент плейлиста</value>
+  </data>
+  <data name="Function.PreviousTitlePreset" xml:space="preserve">
+    <value>Предыдущий пресет титров</value>
+  </data>
+  <data name="Function.PrevPage" xml:space="preserve">
+    <value>Предыдущая страница</value>
+  </data>
+  <data name="Function.PTZCreateVirtualInput" xml:space="preserve">
+    <value>Создать виртуальный вход PTZ</value>
+  </data>
+  <data name="Function.PTZFocusAuto" xml:space="preserve">
+    <value>PTZ автофокус</value>
+  </data>
+  <data name="Function.PTZFocusFar" xml:space="preserve">
+    <value>PTZ фокус дальше</value>
+  </data>
+  <data name="Function.PTZFocusManual" xml:space="preserve">
+    <value>PTZ ручной фокус</value>
+  </data>
+  <data name="Function.PTZFocusNear" xml:space="preserve">
+    <value>PTZ фокус ближе</value>
+  </data>
+  <data name="Function.PTZFocusStop" xml:space="preserve">
+    <value>PTZ стоп фокус</value>
+  </data>
+  <data name="Function.PTZHome" xml:space="preserve">
+    <value>PTZ домой</value>
+  </data>
+  <data name="Function.PTZMoveDown" xml:space="preserve">
+    <value>PTZ вниз</value>
+  </data>
+  <data name="Function.PTZMoveDownLeft" xml:space="preserve">
+    <value>PTZ вниз-влево</value>
+  </data>
+  <data name="Function.PTZMoveDownRight" xml:space="preserve">
+    <value>PTZ вниз-вправо</value>
+  </data>
+  <data name="Function.PTZMoveLeft" xml:space="preserve">
+    <value>PTZ влево</value>
+  </data>
+  <data name="Function.PTZMoveRight" xml:space="preserve">
+    <value>PTZ вправо</value>
+  </data>
+  <data name="Function.PTZMoveStop" xml:space="preserve">
+    <value>PTZ стоп</value>
+  </data>
+  <data name="Function.PTZMoveToVirtualInputPosition" xml:space="preserve">
+    <value>Перейти к позиции вирт. входа PTZ</value>
+  </data>
+  <data name="Function.PTZMoveToVirtualInputPositionByIndex" xml:space="preserve">
+    <value>Перейти по индексу вирт. входа PTZ</value>
+  </data>
+  <data name="Function.PTZMoveUp" xml:space="preserve">
+    <value>PTZ вверх</value>
+  </data>
+  <data name="Function.PTZMoveUpLeft" xml:space="preserve">
+    <value>PTZ вверх-влево</value>
+  </data>
+  <data name="Function.PTZMoveUpRight" xml:space="preserve">
+    <value>PTZ вверх-вправо</value>
+  </data>
+  <data name="Function.PTZUpdateVirtualInput" xml:space="preserve">
+    <value>Обновить виртуальный вход PTZ</value>
+  </data>
+  <data name="Function.PTZZoomIn" xml:space="preserve">
+    <value>PTZ зум в</value>
+  </data>
+  <data name="Function.PTZZoomOut" xml:space="preserve">
+    <value>PTZ зум аут</value>
+  </data>
+  <data name="Function.PTZZoomStop" xml:space="preserve">
+    <value>PTZ стоп зум</value>
+  </data>
+  <data name="Function.QuickPlay" xml:space="preserve">
+    <value>Быстрое воспроизведение</value>
+  </data>
+  <data name="Function.RemoveInput" xml:space="preserve">
+    <value>Удалить вход</value>
+  </data>
+  <data name="Function.ReplayACamera1" xml:space="preserve">
+    <value>Камера 1 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera2" xml:space="preserve">
+    <value>Камера 2 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera3" xml:space="preserve">
+    <value>Камера 3 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera4" xml:space="preserve">
+    <value>Камера 4 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera5" xml:space="preserve">
+    <value>Камера 5 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera6" xml:space="preserve">
+    <value>Камера 6 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera7" xml:space="preserve">
+    <value>Камера 7 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayACamera8" xml:space="preserve">
+    <value>Камера 8 канала A повтора</value>
+  </data>
+  <data name="Function.ReplayAppendLastEventText" xml:space="preserve">
+    <value>Повтор: дописать последнее</value>
+  </data>
+  <data name="Function.ReplayAppendLastEventTextCamera" xml:space="preserve">
+    <value>Повтор: дописать последнее + камера</value>
+  </data>
+  <data name="Function.ReplayAppendSelectedEventText" xml:space="preserve">
+    <value>Повтор: дописать выбранное</value>
+  </data>
+  <data name="Function.ReplayAppendSelectedEventTextCamera" xml:space="preserve">
+    <value>Повтор: дописать выбранное + камера</value>
+  </data>
+  <data name="Function.ReplayBCamera1" xml:space="preserve">
+    <value>Камера 1 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera2" xml:space="preserve">
+    <value>Камера 2 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera3" xml:space="preserve">
+    <value>Камера 3 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera4" xml:space="preserve">
+    <value>Камера 4 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera5" xml:space="preserve">
+    <value>Камера 5 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera6" xml:space="preserve">
+    <value>Камера 6 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera7" xml:space="preserve">
+    <value>Камера 7 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayBCamera8" xml:space="preserve">
+    <value>Камера 8 канала B повтора</value>
+  </data>
+  <data name="Function.ReplayCamera1" xml:space="preserve">
+    <value>Камера повтора 1</value>
+  </data>
+  <data name="Function.ReplayCamera2" xml:space="preserve">
+    <value>Камера повтора 2</value>
+  </data>
+  <data name="Function.ReplayCamera3" xml:space="preserve">
+    <value>Камера повтора 3</value>
+  </data>
+  <data name="Function.ReplayCamera4" xml:space="preserve">
+    <value>Камера повтора 4</value>
+  </data>
+  <data name="Function.ReplayCamera5" xml:space="preserve">
+    <value>Камера повтора 5</value>
+  </data>
+  <data name="Function.ReplayCamera6" xml:space="preserve">
+    <value>Камера повтора 6</value>
+  </data>
+  <data name="Function.ReplayCamera7" xml:space="preserve">
+    <value>Камера повтора 7</value>
+  </data>
+  <data name="Function.ReplayCamera8" xml:space="preserve">
+    <value>Камера повтора 8</value>
+  </data>
+  <data name="Function.ReplayCCamera1" xml:space="preserve">
+    <value>Камера 1 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera2" xml:space="preserve">
+    <value>Камера 2 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera3" xml:space="preserve">
+    <value>Камера 3 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera4" xml:space="preserve">
+    <value>Камера 4 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera5" xml:space="preserve">
+    <value>Камера 5 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera6" xml:space="preserve">
+    <value>Камера 6 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera7" xml:space="preserve">
+    <value>Камера 7 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayCCamera8" xml:space="preserve">
+    <value>Камера 8 канала C повтора</value>
+  </data>
+  <data name="Function.ReplayChangeDirection" xml:space="preserve">
+    <value>Повтор: изменить направление</value>
+  </data>
+  <data name="Function.ReplayChangeSpeed" xml:space="preserve">
+    <value>Повтор: изменить скорость</value>
+  </data>
+  <data name="Function.ReplayCopyLastEvent" xml:space="preserve">
+    <value>Повтор: копировать последнее</value>
+  </data>
+  <data name="Function.ReplayCopySelectedEvent" xml:space="preserve">
+    <value>Повтор: копировать выбранное</value>
+  </data>
+  <data name="Function.ReplayDCamera1" xml:space="preserve">
+    <value>Камера 1 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera2" xml:space="preserve">
+    <value>Камера 2 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera3" xml:space="preserve">
+    <value>Камера 3 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera4" xml:space="preserve">
+    <value>Камера 4 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera5" xml:space="preserve">
+    <value>Камера 5 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera6" xml:space="preserve">
+    <value>Камера 6 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera7" xml:space="preserve">
+    <value>Камера 7 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDCamera8" xml:space="preserve">
+    <value>Камера 8 канала D повтора</value>
+  </data>
+  <data name="Function.ReplayDeleteLastEvent" xml:space="preserve">
+    <value>Повтор: удалить последнее</value>
+  </data>
+  <data name="Function.ReplayDeleteSelectedEvent" xml:space="preserve">
+    <value>Повтор: удалить выбранное</value>
+  </data>
+  <data name="Function.ReplayDuplicateLastEvent" xml:space="preserve">
+    <value>Повтор: дублировать последнее</value>
+  </data>
+  <data name="Function.ReplayDuplicateSelectedEvent" xml:space="preserve">
+    <value>Повтор: дублировать выбранное</value>
+  </data>
+  <data name="Function.ReplayExportLastEvent" xml:space="preserve">
+    <value>Повтор: экспортировать последнее</value>
+  </data>
+  <data name="Function.ReplayFastBackward" xml:space="preserve">
+    <value>Повтор: быстро назад</value>
+  </data>
+  <data name="Function.ReplayFastForward" xml:space="preserve">
+    <value>Повтор: быстро вперёд</value>
+  </data>
+  <data name="Function.ReplayJumpFrames" xml:space="preserve">
+    <value>Повтор: перейти на кадры</value>
+  </data>
+  <data name="Function.ReplayJumpFramesFastOff" xml:space="preserve">
+    <value>Повтор: быстрый переход выкл</value>
+  </data>
+  <data name="Function.ReplayJumpFramesFastOn" xml:space="preserve">
+    <value>Повтор: быстрый переход вкл</value>
+  </data>
+  <data name="Function.ReplayJumpToNow" xml:space="preserve">
+    <value>Повтор: перейти к сейчас</value>
+  </data>
+  <data name="Function.ReplayJumpToSelectedInPoint" xml:space="preserve">
+    <value>Повтор: к точке входа</value>
+  </data>
+  <data name="Function.ReplayJumpToSelectedOutPoint" xml:space="preserve">
+    <value>Повтор: к точке выхода</value>
+  </data>
+  <data name="Function.ReplayLastEventCameraOff" xml:space="preserve">
+    <value>Повтор: камера последнего выкл</value>
+  </data>
+  <data name="Function.ReplayLastEventCameraOn" xml:space="preserve">
+    <value>Повтор: камера последнего вкл</value>
+  </data>
+  <data name="Function.ReplayLastEventSingleCameraOn" xml:space="preserve">
+    <value>Повтор: одна камера последнего вкл</value>
+  </data>
+  <data name="Function.ReplayLive" xml:space="preserve">
+    <value>Повтор: live</value>
+  </data>
+  <data name="Function.ReplayLiveToggle" xml:space="preserve">
+    <value>Повтор: переключить live</value>
+  </data>
+  <data name="Function.ReplayMarkCancel" xml:space="preserve">
+    <value>Повтор: отменить отметку</value>
+  </data>
+  <data name="Function.ReplayMarkIn" xml:space="preserve">
+    <value>Повтор: отметить вход</value>
+  </data>
+  <data name="Function.ReplayMarkInLive" xml:space="preserve">
+    <value>Повтор: отметить вход (live)</value>
+  </data>
+  <data name="Function.ReplayMarkInOut" xml:space="preserve">
+    <value>Повтор: отметить вход/выход</value>
+  </data>
+  <data name="Function.ReplayMarkInOutLive" xml:space="preserve">
+    <value>Повтор: отметить вход/выход (live)</value>
+  </data>
+  <data name="Function.ReplayMarkInOutLiveFuture" xml:space="preserve">
+    <value>Повтор: отметить вход/выход (live будущее)</value>
+  </data>
+  <data name="Function.ReplayMarkInOutRecorded" xml:space="preserve">
+    <value>Повтор: отметить вход/выход (запись)</value>
+  </data>
+  <data name="Function.ReplayMarkInRecorded" xml:space="preserve">
+    <value>Повтор: отметить вход (запись)</value>
+  </data>
+  <data name="Function.ReplayMarkInRecordedNow" xml:space="preserve">
+    <value>Повтор: отметить вход (запись сейчас)</value>
+  </data>
+  <data name="Function.ReplayMarkOut" xml:space="preserve">
+    <value>Повтор: отметить выход</value>
+  </data>
+  <data name="Function.ReplayMoveLastEvent" xml:space="preserve">
+    <value>Повтор: переместить последнее</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEvent" xml:space="preserve">
+    <value>Повтор: переместить выбранное</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEventDown" xml:space="preserve">
+    <value>Повтор: вниз</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEventUp" xml:space="preserve">
+    <value>Повтор: вверх</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedInPoint" xml:space="preserve">
+    <value>Повтор: переместить точку входа</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedOutPoint" xml:space="preserve">
+    <value>Повтор: переместить точку выхода</value>
+  </data>
+  <data name="Function.ReplayPause" xml:space="preserve">
+    <value>Повтор: пауза</value>
+  </data>
+  <data name="Function.ReplayPlay" xml:space="preserve">
+    <value>Повтор: воспроизвести</value>
+  </data>
+  <data name="Function.ReplayPlayAllEvents" xml:space="preserve">
+    <value>Повтор: все события</value>
+  </data>
+  <data name="Function.ReplayPlayAllEventsToOutput" xml:space="preserve">
+    <value>Повтор: все события в выход</value>
+  </data>
+  <data name="Function.ReplayPlayBackward" xml:space="preserve">
+    <value>Повтор: назад</value>
+  </data>
+  <data name="Function.ReplayPlayEvent" xml:space="preserve">
+    <value>Повтор: событие</value>
+  </data>
+  <data name="Function.ReplayPlayEventsByID" xml:space="preserve">
+    <value>Повтор: события по ID</value>
+  </data>
+  <data name="Function.ReplayPlayEventsByIDToOutput" xml:space="preserve">
+    <value>Повтор: события по ID в выход</value>
+  </data>
+  <data name="Function.ReplayPlayEventToOutput" xml:space="preserve">
+    <value>Повтор: событие в выход</value>
+  </data>
+  <data name="Function.ReplayPlayForward" xml:space="preserve">
+    <value>Повтор: вперёд</value>
+  </data>
+  <data name="Function.ReplayPlayLastEvent" xml:space="preserve">
+    <value>Повтор: последнее событие</value>
+  </data>
+  <data name="Function.ReplayPlayLastEventToOutput" xml:space="preserve">
+    <value>Повтор: последнее событие в выход</value>
+  </data>
+  <data name="Function.ReplayPlayNext" xml:space="preserve">
+    <value>Повтор: следующий</value>
+  </data>
+  <data name="Function.ReplayPlayPause" xml:space="preserve">
+    <value>Повтор: воспроизв./пауза</value>
+  </data>
+  <data name="Function.ReplayPlayPrevious" xml:space="preserve">
+    <value>Повтор: предыдущий</value>
+  </data>
+  <data name="Function.ReplayPlaySelectedEvent" xml:space="preserve">
+    <value>Повтор: выбранное событие</value>
+  </data>
+  <data name="Function.ReplayPlaySelectedEventToOutput" xml:space="preserve">
+    <value>Повтор: выбранное событие в выход</value>
+  </data>
+  <data name="Function.ReplayQuadModeOff" xml:space="preserve">
+    <value>Повтор: квадро-режим выкл</value>
+  </data>
+  <data name="Function.ReplayQuadModeOn" xml:space="preserve">
+    <value>Повтор: квадро-режим вкл</value>
+  </data>
+  <data name="Function.ReplayRecorded" xml:space="preserve">
+    <value>Повтор: запись</value>
+  </data>
+  <data name="Function.ReplayScrollSelectedEvent" xml:space="preserve">
+    <value>Повтор: прокрутить выбранное</value>
+  </data>
+  <data name="Function.ReplaySelectAllEvents" xml:space="preserve">
+    <value>Повтор: все события</value>
+  </data>
+  <data name="Function.ReplaySelectChannelA" xml:space="preserve">
+    <value>Повтор: выбрать канал A</value>
+  </data>
+  <data name="Function.ReplaySelectChannelAB" xml:space="preserve">
+    <value>Повтор: выбрать канал AB</value>
+  </data>
+  <data name="Function.ReplaySelectChannelB" xml:space="preserve">
+    <value>Повтор: выбрать канал B</value>
+  </data>
+  <data name="Function.ReplaySelectedEventCameraOff" xml:space="preserve">
+    <value>Повтор: камера выбранного выкл</value>
+  </data>
+  <data name="Function.ReplaySelectedEventCameraOn" xml:space="preserve">
+    <value>Повтор: камера выбранного вкл</value>
+  </data>
+  <data name="Function.ReplaySelectedEventSingleCameraOn" xml:space="preserve">
+    <value>Повтор: одна камера выбранного вкл</value>
+  </data>
+  <data name="Function.ReplaySelectEvents1" xml:space="preserve">
+    <value>Выбрать события 1</value>
+  </data>
+  <data name="Function.ReplaySelectEvents10" xml:space="preserve">
+    <value>Выбрать события 10</value>
+  </data>
+  <data name="Function.ReplaySelectEvents11" xml:space="preserve">
+    <value>Выбрать события 11</value>
+  </data>
+  <data name="Function.ReplaySelectEvents12" xml:space="preserve">
+    <value>Выбрать события 12</value>
+  </data>
+  <data name="Function.ReplaySelectEvents13" xml:space="preserve">
+    <value>Выбрать события 13</value>
+  </data>
+  <data name="Function.ReplaySelectEvents14" xml:space="preserve">
+    <value>Выбрать события 14</value>
+  </data>
+  <data name="Function.ReplaySelectEvents15" xml:space="preserve">
+    <value>Выбрать события 15</value>
+  </data>
+  <data name="Function.ReplaySelectEvents16" xml:space="preserve">
+    <value>Выбрать события 16</value>
+  </data>
+  <data name="Function.ReplaySelectEvents17" xml:space="preserve">
+    <value>Выбрать события 17</value>
+  </data>
+  <data name="Function.ReplaySelectEvents18" xml:space="preserve">
+    <value>Выбрать события 18</value>
+  </data>
+  <data name="Function.ReplaySelectEvents19" xml:space="preserve">
+    <value>Выбрать события 19</value>
+  </data>
+  <data name="Function.ReplaySelectEvents2" xml:space="preserve">
+    <value>Выбрать события 2</value>
+  </data>
+  <data name="Function.ReplaySelectEvents20" xml:space="preserve">
+    <value>Выбрать события 20</value>
+  </data>
+  <data name="Function.ReplaySelectEvents3" xml:space="preserve">
+    <value>Выбрать события 3</value>
+  </data>
+  <data name="Function.ReplaySelectEvents4" xml:space="preserve">
+    <value>Выбрать события 4</value>
+  </data>
+  <data name="Function.ReplaySelectEvents5" xml:space="preserve">
+    <value>Выбрать события 5</value>
+  </data>
+  <data name="Function.ReplaySelectEvents6" xml:space="preserve">
+    <value>Выбрать события 6</value>
+  </data>
+  <data name="Function.ReplaySelectEvents7" xml:space="preserve">
+    <value>Выбрать события 7</value>
+  </data>
+  <data name="Function.ReplaySelectEvents8" xml:space="preserve">
+    <value>Выбрать события 8</value>
+  </data>
+  <data name="Function.ReplaySelectEvents9" xml:space="preserve">
+    <value>Выбрать события 9</value>
+  </data>
+  <data name="Function.ReplaySelectFirstEvent" xml:space="preserve">
+    <value>Повтор: первое событие</value>
+  </data>
+  <data name="Function.ReplaySelectLastEvent" xml:space="preserve">
+    <value>Повтор: последнее событие</value>
+  </data>
+  <data name="Function.ReplaySelectNextEvent" xml:space="preserve">
+    <value>Повтор: следующее событие</value>
+  </data>
+  <data name="Function.ReplaySelectPreviousEvent" xml:space="preserve">
+    <value>Повтор: предыдущее событие</value>
+  </data>
+  <data name="Function.ReplaySetAudioSource" xml:space="preserve">
+    <value>Повтор: установить аудиоисточник</value>
+  </data>
+  <data name="Function.ReplaySetChannelAToBTimecode" xml:space="preserve">
+    <value>Повтор: таймкод A в B</value>
+  </data>
+  <data name="Function.ReplaySetChannelAToBTimecodeAndCamera" xml:space="preserve">
+    <value>Повтор: таймкод A в B и камера</value>
+  </data>
+  <data name="Function.ReplaySetChannelBToATimecode" xml:space="preserve">
+    <value>Повтор: таймкод B в A</value>
+  </data>
+  <data name="Function.ReplaySetChannelBToATimecodeAndCamera" xml:space="preserve">
+    <value>Повтор: таймкод B в A и камера</value>
+  </data>
+  <data name="Function.ReplaySetDirectionBackward" xml:space="preserve">
+    <value>Повтор: направление назад</value>
+  </data>
+  <data name="Function.ReplaySetDirectionForward" xml:space="preserve">
+    <value>Повтор: направление вперёд</value>
+  </data>
+  <data name="Function.ReplaySetLastEventText" xml:space="preserve">
+    <value>Повтор: текст последнего</value>
+  </data>
+  <data name="Function.ReplaySetLastEventTextCamera" xml:space="preserve">
+    <value>Повтор: текст последнего + камера</value>
+  </data>
+  <data name="Function.ReplaySetSelectedEventText" xml:space="preserve">
+    <value>Повтор: текст выбранного</value>
+  </data>
+  <data name="Function.ReplaySetSelectedEventTextCamera" xml:space="preserve">
+    <value>Повтор: текст выбранного + камера</value>
+  </data>
+  <data name="Function.ReplaySetSpeed" xml:space="preserve">
+    <value>Повтор: установить скорость</value>
+  </data>
+  <data name="Function.ReplaySetTimecode" xml:space="preserve">
+    <value>Повтор: установить таймкод</value>
+  </data>
+  <data name="Function.ReplayShowHide" xml:space="preserve">
+    <value>Повтор: показать/скрыть</value>
+  </data>
+  <data name="Function.ReplayStartRecording" xml:space="preserve">
+    <value>Повтор: начать запись</value>
+  </data>
+  <data name="Function.ReplayStartStopRecording" xml:space="preserve">
+    <value>Повтор: начать/остановить запись</value>
+  </data>
+  <data name="Function.ReplayStopEvents" xml:space="preserve">
+    <value>Повтор: остановить события</value>
+  </data>
+  <data name="Function.ReplayStopRecording" xml:space="preserve">
+    <value>Повтор: остановить запись</value>
+  </data>
+  <data name="Function.ReplaySwapChannels" xml:space="preserve">
+    <value>Повтор: поменять каналы</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera1" xml:space="preserve">
+    <value>Переключить камеру 1 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera2" xml:space="preserve">
+    <value>Переключить камеру 2 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera3" xml:space="preserve">
+    <value>Переключить камеру 3 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera4" xml:space="preserve">
+    <value>Переключить камеру 4 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera5" xml:space="preserve">
+    <value>Переключить камеру 5 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera6" xml:space="preserve">
+    <value>Переключить камеру 6 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera7" xml:space="preserve">
+    <value>Переключить камеру 7 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera8" xml:space="preserve">
+    <value>Переключить камеру 8 последнего события</value>
+  </data>
+  <data name="Function.ReplayToggleQuadMode" xml:space="preserve">
+    <value>Повтор: переключить квадро-режим</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera1" xml:space="preserve">
+    <value>Переключить камеру 1 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera2" xml:space="preserve">
+    <value>Переключить камеру 2 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera3" xml:space="preserve">
+    <value>Переключить камеру 3 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera4" xml:space="preserve">
+    <value>Переключить камеру 4 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera5" xml:space="preserve">
+    <value>Переключить камеру 5 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera6" xml:space="preserve">
+    <value>Переключить камеру 6 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera7" xml:space="preserve">
+    <value>Переключить камеру 7 выбранного события</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera8" xml:space="preserve">
+    <value>Переключить камеру 8 выбранного события</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedInPoint" xml:space="preserve">
+    <value>Повтор: обновить точку входа</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedOutPoint" xml:space="preserve">
+    <value>Повтор: обновить точку выхода</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeed" xml:space="preserve">
+    <value>Повтор: обновить скорость</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeedDefault" xml:space="preserve">
+    <value>Повтор: обновить скорость (по умолч.)</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeedFromValue" xml:space="preserve">
+    <value>Повтор: обновить скорость (по значению)</value>
+  </data>
+  <data name="Function.ResetInput" xml:space="preserve">
+    <value>Сбросить вход</value>
+  </data>
+  <data name="Function.Restart" xml:space="preserve">
+    <value>Перезапустить вход</value>
+  </data>
+  <data name="Function.ResumeRender" xml:space="preserve">
+    <value>Возобновить рендер</value>
+  </data>
+  <data name="Function.SavePreset" xml:space="preserve">
+    <value>Сохранить пресет</value>
+  </data>
+  <data name="Function.SaveVideoDelay" xml:space="preserve">
+    <value>Сохранить фрагмент видео-задержки</value>
+  </data>
+  <data name="Function.ScriptStart" xml:space="preserve">
+    <value>Запустить динамический скрипт</value>
+  </data>
+  <data name="Function.ScriptStartDynamic" xml:space="preserve">
+    <value>Запустить динамический скрипт</value>
+  </data>
+  <data name="Function.ScriptStop" xml:space="preserve">
+    <value>Остановить динамический скрипт</value>
+  </data>
+  <data name="Function.ScriptStopAll" xml:space="preserve">
+    <value>Остановить все скрипты</value>
+  </data>
+  <data name="Function.ScriptStopDynamic" xml:space="preserve">
+    <value>Остановить динамический скрипт</value>
+  </data>
+  <data name="Function.SelectCategory" xml:space="preserve">
+    <value>Выбрать категорию</value>
+  </data>
+  <data name="Function.SelectIndex" xml:space="preserve">
+    <value>Выбрать по индексу</value>
+  </data>
+  <data name="Function.SelectPlayList" xml:space="preserve">
+    <value>Выбрать плейлист</value>
+  </data>
+  <data name="Function.SelectTitlePreset" xml:space="preserve">
+    <value>Выбрать пресет титров</value>
+  </data>
+  <data name="Function.SendKeys" xml:space="preserve">
+    <value>Отправить клавиши в активное окно</value>
+  </data>
+  <data name="Function.SetAlpha" xml:space="preserve">
+    <value>Установить прозрачность</value>
+  </data>
+  <data name="Function.SetBalance" xml:space="preserve">
+    <value>Установить баланс</value>
+  </data>
+  <data name="Function.SetBusAVolume" xml:space="preserve">
+    <value>Громкость шины A</value>
+  </data>
+  <data name="Function.SetBusAVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины A</value>
+  </data>
+  <data name="Function.SetBusBVolume" xml:space="preserve">
+    <value>Громкость шины B</value>
+  </data>
+  <data name="Function.SetBusBVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины B</value>
+  </data>
+  <data name="Function.SetBusCVolume" xml:space="preserve">
+    <value>Громкость шины C</value>
+  </data>
+  <data name="Function.SetBusCVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины C</value>
+  </data>
+  <data name="Function.SetBusDVolume" xml:space="preserve">
+    <value>Громкость шины D</value>
+  </data>
+  <data name="Function.SetBusDVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины D</value>
+  </data>
+  <data name="Function.SetBusEVolume" xml:space="preserve">
+    <value>Громкость шины E</value>
+  </data>
+  <data name="Function.SetBusEVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины E</value>
+  </data>
+  <data name="Function.SetBusFVolume" xml:space="preserve">
+    <value>Громкость шины F</value>
+  </data>
+  <data name="Function.SetBusFVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины F</value>
+  </data>
+  <data name="Function.SetBusGVolume" xml:space="preserve">
+    <value>Громкость шины G</value>
+  </data>
+  <data name="Function.SetBusGVolumeFade" xml:space="preserve">
+    <value>Плавная громкость шины G</value>
+  </data>
+  <data name="Function.SetButtonColor" xml:space="preserve">
+    <value>Установить цвет кнопки</value>
+  </data>
+  <data name="Function.SetCCGainB" xml:space="preserve">
+    <value>Установить усиление B</value>
+  </data>
+  <data name="Function.SetCCGainG" xml:space="preserve">
+    <value>Установить усиление G</value>
+  </data>
+  <data name="Function.SetCCGainR" xml:space="preserve">
+    <value>Установить усиление R</value>
+  </data>
+  <data name="Function.SetCCGainRGB" xml:space="preserve">
+    <value>Установить усиление RGB</value>
+  </data>
+  <data name="Function.SetCCGainY" xml:space="preserve">
+    <value>Установить усиление Y</value>
+  </data>
+  <data name="Function.SetCCGammaB" xml:space="preserve">
+    <value>Установить гамму B</value>
+  </data>
+  <data name="Function.SetCCGammaG" xml:space="preserve">
+    <value>Установить гамму G</value>
+  </data>
+  <data name="Function.SetCCGammaR" xml:space="preserve">
+    <value>Установить гамму R</value>
+  </data>
+  <data name="Function.SetCCGammaRGB" xml:space="preserve">
+    <value>Установить гамму RGB</value>
+  </data>
+  <data name="Function.SetCCGammaY" xml:space="preserve">
+    <value>Установить гамму Y</value>
+  </data>
+  <data name="Function.SetCCHue" xml:space="preserve">
+    <value>Установить оттенок</value>
+  </data>
+  <data name="Function.SetCCLiftB" xml:space="preserve">
+    <value>Установить Lift B</value>
+  </data>
+  <data name="Function.SetCCLiftG" xml:space="preserve">
+    <value>Установить Lift G</value>
+  </data>
+  <data name="Function.SetCCLiftR" xml:space="preserve">
+    <value>Установить Lift R</value>
+  </data>
+  <data name="Function.SetCCLiftRGB" xml:space="preserve">
+    <value>Установить Lift RGB</value>
+  </data>
+  <data name="Function.SetCCLiftY" xml:space="preserve">
+    <value>Установить Lift Y</value>
+  </data>
+  <data name="Function.SetCCSaturation" xml:space="preserve">
+    <value>Установить насыщенность</value>
+  </data>
+  <data name="Function.SetColor" xml:space="preserve">
+    <value>Установить цвет</value>
+  </data>
+  <data name="Function.SetCountdown" xml:space="preserve">
+    <value>Установить обратный отсчёт</value>
+  </data>
+  <data name="Function.SetCrop" xml:space="preserve">
+    <value>Установить обрезку</value>
+  </data>
+  <data name="Function.SetCropX1" xml:space="preserve">
+    <value>Обрезка X1</value>
+  </data>
+  <data name="Function.SetCropX2" xml:space="preserve">
+    <value>Обрезка X2</value>
+  </data>
+  <data name="Function.SetCropY1" xml:space="preserve">
+    <value>Обрезка Y1</value>
+  </data>
+  <data name="Function.SetCropY2" xml:space="preserve">
+    <value>Обрезка Y2</value>
+  </data>
+  <data name="Function.SetDynamicInput1" xml:space="preserve">
+    <value>Установить динамический вход 1</value>
+  </data>
+  <data name="Function.SetDynamicInput2" xml:space="preserve">
+    <value>Установить динамический вход 2</value>
+  </data>
+  <data name="Function.SetDynamicInput3" xml:space="preserve">
+    <value>Установить динамический вход 3</value>
+  </data>
+  <data name="Function.SetDynamicInput4" xml:space="preserve">
+    <value>Установить динамический вход 4</value>
+  </data>
+  <data name="Function.SetDynamicValue1" xml:space="preserve">
+    <value>Установить динамическое значение 1</value>
+  </data>
+  <data name="Function.SetDynamicValue2" xml:space="preserve">
+    <value>Установить динамическое значение 2</value>
+  </data>
+  <data name="Function.SetDynamicValue3" xml:space="preserve">
+    <value>Установить динамическое значение 3</value>
+  </data>
+  <data name="Function.SetDynamicValue4" xml:space="preserve">
+    <value>Установить динамическое значение 4</value>
+  </data>
+  <data name="Function.SetEffect1Strength" xml:space="preserve">
+    <value>Сила эффекта 1</value>
+  </data>
+  <data name="Function.SetEffect2Strength" xml:space="preserve">
+    <value>Сила эффекта 2</value>
+  </data>
+  <data name="Function.SetEffect3Strength" xml:space="preserve">
+    <value>Сила эффекта 3</value>
+  </data>
+  <data name="Function.SetEffect4Strength" xml:space="preserve">
+    <value>Сила эффекта 4</value>
+  </data>
+  <data name="Function.SetFader" xml:space="preserve">
+    <value>Установить главный фейдер</value>
+  </data>
+  <data name="Function.SetFrameDelay" xml:space="preserve">
+    <value>Установить задержку кадра</value>
+  </data>
+  <data name="Function.SetGain" xml:space="preserve">
+    <value>Установить усиление</value>
+  </data>
+  <data name="Function.SetGainChannel1" xml:space="preserve">
+    <value>Усиление канала 1</value>
+  </data>
+  <data name="Function.SetGainChannel2" xml:space="preserve">
+    <value>Усиление канала 2</value>
+  </data>
+  <data name="Function.SetGlobalVariable" xml:space="preserve">
+    <value>Установить глобальную переменную</value>
+  </data>
+  <data name="Function.SetHeadphonesVolume" xml:space="preserve">
+    <value>Установить громкость наушников</value>
+  </data>
+  <data name="Function.SetImage" xml:space="preserve">
+    <value>Установить изображение</value>
+  </data>
+  <data name="Function.SetImageVisible" xml:space="preserve">
+    <value>Переключить видимость изображения</value>
+  </data>
+  <data name="Function.SetImageVisibleOff" xml:space="preserve">
+    <value>Скрыть изображение</value>
+  </data>
+  <data name="Function.SetImageVisibleOn" xml:space="preserve">
+    <value>Показать изображение</value>
+  </data>
+  <data name="Function.SetInputName" xml:space="preserve">
+    <value>Установить имя входа</value>
+  </data>
+  <data name="Function.SetLayer" xml:space="preserve">
+    <value>Установить слой</value>
+  </data>
+  <data name="Function.SetLayer10Crop" xml:space="preserve">
+    <value>Слой 10 обрезка</value>
+  </data>
+  <data name="Function.SetLayer10CropX1" xml:space="preserve">
+    <value>Слой 10 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer10CropX2" xml:space="preserve">
+    <value>Слой 10 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer10CropY1" xml:space="preserve">
+    <value>Слой 10 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer10CropY2" xml:space="preserve">
+    <value>Слой 10 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer10Height" xml:space="preserve">
+    <value>Слой 10 высота</value>
+  </data>
+  <data name="Function.SetLayer10PanX" xml:space="preserve">
+    <value>Слой 10 панорама X</value>
+  </data>
+  <data name="Function.SetLayer10PanY" xml:space="preserve">
+    <value>Слой 10 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer10Rectangle" xml:space="preserve">
+    <value>Слой 10 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer10Width" xml:space="preserve">
+    <value>Слой 10 ширина</value>
+  </data>
+  <data name="Function.SetLayer10X" xml:space="preserve">
+    <value>Слой 10 позиция X</value>
+  </data>
+  <data name="Function.SetLayer10Y" xml:space="preserve">
+    <value>Слой 10 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer10Zoom" xml:space="preserve">
+    <value>Слой 10 масштаб</value>
+  </data>
+  <data name="Function.SetLayer1Crop" xml:space="preserve">
+    <value>Слой 1 обрезка</value>
+  </data>
+  <data name="Function.SetLayer1CropX1" xml:space="preserve">
+    <value>Слой 1 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer1CropX2" xml:space="preserve">
+    <value>Слой 1 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer1CropY1" xml:space="preserve">
+    <value>Слой 1 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer1CropY2" xml:space="preserve">
+    <value>Слой 1 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer1Height" xml:space="preserve">
+    <value>Слой 1 высота</value>
+  </data>
+  <data name="Function.SetLayer1PanX" xml:space="preserve">
+    <value>Слой 1 панорама X</value>
+  </data>
+  <data name="Function.SetLayer1PanY" xml:space="preserve">
+    <value>Слой 1 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer1Rectangle" xml:space="preserve">
+    <value>Слой 1 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer1Width" xml:space="preserve">
+    <value>Слой 1 ширина</value>
+  </data>
+  <data name="Function.SetLayer1X" xml:space="preserve">
+    <value>Слой 1 позиция X</value>
+  </data>
+  <data name="Function.SetLayer1Y" xml:space="preserve">
+    <value>Слой 1 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer1Zoom" xml:space="preserve">
+    <value>Слой 1 масштаб</value>
+  </data>
+  <data name="Function.SetLayer2Crop" xml:space="preserve">
+    <value>Слой 2 обрезка</value>
+  </data>
+  <data name="Function.SetLayer2CropX1" xml:space="preserve">
+    <value>Слой 2 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer2CropX2" xml:space="preserve">
+    <value>Слой 2 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer2CropY1" xml:space="preserve">
+    <value>Слой 2 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer2CropY2" xml:space="preserve">
+    <value>Слой 2 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer2Height" xml:space="preserve">
+    <value>Слой 2 высота</value>
+  </data>
+  <data name="Function.SetLayer2PanX" xml:space="preserve">
+    <value>Слой 2 панорама X</value>
+  </data>
+  <data name="Function.SetLayer2PanY" xml:space="preserve">
+    <value>Слой 2 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer2Rectangle" xml:space="preserve">
+    <value>Слой 2 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer2Width" xml:space="preserve">
+    <value>Слой 2 ширина</value>
+  </data>
+  <data name="Function.SetLayer2X" xml:space="preserve">
+    <value>Слой 2 позиция X</value>
+  </data>
+  <data name="Function.SetLayer2Y" xml:space="preserve">
+    <value>Слой 2 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer2Zoom" xml:space="preserve">
+    <value>Слой 2 масштаб</value>
+  </data>
+  <data name="Function.SetLayer3Crop" xml:space="preserve">
+    <value>Слой 3 обрезка</value>
+  </data>
+  <data name="Function.SetLayer3CropX1" xml:space="preserve">
+    <value>Слой 3 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer3CropX2" xml:space="preserve">
+    <value>Слой 3 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer3CropY1" xml:space="preserve">
+    <value>Слой 3 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer3CropY2" xml:space="preserve">
+    <value>Слой 3 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer3Height" xml:space="preserve">
+    <value>Слой 3 высота</value>
+  </data>
+  <data name="Function.SetLayer3PanX" xml:space="preserve">
+    <value>Слой 3 панорама X</value>
+  </data>
+  <data name="Function.SetLayer3PanY" xml:space="preserve">
+    <value>Слой 3 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer3Rectangle" xml:space="preserve">
+    <value>Слой 3 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer3Width" xml:space="preserve">
+    <value>Слой 3 ширина</value>
+  </data>
+  <data name="Function.SetLayer3X" xml:space="preserve">
+    <value>Слой 3 позиция X</value>
+  </data>
+  <data name="Function.SetLayer3Y" xml:space="preserve">
+    <value>Слой 3 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer3Zoom" xml:space="preserve">
+    <value>Слой 3 масштаб</value>
+  </data>
+  <data name="Function.SetLayer4Crop" xml:space="preserve">
+    <value>Слой 4 обрезка</value>
+  </data>
+  <data name="Function.SetLayer4CropX1" xml:space="preserve">
+    <value>Слой 4 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer4CropX2" xml:space="preserve">
+    <value>Слой 4 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer4CropY1" xml:space="preserve">
+    <value>Слой 4 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer4CropY2" xml:space="preserve">
+    <value>Слой 4 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer4Height" xml:space="preserve">
+    <value>Слой 4 высота</value>
+  </data>
+  <data name="Function.SetLayer4PanX" xml:space="preserve">
+    <value>Слой 4 панорама X</value>
+  </data>
+  <data name="Function.SetLayer4PanY" xml:space="preserve">
+    <value>Слой 4 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer4Rectangle" xml:space="preserve">
+    <value>Слой 4 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer4Width" xml:space="preserve">
+    <value>Слой 4 ширина</value>
+  </data>
+  <data name="Function.SetLayer4X" xml:space="preserve">
+    <value>Слой 4 позиция X</value>
+  </data>
+  <data name="Function.SetLayer4Y" xml:space="preserve">
+    <value>Слой 4 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer4Zoom" xml:space="preserve">
+    <value>Слой 4 масштаб</value>
+  </data>
+  <data name="Function.SetLayer5Crop" xml:space="preserve">
+    <value>Слой 5 обрезка</value>
+  </data>
+  <data name="Function.SetLayer5CropX1" xml:space="preserve">
+    <value>Слой 5 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer5CropX2" xml:space="preserve">
+    <value>Слой 5 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer5CropY1" xml:space="preserve">
+    <value>Слой 5 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer5CropY2" xml:space="preserve">
+    <value>Слой 5 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer5Height" xml:space="preserve">
+    <value>Слой 5 высота</value>
+  </data>
+  <data name="Function.SetLayer5PanX" xml:space="preserve">
+    <value>Слой 5 панорама X</value>
+  </data>
+  <data name="Function.SetLayer5PanY" xml:space="preserve">
+    <value>Слой 5 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer5Rectangle" xml:space="preserve">
+    <value>Слой 5 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer5Width" xml:space="preserve">
+    <value>Слой 5 ширина</value>
+  </data>
+  <data name="Function.SetLayer5X" xml:space="preserve">
+    <value>Слой 5 позиция X</value>
+  </data>
+  <data name="Function.SetLayer5Y" xml:space="preserve">
+    <value>Слой 5 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer5Zoom" xml:space="preserve">
+    <value>Слой 5 масштаб</value>
+  </data>
+  <data name="Function.SetLayer6Crop" xml:space="preserve">
+    <value>Слой 6 обрезка</value>
+  </data>
+  <data name="Function.SetLayer6CropX1" xml:space="preserve">
+    <value>Слой 6 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer6CropX2" xml:space="preserve">
+    <value>Слой 6 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer6CropY1" xml:space="preserve">
+    <value>Слой 6 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer6CropY2" xml:space="preserve">
+    <value>Слой 6 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer6Height" xml:space="preserve">
+    <value>Слой 6 высота</value>
+  </data>
+  <data name="Function.SetLayer6PanX" xml:space="preserve">
+    <value>Слой 6 панорама X</value>
+  </data>
+  <data name="Function.SetLayer6PanY" xml:space="preserve">
+    <value>Слой 6 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer6Rectangle" xml:space="preserve">
+    <value>Слой 6 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer6Width" xml:space="preserve">
+    <value>Слой 6 ширина</value>
+  </data>
+  <data name="Function.SetLayer6X" xml:space="preserve">
+    <value>Слой 6 позиция X</value>
+  </data>
+  <data name="Function.SetLayer6Y" xml:space="preserve">
+    <value>Слой 6 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer6Zoom" xml:space="preserve">
+    <value>Слой 6 масштаб</value>
+  </data>
+  <data name="Function.SetLayer7Crop" xml:space="preserve">
+    <value>Слой 7 обрезка</value>
+  </data>
+  <data name="Function.SetLayer7CropX1" xml:space="preserve">
+    <value>Слой 7 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer7CropX2" xml:space="preserve">
+    <value>Слой 7 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer7CropY1" xml:space="preserve">
+    <value>Слой 7 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer7CropY2" xml:space="preserve">
+    <value>Слой 7 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer7Height" xml:space="preserve">
+    <value>Слой 7 высота</value>
+  </data>
+  <data name="Function.SetLayer7PanX" xml:space="preserve">
+    <value>Слой 7 панорама X</value>
+  </data>
+  <data name="Function.SetLayer7PanY" xml:space="preserve">
+    <value>Слой 7 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer7Rectangle" xml:space="preserve">
+    <value>Слой 7 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer7Width" xml:space="preserve">
+    <value>Слой 7 ширина</value>
+  </data>
+  <data name="Function.SetLayer7X" xml:space="preserve">
+    <value>Слой 7 позиция X</value>
+  </data>
+  <data name="Function.SetLayer7Y" xml:space="preserve">
+    <value>Слой 7 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer7Zoom" xml:space="preserve">
+    <value>Слой 7 масштаб</value>
+  </data>
+  <data name="Function.SetLayer8Crop" xml:space="preserve">
+    <value>Слой 8 обрезка</value>
+  </data>
+  <data name="Function.SetLayer8CropX1" xml:space="preserve">
+    <value>Слой 8 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer8CropX2" xml:space="preserve">
+    <value>Слой 8 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer8CropY1" xml:space="preserve">
+    <value>Слой 8 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer8CropY2" xml:space="preserve">
+    <value>Слой 8 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer8Height" xml:space="preserve">
+    <value>Слой 8 высота</value>
+  </data>
+  <data name="Function.SetLayer8PanX" xml:space="preserve">
+    <value>Слой 8 панорама X</value>
+  </data>
+  <data name="Function.SetLayer8PanY" xml:space="preserve">
+    <value>Слой 8 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer8Rectangle" xml:space="preserve">
+    <value>Слой 8 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer8Width" xml:space="preserve">
+    <value>Слой 8 ширина</value>
+  </data>
+  <data name="Function.SetLayer8X" xml:space="preserve">
+    <value>Слой 8 позиция X</value>
+  </data>
+  <data name="Function.SetLayer8Y" xml:space="preserve">
+    <value>Слой 8 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer8Zoom" xml:space="preserve">
+    <value>Слой 8 масштаб</value>
+  </data>
+  <data name="Function.SetLayer9Crop" xml:space="preserve">
+    <value>Слой 9 обрезка</value>
+  </data>
+  <data name="Function.SetLayer9CropX1" xml:space="preserve">
+    <value>Слой 9 обрезка X1</value>
+  </data>
+  <data name="Function.SetLayer9CropX2" xml:space="preserve">
+    <value>Слой 9 обрезка X2</value>
+  </data>
+  <data name="Function.SetLayer9CropY1" xml:space="preserve">
+    <value>Слой 9 обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayer9CropY2" xml:space="preserve">
+    <value>Слой 9 обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayer9Height" xml:space="preserve">
+    <value>Слой 9 высота</value>
+  </data>
+  <data name="Function.SetLayer9PanX" xml:space="preserve">
+    <value>Слой 9 панорама X</value>
+  </data>
+  <data name="Function.SetLayer9PanY" xml:space="preserve">
+    <value>Слой 9 панорама Y</value>
+  </data>
+  <data name="Function.SetLayer9Rectangle" xml:space="preserve">
+    <value>Слой 9 прямоугольник</value>
+  </data>
+  <data name="Function.SetLayer9Width" xml:space="preserve">
+    <value>Слой 9 ширина</value>
+  </data>
+  <data name="Function.SetLayer9X" xml:space="preserve">
+    <value>Слой 9 позиция X</value>
+  </data>
+  <data name="Function.SetLayer9Y" xml:space="preserve">
+    <value>Слой 9 позиция Y</value>
+  </data>
+  <data name="Function.SetLayer9Zoom" xml:space="preserve">
+    <value>Слой 9 масштаб</value>
+  </data>
+  <data name="Function.SetLayerAnimated" xml:space="preserve">
+    <value>Анимированный слой</value>
+  </data>
+  <data name="Function.SetLayerDynamicCrop" xml:space="preserve">
+    <value>Динамический слой обрезка</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropX1" xml:space="preserve">
+    <value>Динамический слой обрезка X1</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropX2" xml:space="preserve">
+    <value>Динамический слой обрезка X2</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropY1" xml:space="preserve">
+    <value>Динамический слой обрезка Y1</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropY2" xml:space="preserve">
+    <value>Динамический слой обрезка Y2</value>
+  </data>
+  <data name="Function.SetLayerDynamicHeight" xml:space="preserve">
+    <value>Динамический слой высота</value>
+  </data>
+  <data name="Function.SetLayerDynamicPanX" xml:space="preserve">
+    <value>Динамический слой панорама X</value>
+  </data>
+  <data name="Function.SetLayerDynamicPanY" xml:space="preserve">
+    <value>Динамический слой панорама Y</value>
+  </data>
+  <data name="Function.SetLayerDynamicRectangle" xml:space="preserve">
+    <value>Динамический слой прямоугольник</value>
+  </data>
+  <data name="Function.SetLayerDynamicWidth" xml:space="preserve">
+    <value>Динамический слой ширина</value>
+  </data>
+  <data name="Function.SetLayerDynamicX" xml:space="preserve">
+    <value>Динамический слой позиция X</value>
+  </data>
+  <data name="Function.SetLayerDynamicY" xml:space="preserve">
+    <value>Динамический слой позиция Y</value>
+  </data>
+  <data name="Function.SetLayerDynamicZoom" xml:space="preserve">
+    <value>Динамический слой масштаб</value>
+  </data>
+  <data name="Function.SetMasterVolume" xml:space="preserve">
+    <value>Установить главную громкость</value>
+  </data>
+  <data name="Function.SetMasterVolumeFade" xml:space="preserve">
+    <value>Плавная главная громкость</value>
+  </data>
+  <data name="Function.SetMultiViewOverlay" xml:space="preserve">
+    <value>Установить наложение мульти-вида</value>
+  </data>
+  <data name="Function.SetOutput2" xml:space="preserve">
+    <value>Установить выход 2</value>
+  </data>
+  <data name="Function.SetOutput3" xml:space="preserve">
+    <value>Установить выход 3</value>
+  </data>
+  <data name="Function.SetOutput4" xml:space="preserve">
+    <value>Установить выход 4</value>
+  </data>
+  <data name="Function.SetOutputExternal2" xml:space="preserve">
+    <value>Установить внешний выход 2</value>
+  </data>
+  <data name="Function.SetOutputFullscreen" xml:space="preserve">
+    <value>Установить полный экран</value>
+  </data>
+  <data name="Function.SetOutputFullscreen2" xml:space="preserve">
+    <value>Установить полный экран 2</value>
+  </data>
+  <data name="Function.SetPage" xml:space="preserve">
+    <value>Установить страницу</value>
+  </data>
+  <data name="Function.SetPanX" xml:space="preserve">
+    <value>Установить панораму X</value>
+  </data>
+  <data name="Function.SetPanY" xml:space="preserve">
+    <value>Установить панораму Y</value>
+  </data>
+  <data name="Function.SetPictureEffect" xml:space="preserve">
+    <value>Установить эффект изображения</value>
+  </data>
+  <data name="Function.SetPictureEffectDuration" xml:space="preserve">
+    <value>Длительность эффекта изображения</value>
+  </data>
+  <data name="Function.SetPictureTransition" xml:space="preserve">
+    <value>Переход изображения</value>
+  </data>
+  <data name="Function.SetPosition" xml:space="preserve">
+    <value>Установить позицию</value>
+  </data>
+  <data name="Function.SetRate" xml:space="preserve">
+    <value>Установить скорость</value>
+  </data>
+  <data name="Function.SetRateSlowMotion" xml:space="preserve">
+    <value>Установить скорость слоу-мо</value>
+  </data>
+  <data name="Function.SetStingerGTInput1" xml:space="preserve">
+    <value>Установить GT вход Stinger 1</value>
+  </data>
+  <data name="Function.SetStingerGTInput2" xml:space="preserve">
+    <value>Установить GT вход Stinger 2</value>
+  </data>
+  <data name="Function.SetStingerGTInput3" xml:space="preserve">
+    <value>Установить GT вход Stinger 3</value>
+  </data>
+  <data name="Function.SetStingerGTInput4" xml:space="preserve">
+    <value>Установить GT вход Stinger 4</value>
+  </data>
+  <data name="Function.SetStingerGTInput5" xml:space="preserve">
+    <value>Установить GT вход Stinger 5</value>
+  </data>
+  <data name="Function.SetStingerGTInput6" xml:space="preserve">
+    <value>Установить GT вход Stinger 6</value>
+  </data>
+  <data name="Function.SetStingerGTInput7" xml:space="preserve">
+    <value>Установить GT вход Stinger 7</value>
+  </data>
+  <data name="Function.SetStingerGTInput8" xml:space="preserve">
+    <value>Установить GT вход Stinger 8</value>
+  </data>
+  <data name="Function.SetText" xml:space="preserve">
+    <value>Установить текст</value>
+  </data>
+  <data name="Function.SetTextColour" xml:space="preserve">
+    <value>Установить цвет текста</value>
+  </data>
+  <data name="Function.SetTextVisible" xml:space="preserve">
+    <value>Переключить видимость текста</value>
+  </data>
+  <data name="Function.SetTextVisibleOff" xml:space="preserve">
+    <value>Скрыть текст</value>
+  </data>
+  <data name="Function.SetTextVisibleOn" xml:space="preserve">
+    <value>Показать текст</value>
+  </data>
+  <data name="Function.SetTickerSpeed" xml:space="preserve">
+    <value>Установить скорость бегущей строки</value>
+  </data>
+  <data name="Function.SetTransitionDuration1" xml:space="preserve">
+    <value>Установить длительность перехода 1</value>
+  </data>
+  <data name="Function.SetTransitionDuration2" xml:space="preserve">
+    <value>Установить длительность перехода 2</value>
+  </data>
+  <data name="Function.SetTransitionDuration3" xml:space="preserve">
+    <value>Установить длительность перехода 3</value>
+  </data>
+  <data name="Function.SetTransitionDuration4" xml:space="preserve">
+    <value>Установить длительность перехода 4</value>
+  </data>
+  <data name="Function.SetTransitionEffect1" xml:space="preserve">
+    <value>Установить эффект перехода 1</value>
+  </data>
+  <data name="Function.SetTransitionEffect2" xml:space="preserve">
+    <value>Установить эффект перехода 2</value>
+  </data>
+  <data name="Function.SetTransitionEffect3" xml:space="preserve">
+    <value>Установить эффект перехода 3</value>
+  </data>
+  <data name="Function.SetTransitionEffect4" xml:space="preserve">
+    <value>Установить эффект перехода 4</value>
+  </data>
+  <data name="Function.SetVariable" xml:space="preserve">
+    <value>Установить локальную переменную</value>
+  </data>
+  <data name="Function.SetVolume" xml:space="preserve">
+    <value>Установить громкость</value>
+  </data>
+  <data name="Function.SetVolumeBusMixer" xml:space="preserve">
+    <value>Громкость микшера шины </value>
+  </data>
+  <data name="Function.SetVolumeBusMixerA" xml:space="preserve">
+    <value>Громкость микшера шины A</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerB" xml:space="preserve">
+    <value>Громкость микшера шины B</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerC" xml:space="preserve">
+    <value>Громкость микшера шины C</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerD" xml:space="preserve">
+    <value>Громкость микшера шины D</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerE" xml:space="preserve">
+    <value>Громкость микшера шины E</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerF" xml:space="preserve">
+    <value>Громкость микшера шины F</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerG" xml:space="preserve">
+    <value>Громкость микшера шины G</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerM" xml:space="preserve">
+    <value>Громкость микшера шины мастер</value>
+  </data>
+  <data name="Function.SetVolumeChannel1" xml:space="preserve">
+    <value>Громкость канала 1</value>
+  </data>
+  <data name="Function.SetVolumeChannel2" xml:space="preserve">
+    <value>Громкость канала 2</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer" xml:space="preserve">
+    <value>Установить громкость микшера каналов</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer1" xml:space="preserve">
+    <value>Громкость микшера канала 1</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer10" xml:space="preserve">
+    <value>Громкость микшера канала 10</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer11" xml:space="preserve">
+    <value>Громкость микшера канала 11</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer12" xml:space="preserve">
+    <value>Громкость микшера канала 12</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer13" xml:space="preserve">
+    <value>Громкость микшера канала 13</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer14" xml:space="preserve">
+    <value>Громкость микшера канала 14</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer15" xml:space="preserve">
+    <value>Громкость микшера канала 15</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer16" xml:space="preserve">
+    <value>Громкость микшера канала 16</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer2" xml:space="preserve">
+    <value>Громкость микшера канала 2</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer3" xml:space="preserve">
+    <value>Громкость микшера канала 3</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer4" xml:space="preserve">
+    <value>Громкость микшера канала 4</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer5" xml:space="preserve">
+    <value>Громкость микшера канала 5</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer6" xml:space="preserve">
+    <value>Громкость микшера канала 6</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer7" xml:space="preserve">
+    <value>Громкость микшера канала 7</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer8" xml:space="preserve">
+    <value>Громкость микшера канала 8</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer9" xml:space="preserve">
+    <value>Громкость микшера канала 9</value>
+  </data>
+  <data name="Function.SetVolumeFade" xml:space="preserve">
+    <value>Плавная громкость</value>
+  </data>
+  <data name="Function.SetZoom" xml:space="preserve">
+    <value>Установить масштаб</value>
+  </data>
+  <data name="Function.SharpenOff" xml:space="preserve">
+    <value>Резкость выкл</value>
+  </data>
+  <data name="Function.SharpenOn" xml:space="preserve">
+    <value>Резкость вкл</value>
+  </data>
+  <data name="Function.Snapshot" xml:space="preserve">
+    <value>Снимок выхода</value>
+  </data>
+  <data name="Function.SnapshotInput" xml:space="preserve">
+    <value>Снимок входа</value>
+  </data>
+  <data name="Function.Solo" xml:space="preserve">
+    <value>Переключить соло</value>
+  </data>
+  <data name="Function.SoloAllOff" xml:space="preserve">
+    <value>Выключить все соло</value>
+  </data>
+  <data name="Function.SoloOff" xml:space="preserve">
+    <value>Соло выкл</value>
+  </data>
+  <data name="Function.SoloOn" xml:space="preserve">
+    <value>Соло вкл</value>
+  </data>
+  <data name="Function.SoloPFL" xml:space="preserve">
+    <value>Переключить Solo PFL</value>
+  </data>
+  <data name="Function.SoloPFLOff" xml:space="preserve">
+    <value>Solo PFL выкл</value>
+  </data>
+  <data name="Function.SoloPFLOn" xml:space="preserve">
+    <value>Solo PFL вкл</value>
+  </data>
+  <data name="Function.StartCountdown" xml:space="preserve">
+    <value>Начать обратный отсчёт</value>
+  </data>
+  <data name="Function.StartExternal" xml:space="preserve">
+    <value>Начать внешний вывод</value>
+  </data>
+  <data name="Function.StartMultiCorder" xml:space="preserve">
+    <value>Начать мультизапись</value>
+  </data>
+  <data name="Function.StartPlayList" xml:space="preserve">
+    <value>Начать плейлист</value>
+  </data>
+  <data name="Function.StartRecording" xml:space="preserve">
+    <value>Начать запись</value>
+  </data>
+  <data name="Function.StartSRTOutput" xml:space="preserve">
+    <value>Начать SRT вывод</value>
+  </data>
+  <data name="Function.StartStopExternal" xml:space="preserve">
+    <value>Начать/остановить внешний вывод</value>
+  </data>
+  <data name="Function.StartStopMultiCorder" xml:space="preserve">
+    <value>Начать/остановить мультизапись</value>
+  </data>
+  <data name="Function.StartStopRecording" xml:space="preserve">
+    <value>Начать/остановить запись</value>
+  </data>
+  <data name="Function.StartStopSRTOutput" xml:space="preserve">
+    <value>Начать/остановить SRT вывод</value>
+  </data>
+  <data name="Function.StartStopStreaming" xml:space="preserve">
+    <value>Начать/остановить трансляцию</value>
+  </data>
+  <data name="Function.StartStreaming" xml:space="preserve">
+    <value>Начать трансляцию</value>
+  </data>
+  <data name="Function.Stinger1" xml:space="preserve">
+    <value>Stinger переход 1</value>
+  </data>
+  <data name="Function.Stinger2" xml:space="preserve">
+    <value>Stinger переход 2</value>
+  </data>
+  <data name="Function.Stinger3" xml:space="preserve">
+    <value>Stinger переход 3</value>
+  </data>
+  <data name="Function.Stinger4" xml:space="preserve">
+    <value>Stinger переход 4</value>
+  </data>
+  <data name="Function.Stinger5" xml:space="preserve">
+    <value>Stinger переход 5</value>
+  </data>
+  <data name="Function.Stinger6" xml:space="preserve">
+    <value>Stinger переход 6</value>
+  </data>
+  <data name="Function.Stinger7" xml:space="preserve">
+    <value>Stinger переход 7</value>
+  </data>
+  <data name="Function.Stinger8" xml:space="preserve">
+    <value>Stinger переход 8</value>
+  </data>
+  <data name="Function.StopCountdown" xml:space="preserve">
+    <value>Остановить обратный отсчёт</value>
+  </data>
+  <data name="Function.StopExternal" xml:space="preserve">
+    <value>Остановить внешний вывод</value>
+  </data>
+  <data name="Function.StopMultiCorder" xml:space="preserve">
+    <value>Остановить мультизапись</value>
+  </data>
+  <data name="Function.StopPlayList" xml:space="preserve">
+    <value>Остановить плейлист</value>
+  </data>
+  <data name="Function.StopRecording" xml:space="preserve">
+    <value>Остановить запись</value>
+  </data>
+  <data name="Function.StopSRTOutput" xml:space="preserve">
+    <value>Остановить SRT вывод</value>
+  </data>
+  <data name="Function.StopStreaming" xml:space="preserve">
+    <value>Остановить трансляцию</value>
+  </data>
+  <data name="Function.StreamingSetKey" xml:space="preserve">
+    <value>Установить ключ трансляции</value>
+  </data>
+  <data name="Function.StreamingSetPassword" xml:space="preserve">
+    <value>Установить пароль</value>
+  </data>
+  <data name="Function.StreamingSetURL" xml:space="preserve">
+    <value>Установить URL трансляции</value>
+  </data>
+  <data name="Function.StreamingSetUsername" xml:space="preserve">
+    <value>Установить имя пользователя</value>
+  </data>
+  <data name="Function.SuspendCountdown" xml:space="preserve">
+    <value>Приостановить отсчёт</value>
+  </data>
+  <data name="Function.SwapLayerAnimated" xml:space="preserve">
+    <value>Поменять анимированные слои</value>
+  </data>
+  <data name="Function.SyncInternalButtonState" xml:space="preserve">
+    <value>Синхронизировать внутреннее состояние кнопки</value>
+  </data>
+  <data name="Function.SyncState" xml:space="preserve">
+    <value>Синхронизировать состояние</value>
+  </data>
+  <data name="Function.TitleBeginAnimation" xml:space="preserve">
+    <value>Запустить анимацию титров</value>
+  </data>
+  <data name="Function.Transition1" xml:space="preserve">
+    <value>Кнопка перехода 1</value>
+  </data>
+  <data name="Function.Transition2" xml:space="preserve">
+    <value>Кнопка перехода 2</value>
+  </data>
+  <data name="Function.Transition3" xml:space="preserve">
+    <value>Кнопка перехода 3</value>
+  </data>
+  <data name="Function.Transition4" xml:space="preserve">
+    <value>Кнопка перехода 4</value>
+  </data>
+  <data name="Function.Undo" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="Function.ValueChanged" xml:space="preserve">
+    <value>Изменилось ли значение</value>
+  </data>
+  <data name="Function.VideoCallAudioSource" xml:space="preserve">
+    <value>Аудиоисточник видеозвонка</value>
+  </data>
+  <data name="Function.VideoCallConnect" xml:space="preserve">
+    <value>Видеозвонок подключить</value>
+  </data>
+  <data name="Function.VideoCallReconnect" xml:space="preserve">
+    <value>Видеозвонок переподключить</value>
+  </data>
+  <data name="Function.VideoCallVideoSource" xml:space="preserve">
+    <value>Видеоисточник видеозвонка</value>
+  </data>
+  <data name="Function.VideoDelayStartRecording" xml:space="preserve">
+    <value>Видео-задержка начать запись</value>
+  </data>
+  <data name="Function.VideoDelayStartStopRecording" xml:space="preserve">
+    <value>Видео-задержка начать/остановить</value>
+  </data>
+  <data name="Function.VideoDelayStopRecording" xml:space="preserve">
+    <value>Видео-задержка остановить запись</value>
+  </data>
+  <data name="Function.WaitForCompletion" xml:space="preserve">
+    <value>Дождаться завершения</value>
+  </data>
+  <data name="Function.Win" xml:space="preserve">
+    <value>Выполнить WIN команду</value>
+  </data>
+  <data name="Function.WriteDurationToRecordingLog" xml:space="preserve">
+    <value>Записать длительность в журнал записи</value>
+  </data>
+  <data name="Function.ZoomJoinMeeting" xml:space="preserve">
+    <value>Подключиться к Zoom</value>
+  </data>
+  <data name="Function.ZoomMuteSelf" xml:space="preserve">
+    <value>Zoom выключить микрофон</value>
+  </data>
+  <data name="Function.ZoomSelectParticipantByName" xml:space="preserve">
+    <value>Выбрать участника Zoom по имени</value>
+  </data>
+  <data name="Function.ZoomUnMuteSelf" xml:space="preserve">
+    <value>Zoom включить микрофон</value>
   </data>
   <data name="WidgetSettings.Window.Title" xml:space="preserve">
     <value>Свойства</value>
@@ -1186,43 +3709,43 @@
     <value>-1 секунда</value>
   </data>
   <data name="Undo.ControllerLoaded" xml:space="preserve">
-    <value>Controller Loaded</value>
+    <value>Контроллер загружен</value>
   </data>
   <data name="Undo.LockChanged" xml:space="preserve">
-    <value>Widget {1}[{0}] Lock Changed</value>
+    <value>Виджет {1}[{0}]: блокировка изменена</value>
   </data>
   <data name="Undo.WidgetRemoved" xml:space="preserve">
-    <value>Widget {1}[{0}] Removed</value>
+    <value>Виджет {1}[{0}] удалён</value>
   </data>
   <data name="Undo.WidgetCopied" xml:space="preserve">
-    <value>Widget Copied</value>
+    <value>Виджет скопирован</value>
   </data>
   <data name="Undo.WidgetPageChanged" xml:space="preserve">
-    <value>Widget Page Changed</value>
+    <value>Страница виджета изменена</value>
   </data>
   <data name="Undo.WidgetCaptionShowHidden" xml:space="preserve">
-    <value>Widget Caption Showed Or Hidden</value>
+    <value>Заголовок виджета показан или скрыт</value>
   </data>
   <data name="Undo.WidgetPropertiesChanged" xml:space="preserve">
-    <value>Widget {1}[{0}] Properties Changed</value>
+    <value>Виджет {1}[{0}]: свойства изменены</value>
   </data>
   <data name="Undo.WidgetCreated" xml:space="preserve">
-    <value>Widget [{0}] Created</value>
+    <value>Виджет [{0}] создан</value>
   </data>
   <data name="Undo.WidgetCreatedFromTemplate" xml:space="preserve">
-    <value>Widget Created From Template {0}</value>
+    <value>Виджет создан из шаблона {0}</value>
   </data>
   <data name="Undo.ControllerCreated" xml:space="preserve">
-    <value>Controller Created</value>
+    <value>Контроллер создан</value>
   </data>
   <data name="Undo.WidgetMoved" xml:space="preserve">
-    <value>Widget Moved</value>
+    <value>Виджет перемещён</value>
   </data>
   <data name="Undo.WidgetResized" xml:space="preserve">
-    <value>Widget Resized</value>
+    <value>Размер виджета изменён</value>
   </data>
   <data name="Undo.WidgetsDuplicated" xml:space="preserve">
-    <value>Widgets Duplicated</value>
+    <value>Виджеты дублированы</value>
   </data>
   <data name="MainWindow.StatusBar.ShowLinks" xml:space="preserve">
     <value>Отображать связи</value>
@@ -1302,6 +3825,30 @@
   </data>
   <data name="Culture.Available" xml:space="preserve">
     <value>_</value>
+  </data>
+  <data name="DataProvider.Name.Default" xml:space="preserve">
+    <value>По умолчанию</value>
+  </data>
+  <data name="DataProvider.Name.ExcelData" xml:space="preserve">
+    <value>Данные Excel</value>
+  </data>
+  <data name="DataProvider.Name.XMLData" xml:space="preserve">
+    <value>Данные XML</value>
+  </data>
+  <data name="DataProvider.Name.JSONData" xml:space="preserve">
+    <value>Данные JSON</value>
+  </data>
+  <data name="DataProvider.Name.GoogleSheetsData" xml:space="preserve">
+    <value>Данные Google Таблиц</value>
+  </data>
+  <data name="DataProvider.Name.NDIMonitor" xml:space="preserve">
+    <value>Монитор NDI</value>
+  </data>
+  <data name="DataProvider.Name.FileSystemData" xml:space="preserve">
+    <value>Данные файловой системы</value>
+  </data>
+  <data name="DataProvider.Name.WeatherData" xml:space="preserve">
+    <value>Данные погоды</value>
   </data>
   <data name="DataProvider.Excel.FilePath" xml:space="preserve">
     <value>Путь к файлу</value>

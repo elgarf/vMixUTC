@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -95,6 +95,17 @@ namespace vMixControllerSkin.Localization
                 if (entry.Value?.ToString() == value && entry.Key.ToString().StartsWith(keypart))
                     return value;
             return null;
+        }
+
+        /// <summary>
+        /// Returns the localized string for the key, falling back to the original
+        /// (untranslated) string when the key is missing. This avoids showing the
+        /// "!key!" placeholder for values that have no translation yet.
+        /// </summary>
+        public string GetLocalizedOrOriginal(string key, string original)
+        {
+            var value = this[key];
+            return value == $"!{key}!" ? original : value;
         }
 
         public void InitializeFromSettings()

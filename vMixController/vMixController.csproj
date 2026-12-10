@@ -446,6 +446,7 @@
 		</Compile>
 		<Compile Include="Converters\ColorToColorFromListConverter.cs" />
 		<Compile Include="Converters\ContentToVisibilityConverter.cs" />
+		<Compile Include="Converters\CultureDisplayNameConverter.cs" />
 		<Compile Include="Converters\BitToVisibilityConverter.cs" />
 		<Compile Include="Converters\AudiobusToBoolConverter.cs" />
 		<Compile Include="Converters\AudiobusToVisibilityConverter.cs" />

@@ -49,7 +49,7 @@ namespace vMixController.Classes
 
         public object Clone()
         {
-            return new Pair<T>() { A = (T)ObjectCopier.Copy(A) };
+            return new Pair<T>() { A = (T)ObjectCopier.Copy(A), B = (T)ObjectCopier.Copy(B) };
         }
 
         public T B

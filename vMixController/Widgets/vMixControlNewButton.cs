@@ -61,8 +61,6 @@ namespace vMixController.Widgets
         [NonSerialized]
         int _lastHandledStateRecalcVersion = -1;
 
-        static List<vMixControlButton> _instances = new List<vMixControlButton>();
-
         private bool _hasScriptErrors = false;
 
         /// <summary>
@@ -582,8 +580,7 @@ namespace vMixController.Widgets
 
             try
             {
-                //await Task.Run(() => ExecutionThread((object)state, cancellationToken), cancellationToken);
-                await ExecutionThread((object)state, cancellationToken);
+                await Task.Run(() => ExecutionThread((object)state, cancellationToken), cancellationToken);
             }
             catch (OperationCanceledException)
             {
@@ -623,6 +620,16 @@ namespace vMixController.Widgets
                     ?? (_executePushOn = new RelayCommand<object>(
                     (p) =>
                     {
+                        // P0-2 (Issue #76): suppress mouse events promoted from touch to fix double-triggered touch buttons.
+                        // The button template binds both TouchDown/TouchUp and PreviewMouseLeftButtonDown/Up, and nothing in
+                        // this repo marks touch as Handled, so WPF promotes every touch into a full mouse event (including the
+                        // Preview tunnel phase) and one physical touch executes twice (Toggle does not flip, scripts run twice).
+                        // Assumption: the button always receives its own TouchDown/TouchUp (the ancestor MainScrollViewer only
+                        // listens in and never sets Handled). If touch events ever start being marked Handled elsewhere, this
+                        // guard would disable the button entirely; in that case switch to a de-duplicating implementation that
+                        // suppresses promoted mouse events only after touch has fired.
+                        // The check requires TabletDevice.Type == Touch: a pen press raises only StylusDown and never TouchDown,
+                        // and its only entry point is this promoted mouse path, so testing StylusDevice != null alone would break pens.
                         //MouseEventArgs
 
                         switch (Style)
@@ -657,6 +664,8 @@ namespace vMixController.Widgets
                     ?? (_executePushOff = new RelayCommand<object>(
                     (p) =>
                     {
+                        // P0-2 (Issue #76): same as ExecutePushOn - suppress mouse events promoted from touch, see the note above.
+                        if (p is MouseButtonEventArgs mbe && mbe.StylusDevice?.TabletDevice?.Type == TabletDeviceType.Touch) return;
                         Mouse.Capture(null);
                         switch (Style)
                         {
@@ -878,8 +887,7 @@ namespace vMixController.Widgets
             string expression = cmd.Value;
             AddLog("CONDITION CHECK {0}", expression);
             bool result = false;
-            if (vMixControlButtonHelper.CalculateExpression<bool>(expression, PopulateVariables, ExpressionEvaluateFunction, out result))
-                return false;
+            vMixControlButtonHelper.CalculateExpression<bool>(expression, PopulateVariables, ExpressionEvaluateFunction, out result);
             return result;
         }
 
@@ -898,13 +906,16 @@ namespace vMixController.Widgets
             var inputNumberByKey = state?.Inputs?.GroupBy(x => x.Key)
                 .ToDictionary(g => g.Key, g => (int?)g.First().Number)
                 ?? new Dictionary<string, int?>();
-            for (int _pointer = 0; _pointer < _commands.Count; _pointer++)
+            // Снимок коллекции команд, чтобы её изменение пользователем во время выполнения
+            // не приводило к InvalidOperationException при обращении к ObservableCollection.
+            var commands = _commands.ToList();
+            for (int _pointer = 0; _pointer < commands.Count; _pointer++)
             {
                 cancellationToken.ThrowIfCancellationRequested();
                 int parameter = 0;
                 string strparameter = "";
                 bool? conditionResult = null;
-                var cmd = _commands[_pointer];
+                var cmd = commands[_pointer];
                 object cachedObjectParameter = null;
                 bool cachedObjectParameterSet = false;
                 object GetObjectParameter()
@@ -994,7 +1005,8 @@ namespace vMixController.Widgets
                                 }
                                 vMixControlButtonHelper.CalculateExpression<int>(cmd.SelectedIndex, PopulateVariables, ExpressionEvaluateFunction, out parameter);
                                 AddLog("{2}) GOTO {0} [{1}]", cmd.SelectedIndex, parameter, _pointer + 1);
-                                _pointer = parameter - 1;
+                                if (parameter >= 0 && parameter < commands.Count)
+                                    _pointer = parameter - 1;
                                 _jumpCount++;
                                 break;
                             case NewNativeFunctions.EXECLINK:
@@ -1110,23 +1122,26 @@ namespace vMixController.Widgets
                         }
 
                         vMixControlButtonHelper.CalculateExpression(cmd.SelectedIndex, PopulateVariables, ExpressionEvaluateFunction, out string index);
+                        vMixControlButtonHelper.CalculateExpression(cmd.SelectedName, PopulateVariables, ExpressionEvaluateFunction, out string selectedName);
+                        if (string.IsNullOrEmpty(selectedName))
+                            selectedName = cmd.SelectedName;
 
                         var formatter = new XPathNewFormattingArgs(key, input.HasValue ? input.Value : -2,
                             cmd.Action.NumericValue == NumericValueType.Integer ? ((int)calculatedParameter).ToString(CultureInfo.InvariantCulture) :
                             (cmd.Action.NumericValue == NumericValueType.Float ? ((float)calculatedParameter).ToString(CultureInfo.InvariantCulture) : (string)calculatedParameter),
-                            index,
+                            index, selectedName,
                             cmd.Mix, cmd.Channel, cmd.Duration);
 
-                        var command = cmd.Action.FormatString.ReplacePlaceholdersFromObject(formatter);
+                        var command = (cmd.Action.FormatString ?? string.Empty).ReplacePlaceholdersFromObject(formatter);
 
-                        if (string.IsNullOrWhiteSpace(cmd.Action.DirectPath))
+                        if (string.IsNullOrWhiteSpace(cmd.Action.DirectPath) || !string.IsNullOrWhiteSpace(cmd.SelectedName))
                             AddLog("{2}) SEND {0} WITH RESULT {1}", command, state.SendFunction(command, false, timeout: cmd.Action.Timeout), _pointer + 1);
                         else
                         {
                             vMixControlButtonHelper.CalculateExpression(cmd.Value, PopulateVariables, ExpressionEvaluateFunction, out int p1);
 
 
-                            var path = cmd.Action.DirectPath.ReplacePlaceholdersFromObject(formatter);//string.Format(cmd.Action.DirectPath, key, p1, Dispatcher.Invoke(() => CalculateObjectParameter(cmd)), p1 - 1, input ?? 0, string.IsNullOrWhiteSpace(key) ? "" : "Input=");
+                            var path = (cmd.Action.DirectPath ?? string.Empty).ReplacePlaceholdersFromObject(formatter);//string.Format(cmd.Action.DirectPath, key, p1, Dispatcher.Invoke(() => CalculateObjectParameter(cmd)), p1 - 1, input ?? 0, string.IsNullOrWhiteSpace(key) ? "" : "Input=");
                             object value;
                             switch (cmd.Action.DirectValueType)
                             {
@@ -1154,7 +1169,9 @@ namespace vMixController.Widgets
 
                             SetValueByPath(state, path, value);
                             int flag = 0;
-                            while (GetValueByPath(state, path) != value)
+                            // Compare by value, not by reference: state properties may be boxed
+                            // value types, where reference comparison never matches.
+                            while (!Equals(GetValueByPath(state, path), value))
                             {
                                 await Task.Delay(50, cancellationToken);
                                 if (++flag > 10)

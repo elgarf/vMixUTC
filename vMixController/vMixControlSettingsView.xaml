@@ -107,7 +107,7 @@
                         <ColumnDefinition/>
                     </Grid.ColumnDefinitions>
 					<TextBlock Style="{StaticResource PropertyName}" Margin="{StaticResource RightStdMargin}" FontSize="16"><InlineUIContainer>
-							<TextBlock Text="{Binding Widget.Type}"/>
+							<TextBlock Text="{Binding Widget.Type, Converter={Converters:StringToLocalizedStringConverter}, ConverterParameter=WidgetType}"/>
 						</InlineUIContainer><Run Text=" " /><Run Text="{loc:Loc Key=WidgetSettings.WidgetSuffix}"/></TextBlock>
                     <Border VerticalAlignment="Center" Grid.Column="1" BorderThickness="0,2,0,0" BorderBrush="White"/>
                 </Grid>
@@ -140,7 +140,7 @@
                                             <ColumnDefinition/>
                                         </Grid.ColumnDefinitions>
                                         <Rectangle Height="16" Width="16" Margin="{StaticResource RightStdMargin}" StrokeThickness="2" Stroke="{Binding B, Converter={Converters:ColorToSolidBrushConverter}}" Fill="{Binding A, Converter={Converters:ColorToSolidBrushConverter}}"/>
-                                        <TextBlock Grid.Column="1" Text="{Binding C}"/>
+                                        <TextBlock Grid.Column="1" Text="{Binding C, Converter={Converters:StringToLocalizedStringConverter}, ConverterParameter=WidgetColor}"/>
                                     </Grid>
                                 </DataTemplate>
                             </ComboBox.ItemTemplate>

@@ -136,7 +136,7 @@ namespace vMixController.Extensions
             }
             else
             {
-                style &= -~ContextHelp;
+                style &= ~ContextHelp;
             }
 
             NativeMethods.SetWindowLong(hWnd, ExtStyle, style);

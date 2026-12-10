@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -370,6 +370,9 @@ Locked without password.</value>
   <data name="MainWindow.Tab.Layout" xml:space="preserve">
     <value>Layout</value>
   </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>vMix Universal Title Controller</value>
+  </data>
   <data name="MainWindow.Settings.WindowProperties" xml:space="preserve">
     <value>Window Properties</value>
   </data>
@@ -518,6 +521,9 @@ Use Momentary buttons for this type of scripts.</value>
   <data name="PropertyEditor.ExternalData.LoopData" xml:space="preserve">
     <value>Loop Data</value>
   </data>
+  <data name="PropertyEditor.ExternalData.SelectionSource" xml:space="preserve">
+    <value>Selection source (List widget name)</value>
+  </data>
   <data name="PropertyEditor.Timer.SplitText" xml:space="preserve">
     <value>Split Text</value>
   </data>
@@ -535,6 +541,12 @@ Use Momentary buttons for this type of scripts.</value>
   </data>
   <data name="PropertyEditor.Timer.RecoverOnSync.Help" xml:space="preserve">
     <value>Recover timer value from vMix state on sync, it can not work with some format strings</value>
+  </data>
+  <data name="PropertyEditor.Timer.DisplayZeroWhenStopped" xml:space="preserve">
+    <value>Display 00:00:00 when stopped</value>
+  </data>
+  <data name="PropertyEditor.Timer.DisplayZeroWhenStopped.Help" xml:space="preserve">
+    <value>When disabled, timer keeps showing current time after stop</value>
   </data>
   <data name="PropertyEditor.Timer.Events" xml:space="preserve">
     <value>Events</value>
@@ -583,6 +595,9 @@ Use Momentary buttons for this type of scripts.</value>
   </data>
   <data name="Widget.Playlist.ToolTip.Next" xml:space="preserve">
     <value>Next</value>
+  </data>
+  <data name="Widget.CopyNameSuffix" xml:space="preserve">
+    <value>copy</value>
   </data>
   <data name="Widget.Button.ToolTip.PossibleLoopDetected" xml:space="preserve">
     <value>Possible loop detected</value>
@@ -677,6 +692,9 @@ Use Momentary buttons for this type of scripts.</value>
   <data name="ScriptEditor.Field.Index" xml:space="preserve">
     <value>Index</value>
   </data>
+  <data name="ScriptEditor.Field.Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
   <data name="ScriptEditor.Field.Duration" xml:space="preserve">
     <value>Duration</value>
   </data>
@@ -751,6 +769,2714 @@ Use Momentary buttons for this type of scripts.</value>
   </data>
   <data name="ScriptEditor.Help.CodeEditor.3" xml:space="preserve">
     <value>Start with visual constructor, then switch to code.</value>
+  </data>
+  <data name="WidgetType.Label" xml:space="preserve">
+    <value>Label</value>
+  </data>
+  <data name="WidgetType.External Data" xml:space="preserve">
+    <value>External Data</value>
+  </data>
+  <data name="WidgetType.MIDI Device" xml:space="preserve">
+    <value>MIDI Device</value>
+  </data>
+  <data name="WidgetType.List" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="WidgetType.Container" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="WidgetType.Stream Deck Device" xml:space="preserve">
+    <value>Stream Deck Device</value>
+  </data>
+  <data name="WidgetType.TBar" xml:space="preserve">
+    <value>TBar</value>
+  </data>
+  <data name="WidgetType.Clock" xml:space="preserve">
+    <value>Clock</value>
+  </data>
+  <data name="WidgetType.Score" xml:space="preserve">
+    <value>Score</value>
+  </data>
+  <data name="WidgetType.Button" xml:space="preserve">
+    <value>Button</value>
+  </data>
+  <data name="WidgetType.Playlist" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="WidgetType.Multi State" xml:space="preserve">
+    <value>Multi State</value>
+  </data>
+  <data name="WidgetType.Region" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="WidgetType.Timer" xml:space="preserve">
+    <value>Timer</value>
+  </data>
+  <data name="WidgetType.Text Field" xml:space="preserve">
+    <value>Text Field</value>
+  </data>
+  <data name="WidgetType.VariableViewer" xml:space="preserve">
+    <value>VariableViewer</value>
+  </data>
+  <data name="WidgetType.Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="WidgetColor.Gray" xml:space="preserve">
+    <value>Gray</value>
+  </data>
+  <data name="WidgetColor.Slate Gray" xml:space="preserve">
+    <value>Slate Gray</value>
+  </data>
+  <data name="WidgetColor.Blue" xml:space="preserve">
+    <value>Blue</value>
+  </data>
+  <data name="WidgetColor.Aqua" xml:space="preserve">
+    <value>Aqua</value>
+  </data>
+  <data name="WidgetColor.Aquamarine" xml:space="preserve">
+    <value>Aquamarine</value>
+  </data>
+  <data name="WidgetColor.Fuchsia" xml:space="preserve">
+    <value>Fuchsia</value>
+  </data>
+  <data name="WidgetColor.Purple" xml:space="preserve">
+    <value>Purple</value>
+  </data>
+  <data name="WidgetColor.Orange" xml:space="preserve">
+    <value>Orange</value>
+  </data>
+  <data name="WidgetColor.Green" xml:space="preserve">
+    <value>Green</value>
+  </data>
+  <data name="WidgetColor.Emerald" xml:space="preserve">
+    <value>Emerald</value>
+  </data>
+  <data name="WidgetColor.Red" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="WidgetColor.Yellow" xml:space="preserve">
+    <value>Yellow</value>
+  </data>
+  <data name="WidgetColor.White" xml:space="preserve">
+    <value>White</value>
+  </data>
+  <data name="WidgetColor.Brown" xml:space="preserve">
+    <value>Brown</value>
+  </data>
+  <data name="WidgetColor.Rose" xml:space="preserve">
+    <value>Rose</value>
+  </data>
+  <data name="WidgetColor.Indigo" xml:space="preserve">
+    <value>Indigo</value>
+  </data>
+  <data name="WidgetColor.Olive" xml:space="preserve">
+    <value>Olive</value>
+  </data>
+  <data name="WidgetColor.Dark Teal" xml:space="preserve">
+    <value>Dark Teal</value>
+  </data>
+  <data name="WidgetColor.Dark Taupe" xml:space="preserve">
+    <value>Dark Taupe</value>
+  </data>
+  <data name="WidgetColor.Dark Periwinkle" xml:space="preserve">
+    <value>Dark Periwinkle</value>
+  </data>
+  <data name="Function.ActivatorRefresh" xml:space="preserve">
+    <value>Refresh all activator device lights and controls</value>
+  </data>
+  <data name="Function.ActiveInput" xml:space="preserve">
+    <value>Send to Output the selected Input</value>
+  </data>
+  <data name="Function.AddInput" xml:space="preserve">
+    <value>Create a new Input based on information provided in Value.
+			Video|c:\path\to\video.avi
+			Image|c:\path\to\image.jpg
+			Photos|c:\path\to\folder
+			Title|c:\path\to\title.gtzip
+			VideoList|c:\path\to\playlist.m3u
+			Colour|HTMLColor
+			AudioFile|c:\path\to\audio.wav
+			Flash|c:\path\to\flash.swf
+			PowerPoint|c:\path\to\powerpoint.pptx</value>
+  </data>
+  <data name="Function.AdjustCountdown" xml:space="preserve">
+    <value>Seconds to add or subtract from current Countdown time</value>
+  </data>
+  <data name="Function.API" xml:space="preserve">
+    <value>Draft API call</value>
+  </data>
+  <data name="Function.APIPOST" xml:space="preserve">
+    <value>Draft API POST call</value>
+  </data>
+  <data name="Function.Audio" xml:space="preserve">
+    <value>Toggle Audio Mute On/Off</value>
+  </data>
+  <data name="Function.AudioAuto" xml:space="preserve">
+    <value>AudioAuto</value>
+  </data>
+  <data name="Function.AudioAutoOff" xml:space="preserve">
+    <value>AudioAutoOff</value>
+  </data>
+  <data name="Function.AudioAutoOn" xml:space="preserve">
+    <value>AudioAutoOn</value>
+  </data>
+  <data name="Function.AudioBus" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.AudioBusOff" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.AudioBusOn" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.AudioChannelMatrixApplyPreset" xml:space="preserve">
+    <value>Apply preset to channel matrix</value>
+  </data>
+  <data name="Function.AudioMixerShowHide" xml:space="preserve">
+    <value>AudioMixerShowHide</value>
+  </data>
+  <data name="Function.AudioOff" xml:space="preserve">
+    <value>AudioOff</value>
+  </data>
+  <data name="Function.AudioOn" xml:space="preserve">
+    <value>AudioOn</value>
+  </data>
+  <data name="Function.AudioPluginOff" xml:space="preserve">
+    <value>Turn off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.AudioPluginOn" xml:space="preserve">
+    <value>Turn on Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.AudioPluginOnOff" xml:space="preserve">
+    <value>Toggle on/off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.AudioPluginShow" xml:space="preserve">
+    <value>Show Audio Plugin Editor, starting from 1</value>
+  </data>
+  <data name="Function.AutoPauseOff" xml:space="preserve">
+    <value>AutoPauseOff</value>
+  </data>
+  <data name="Function.AutoPauseOn" xml:space="preserve">
+    <value>AutoPauseOn</value>
+  </data>
+  <data name="Function.AutoPlayFirst" xml:space="preserve">
+    <value>Toggle automatically playing first item in a List with Transition</value>
+  </data>
+  <data name="Function.AutoPlayFirstOff" xml:space="preserve">
+    <value>Turn Off automatically playing first item in a List with Transition</value>
+  </data>
+  <data name="Function.AutoPlayFirstOn" xml:space="preserve">
+    <value>Turn On automatically playing first item in a List with Transition</value>
+  </data>
+  <data name="Function.AutoPlayNext" xml:space="preserve">
+    <value>Toggle automatically playing next item in a List</value>
+  </data>
+  <data name="Function.AutoPlayNextOff" xml:space="preserve">
+    <value>Turn Off automatically playing next item in a List</value>
+  </data>
+  <data name="Function.AutoPlayNextOn" xml:space="preserve">
+    <value>Turn On automatically playing next item in a List</value>
+  </data>
+  <data name="Function.AutoPlayOff" xml:space="preserve">
+    <value>AutoPlayOff</value>
+  </data>
+  <data name="Function.AutoPlayOn" xml:space="preserve">
+    <value>AutoPlayOn</value>
+  </data>
+  <data name="Function.AutoRestartOff" xml:space="preserve">
+    <value>AutoRestartOff</value>
+  </data>
+  <data name="Function.AutoRestartOn" xml:space="preserve">
+    <value>AutoRestartOn</value>
+  </data>
+  <data name="Function.BrowserBack" xml:space="preserve">
+    <value>BrowserBack</value>
+  </data>
+  <data name="Function.BrowserForward" xml:space="preserve">
+    <value>BrowserForward</value>
+  </data>
+  <data name="Function.BrowserKeyboardDisabled" xml:space="preserve">
+    <value>BrowserKeyboardDisabled</value>
+  </data>
+  <data name="Function.BrowserKeyboardEnabled" xml:space="preserve">
+    <value>BrowserKeyboardEnabled</value>
+  </data>
+  <data name="Function.BrowserMouseDisabled" xml:space="preserve">
+    <value>BrowserMouseDisabled</value>
+  </data>
+  <data name="Function.BrowserMouseEnabled" xml:space="preserve">
+    <value>BrowserMouseEnabled</value>
+  </data>
+  <data name="Function.BrowserNavigate" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="Function.BrowserReload" xml:space="preserve">
+    <value>BrowserReload</value>
+  </data>
+  <data name="Function.BusAAudio" xml:space="preserve">
+    <value>BusAAudio</value>
+  </data>
+  <data name="Function.BusAAudioOff" xml:space="preserve">
+    <value>BusAAudioOff</value>
+  </data>
+  <data name="Function.BusAAudioOn" xml:space="preserve">
+    <value>BusAAudioOn</value>
+  </data>
+  <data name="Function.BusAAudioPluginOff" xml:space="preserve">
+    <value>Turn off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusAAudioPluginOn" xml:space="preserve">
+    <value>Turn on Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusAAudioPluginOnOff" xml:space="preserve">
+    <value>Toggle on/off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusAAudioPluginShow" xml:space="preserve">
+    <value>Show Audio Plugin Editor, starting from 1</value>
+  </data>
+  <data name="Function.BusBAudio" xml:space="preserve">
+    <value>BusBAudio</value>
+  </data>
+  <data name="Function.BusBAudioOff" xml:space="preserve">
+    <value>BusBAudioOff</value>
+  </data>
+  <data name="Function.BusBAudioOn" xml:space="preserve">
+    <value>BusBAudioOn</value>
+  </data>
+  <data name="Function.BusBAudioPluginOff" xml:space="preserve">
+    <value>Turn off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusBAudioPluginOn" xml:space="preserve">
+    <value>Turn on Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusBAudioPluginOnOff" xml:space="preserve">
+    <value>Toggle on/off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusBAudioPluginShow" xml:space="preserve">
+    <value>Show Audio Plugin Editor, starting from 1</value>
+  </data>
+  <data name="Function.BusXAudio" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXAudioOff" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXAudioOn" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXAudioPluginOff" xml:space="preserve">
+    <value>Turn off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusXAudioPluginOn" xml:space="preserve">
+    <value>Turn on Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusXAudioPluginOnOff" xml:space="preserve">
+    <value>Toggle on/off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.BusXAudioPluginShow" xml:space="preserve">
+    <value>Show Audio Plugin Editor, starting from 1</value>
+  </data>
+  <data name="Function.BusXSendToMaster" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXSendToMasterOff" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXSendToMasterOn" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXSolo" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXSoloOff" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.BusXSoloOn" xml:space="preserve">
+    <value>M,A,B,C,D,E,F,G</value>
+  </data>
+  <data name="Function.CallManagerShowHide" xml:space="preserve">
+    <value>CallManagerShowHide</value>
+  </data>
+  <data name="Function.ChangeCountdown" xml:space="preserve">
+    <value>Change countdown time according to Value as hh:mm:ss (00:00:00)</value>
+  </data>
+  <data name="Function.ColourCorrectionAuto" xml:space="preserve">
+    <value>Basic Auto Colour Correction.</value>
+  </data>
+  <data name="Function.ColourCorrectionReset" xml:space="preserve">
+    <value>Reset Colour Correction to Default Values.</value>
+  </data>
+  <data name="Function.CreateVirtualInput" xml:space="preserve">
+    <value>Create a new Virtual Input from the specified Input.</value>
+  </data>
+  <data name="Function.CutDirect" xml:space="preserve">
+    <value>Cuts the input directly to Output without changing Preview</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOff" xml:space="preserve">
+    <value>Name of the Data Source, Table Name (optional) eg 'Excel/CSV,Sheet1'</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOn" xml:space="preserve">
+    <value>Name of the Data Source, Table Name (optional) eg 'Excel/CSV,Sheet1'</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOnOff" xml:space="preserve">
+    <value>Name of the Data Source, Table Name (optional) eg 'Excel/CSV,Sheet1'</value>
+  </data>
+  <data name="Function.DataSourceNextRow" xml:space="preserve">
+    <value>Name of the Data Source and Table Name (optional) eg 'Excel/CSV,Sheet1'</value>
+  </data>
+  <data name="Function.DataSourcePause" xml:space="preserve">
+    <value>Name of Data Source eg 'Excel/CSV'</value>
+  </data>
+  <data name="Function.DataSourcePlay" xml:space="preserve">
+    <value>Name of Data Source eg 'Excel/CSV'</value>
+  </data>
+  <data name="Function.DataSourcePlayPause" xml:space="preserve">
+    <value>Name of Data Source eg 'Excel/CSV'</value>
+  </data>
+  <data name="Function.DataSourcePreviousRow" xml:space="preserve">
+    <value>Name of the Data Source and Table Name (optional) eg 'Excel/CSV,Sheet1'</value>
+  </data>
+  <data name="Function.DataSourceSelectRow" xml:space="preserve">
+    <value>Name of the Data Source, Table Name (optional) and Row Index starting from 0 eg 'Excel/CSV,Sheet1,5'</value>
+  </data>
+  <data name="Function.DeinterlaceOff" xml:space="preserve">
+    <value>DeinterlaceOff</value>
+  </data>
+  <data name="Function.DeinterlaceOn" xml:space="preserve">
+    <value>DeinterlaceOn</value>
+  </data>
+  <data name="Function.Delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Function.Effect1" xml:space="preserve">
+    <value>Toggle Effect 1 On/Off</value>
+  </data>
+  <data name="Function.Effect1Off" xml:space="preserve">
+    <value>Turn Effect 1 Off</value>
+  </data>
+  <data name="Function.Effect1On" xml:space="preserve">
+    <value>Turn Effect 1 On</value>
+  </data>
+  <data name="Function.Effect2" xml:space="preserve">
+    <value>Toggle Effect 2 On/Off</value>
+  </data>
+  <data name="Function.Effect2Off" xml:space="preserve">
+    <value>Turn Effect 2 Off</value>
+  </data>
+  <data name="Function.Effect2On" xml:space="preserve">
+    <value>Turn Effect 2 On</value>
+  </data>
+  <data name="Function.Effect3" xml:space="preserve">
+    <value>Toggle Effect 3 On/Off</value>
+  </data>
+  <data name="Function.Effect3Off" xml:space="preserve">
+    <value>Turn Effect 3 Off</value>
+  </data>
+  <data name="Function.Effect3On" xml:space="preserve">
+    <value>Turn Effect 3 On</value>
+  </data>
+  <data name="Function.Effect4" xml:space="preserve">
+    <value>Toggle Effect 4 On/Off</value>
+  </data>
+  <data name="Function.Effect4Off" xml:space="preserve">
+    <value>Turn Effect 4 Off</value>
+  </data>
+  <data name="Function.Effect4On" xml:space="preserve">
+    <value>Turn Effect 4 On</value>
+  </data>
+  <data name="Function.Else" xml:space="preserve">
+    <value>Else</value>
+  </data>
+  <data name="Function.EndIf" xml:space="preserve">
+    <value>EndIf</value>
+  </data>
+  <data name="Function.ExecLink" xml:space="preserve">
+    <value>Call teh execution link</value>
+  </data>
+  <data name="Function.FadeToBlack" xml:space="preserve">
+    <value>Toggle FTB On/Off</value>
+  </data>
+  <data name="Function.Fullscreen" xml:space="preserve">
+    <value>Toggles Fullscreen On or Off</value>
+  </data>
+  <data name="Function.FullscreenOff" xml:space="preserve">
+    <value>FullscreenOff</value>
+  </data>
+  <data name="Function.FullscreenOn" xml:space="preserve">
+    <value>FullscreenOn</value>
+  </data>
+  <data name="Function.GO" xml:space="preserve">
+    <value>Trigger GO action on Input</value>
+  </data>
+  <data name="Function.GoTo" xml:space="preserve">
+    <value>GoTo</value>
+  </data>
+  <data name="Function.HasVariable" xml:space="preserve">
+    <value>HasVariable</value>
+  </data>
+  <data name="Function.If" xml:space="preserve">
+    <value>If</value>
+  </data>
+  <data name="Function.InputPreviewHide" xml:space="preserve">
+    <value>Hides large preview of input</value>
+  </data>
+  <data name="Function.InputPreviewShow" xml:space="preserve">
+    <value>Shows large preview of input</value>
+  </data>
+  <data name="Function.InputPreviewShowHide" xml:space="preserve">
+    <value>Toggles large preview of input</value>
+  </data>
+  <data name="Function.IsPressed" xml:space="preserve">
+    <value>IsPressed</value>
+  </data>
+  <data name="Function.KeyPress" xml:space="preserve">
+    <value>KeyPress</value>
+  </data>
+  <data name="Function.LastPreset" xml:space="preserve">
+    <value>Load the last preset.</value>
+  </data>
+  <data name="Function.LayerOff" xml:space="preserve">
+    <value>Turn Off Layer For Input At Index (starting from 1)</value>
+  </data>
+  <data name="Function.LayerOn" xml:space="preserve">
+    <value>Turn On Layer For Input At Index (starting from 1)</value>
+  </data>
+  <data name="Function.LayerOnOff" xml:space="preserve">
+    <value>Toggle On/Off Layer For Input At Index (starting from 1)</value>
+  </data>
+  <data name="Function.ListAdd" xml:space="preserve">
+    <value>Add Filename to List</value>
+  </data>
+  <data name="Function.ListExport" xml:space="preserve">
+    <value>Export List as M3U to Filename</value>
+  </data>
+  <data name="Function.ListPlayOut" xml:space="preserve">
+    <value>ListPlayOut</value>
+  </data>
+  <data name="Function.ListRemove" xml:space="preserve">
+    <value>Remove from List by Index starting from 1</value>
+  </data>
+  <data name="Function.ListRemoveAll" xml:space="preserve">
+    <value>Remove all items from List</value>
+  </data>
+  <data name="Function.ListShowHide" xml:space="preserve">
+    <value>ListShowHide</value>
+  </data>
+  <data name="Function.ListShuffle" xml:space="preserve">
+    <value>Shuffle (randomize) List</value>
+  </data>
+  <data name="Function.LIVEOff" xml:space="preserve">
+    <value>Toggle LIVE switch Off</value>
+  </data>
+  <data name="Function.LIVEOn" xml:space="preserve">
+    <value>Toggle LIVE switch On</value>
+  </data>
+  <data name="Function.LivePlayPause" xml:space="preserve">
+    <value>LivePlayPause</value>
+  </data>
+  <data name="Function.LIVEToggle" xml:space="preserve">
+    <value>Toggle LIVE switch</value>
+  </data>
+  <data name="Function.Loop" xml:space="preserve">
+    <value>Toggle Loop on Input</value>
+  </data>
+  <data name="Function.LoopOff" xml:space="preserve">
+    <value>LoopOff</value>
+  </data>
+  <data name="Function.LoopOn" xml:space="preserve">
+    <value>LoopOn</value>
+  </data>
+  <data name="Function.MarkIn" xml:space="preserve">
+    <value>MarkIn</value>
+  </data>
+  <data name="Function.MarkOut" xml:space="preserve">
+    <value>MarkOut</value>
+  </data>
+  <data name="Function.MarkReset" xml:space="preserve">
+    <value>MarkReset</value>
+  </data>
+  <data name="Function.MarkResetIn" xml:space="preserve">
+    <value>MarkResetIn</value>
+  </data>
+  <data name="Function.MarkResetOut" xml:space="preserve">
+    <value>MarkResetOut</value>
+  </data>
+  <data name="Function.MasterAudio" xml:space="preserve">
+    <value>MasterAudio</value>
+  </data>
+  <data name="Function.MasterAudioOff" xml:space="preserve">
+    <value>MasterAudioOff</value>
+  </data>
+  <data name="Function.MasterAudioOn" xml:space="preserve">
+    <value>MasterAudioOn</value>
+  </data>
+  <data name="Function.MasterAudioPluginOff" xml:space="preserve">
+    <value>Turn off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.MasterAudioPluginOn" xml:space="preserve">
+    <value>Turn on Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.MasterAudioPluginOnOff" xml:space="preserve">
+    <value>Toggle on/off Audio Plugin, starting from 1</value>
+  </data>
+  <data name="Function.MasterAudioPluginShow" xml:space="preserve">
+    <value>Show Audio Plugin Editor, starting from 1</value>
+  </data>
+  <data name="Function.MirrorOff" xml:space="preserve">
+    <value>MirrorOff</value>
+  </data>
+  <data name="Function.MirrorOn" xml:space="preserve">
+    <value>MirrorOn</value>
+  </data>
+  <data name="Function.MoveInput" xml:space="preserve">
+    <value>MoveInput</value>
+  </data>
+  <data name="Function.MoveLayer" xml:space="preserve">
+    <value>Move Layer in Input according to Value parameter.
+Example: 1,2 moves Layer1 to Layer2</value>
+  </data>
+  <data name="Function.MoveMultiViewOverlay" xml:space="preserve">
+    <value>Move Overlay in Input MultiView according to Value parameter.
+Example: 1,2 moves Overlay1 to Overlay2</value>
+  </data>
+  <data name="Function.MultiViewOverlay" xml:space="preserve">
+    <value>Toggle On/Off MultiView Overlay For Input At Index (starting from 1)</value>
+  </data>
+  <data name="Function.MultiViewOverlayOff" xml:space="preserve">
+    <value>Turn Off MultiView Overlay For Input At Index (starting from 1)</value>
+  </data>
+  <data name="Function.MultiViewOverlayOn" xml:space="preserve">
+    <value>Turn On MultiView Overlay For Input At Index (starting from 1)</value>
+  </data>
+  <data name="Function.NDICommand" xml:space="preserve">
+    <value>Send specified command to NDI source</value>
+  </data>
+  <data name="Function.NDISelectSourceByIndex" xml:space="preserve">
+    <value>NDISelectSourceByIndex</value>
+  </data>
+  <data name="Function.NDISelectSourceByName" xml:space="preserve">
+    <value>NDISelectSourceByName</value>
+  </data>
+  <data name="Function.NDIStartRecording" xml:space="preserve">
+    <value>NDIStartRecording</value>
+  </data>
+  <data name="Function.NDIStopRecording" xml:space="preserve">
+    <value>NDIStopRecording</value>
+  </data>
+  <data name="Function.NextItem" xml:space="preserve">
+    <value>Move to next item in List</value>
+  </data>
+  <data name="Function.NextPage" xml:space="preserve">
+    <value>Move to next page</value>
+  </data>
+  <data name="Function.NextPicture" xml:space="preserve">
+    <value>Move to Next Picture for Photo and PowerPoint Inputs</value>
+  </data>
+  <data name="Function.NextPlayListEntry" xml:space="preserve">
+    <value>Move to Next Item in a running PlayList</value>
+  </data>
+  <data name="Function.NextTitlePreset" xml:space="preserve">
+    <value>NextTitlePreset</value>
+  </data>
+  <data name="Function.OMTSelectSourceByIndex" xml:space="preserve">
+    <value>OMTSelectSourceByIndex</value>
+  </data>
+  <data name="Function.OMTSelectSourceByName" xml:space="preserve">
+    <value>OMTSelectSourceByName</value>
+  </data>
+  <data name="Function.OpenPreset" xml:space="preserve">
+    <value>Load preset from the specified Filename.</value>
+  </data>
+  <data name="Function.OverlayInput1" xml:space="preserve">
+    <value>Toggle Overlay1 On/Off with selected Input using configured Transition</value>
+  </data>
+  <data name="Function.OverlayInput1In" xml:space="preserve">
+    <value>Transition Out to Overlay1 with selected Input</value>
+  </data>
+  <data name="Function.OverlayInput1Last" xml:space="preserve">
+    <value>Toggle Overlay1 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput1Off" xml:space="preserve">
+    <value>Immediately switch Overlay1 Off (Cut)</value>
+  </data>
+  <data name="Function.OverlayInput1Out" xml:space="preserve">
+    <value>Transition Out Overlay1</value>
+  </data>
+  <data name="Function.OverlayInput1Zoom" xml:space="preserve">
+    <value>Zooms PIP Overlay to fill Fullscreen and vice versa</value>
+  </data>
+  <data name="Function.OverlayInput2" xml:space="preserve">
+    <value>OverlayInput2</value>
+  </data>
+  <data name="Function.OverlayInput2In" xml:space="preserve">
+    <value>OverlayInput2In</value>
+  </data>
+  <data name="Function.OverlayInput2Last" xml:space="preserve">
+    <value>Toggle Overlay2 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput2Off" xml:space="preserve">
+    <value>OverlayInput2Off</value>
+  </data>
+  <data name="Function.OverlayInput2Out" xml:space="preserve">
+    <value>OverlayInput2Out</value>
+  </data>
+  <data name="Function.OverlayInput2Zoom" xml:space="preserve">
+    <value>OverlayInput2Zoom</value>
+  </data>
+  <data name="Function.OverlayInput3" xml:space="preserve">
+    <value>OverlayInput3</value>
+  </data>
+  <data name="Function.OverlayInput3In" xml:space="preserve">
+    <value>OverlayInput3In</value>
+  </data>
+  <data name="Function.OverlayInput3Last" xml:space="preserve">
+    <value>Toggle Overlay3 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput3Off" xml:space="preserve">
+    <value>OverlayInput3Off</value>
+  </data>
+  <data name="Function.OverlayInput3Out" xml:space="preserve">
+    <value>OverlayInput3Out</value>
+  </data>
+  <data name="Function.OverlayInput3Zoom" xml:space="preserve">
+    <value>OverlayInput3Zoom</value>
+  </data>
+  <data name="Function.OverlayInput4" xml:space="preserve">
+    <value>OverlayInput4</value>
+  </data>
+  <data name="Function.OverlayInput4In" xml:space="preserve">
+    <value>OverlayInput4In</value>
+  </data>
+  <data name="Function.OverlayInput4Last" xml:space="preserve">
+    <value>Toggle Overlay4 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput4Off" xml:space="preserve">
+    <value>OverlayInput4Off</value>
+  </data>
+  <data name="Function.OverlayInput4Out" xml:space="preserve">
+    <value>OverlayInput4Out</value>
+  </data>
+  <data name="Function.OverlayInput4Zoom" xml:space="preserve">
+    <value>OverlayInput4Zoom</value>
+  </data>
+  <data name="Function.OverlayInput5" xml:space="preserve">
+    <value>OverlayInput5</value>
+  </data>
+  <data name="Function.OverlayInput5In" xml:space="preserve">
+    <value>OverlayInput5In</value>
+  </data>
+  <data name="Function.OverlayInput5Last" xml:space="preserve">
+    <value>Toggle Overlay5 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput5Off" xml:space="preserve">
+    <value>OverlayInput5Off</value>
+  </data>
+  <data name="Function.OverlayInput5Out" xml:space="preserve">
+    <value>OverlayInput5Out</value>
+  </data>
+  <data name="Function.OverlayInput5Zoom" xml:space="preserve">
+    <value>OverlayInput5Zoom</value>
+  </data>
+  <data name="Function.OverlayInput6" xml:space="preserve">
+    <value>OverlayInput6</value>
+  </data>
+  <data name="Function.OverlayInput6In" xml:space="preserve">
+    <value>OverlayInput6In</value>
+  </data>
+  <data name="Function.OverlayInput6Last" xml:space="preserve">
+    <value>Toggle Overlay6 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput6Off" xml:space="preserve">
+    <value>OverlayInput6Off</value>
+  </data>
+  <data name="Function.OverlayInput6Out" xml:space="preserve">
+    <value>OverlayInput6Out</value>
+  </data>
+  <data name="Function.OverlayInput6Zoom" xml:space="preserve">
+    <value>OverlayInput6Zoom</value>
+  </data>
+  <data name="Function.OverlayInput7" xml:space="preserve">
+    <value>OverlayInput7</value>
+  </data>
+  <data name="Function.OverlayInput7In" xml:space="preserve">
+    <value>OverlayInput7In</value>
+  </data>
+  <data name="Function.OverlayInput7Last" xml:space="preserve">
+    <value>Toggle Overlay7 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput7Off" xml:space="preserve">
+    <value>OverlayInput7Off</value>
+  </data>
+  <data name="Function.OverlayInput7Out" xml:space="preserve">
+    <value>OverlayInput7Out</value>
+  </data>
+  <data name="Function.OverlayInput7Zoom" xml:space="preserve">
+    <value>OverlayInput7Zoom</value>
+  </data>
+  <data name="Function.OverlayInput8" xml:space="preserve">
+    <value>OverlayInput8</value>
+  </data>
+  <data name="Function.OverlayInput8In" xml:space="preserve">
+    <value>OverlayInput8In</value>
+  </data>
+  <data name="Function.OverlayInput8Last" xml:space="preserve">
+    <value>Toggle Overlay8 On/Off with last used Input on this channel</value>
+  </data>
+  <data name="Function.OverlayInput8Off" xml:space="preserve">
+    <value>OverlayInput8Off</value>
+  </data>
+  <data name="Function.OverlayInput8Out" xml:space="preserve">
+    <value>OverlayInput8Out</value>
+  </data>
+  <data name="Function.OverlayInput8Zoom" xml:space="preserve">
+    <value>OverlayInput8Zoom</value>
+  </data>
+  <data name="Function.OverlayInputAllOff" xml:space="preserve">
+    <value>Immediately switch all Overlays Off</value>
+  </data>
+  <data name="Function.Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Function.PauseCountdown" xml:space="preserve">
+    <value>Pause or Resume Countdown or if complete, Start from beginning.</value>
+  </data>
+  <data name="Function.PauseRender" xml:space="preserve">
+    <value>Freeze Title Input while making multiple updates</value>
+  </data>
+  <data name="Function.Play" xml:space="preserve">
+    <value>Play</value>
+  </data>
+  <data name="Function.PlayPause" xml:space="preserve">
+    <value>PlayPause</value>
+  </data>
+  <data name="Function.PreviewInput" xml:space="preserve">
+    <value>Send to Preview the selected Input</value>
+  </data>
+  <data name="Function.PreviewInputNext" xml:space="preserve">
+    <value>Send to Preview the next Input</value>
+  </data>
+  <data name="Function.PreviewInputPrevious" xml:space="preserve">
+    <value>Send to Preview the previous Input</value>
+  </data>
+  <data name="Function.PreviewOverlayInput1" xml:space="preserve">
+    <value>Preview Overlay1 using the selected Input</value>
+  </data>
+  <data name="Function.PreviewOverlayInput2" xml:space="preserve">
+    <value>PreviewOverlayInput2</value>
+  </data>
+  <data name="Function.PreviewOverlayInput3" xml:space="preserve">
+    <value>PreviewOverlayInput3</value>
+  </data>
+  <data name="Function.PreviewOverlayInput4" xml:space="preserve">
+    <value>PreviewOverlayInput4</value>
+  </data>
+  <data name="Function.PreviewOverlayInput5" xml:space="preserve">
+    <value>Preview Overlay5 using the selected Input</value>
+  </data>
+  <data name="Function.PreviewOverlayInput6" xml:space="preserve">
+    <value>PreviewOverlayInput6</value>
+  </data>
+  <data name="Function.PreviewOverlayInput7" xml:space="preserve">
+    <value>PreviewOverlayInput7</value>
+  </data>
+  <data name="Function.PreviewOverlayInput8" xml:space="preserve">
+    <value>PreviewOverlayInput8</value>
+  </data>
+  <data name="Function.PreviousItem" xml:space="preserve">
+    <value>Move to previous item in List</value>
+  </data>
+  <data name="Function.PreviousPicture" xml:space="preserve">
+    <value>Move to Previous Picture for Photo and PowerPoint Inputs</value>
+  </data>
+  <data name="Function.PreviousPlayListEntry" xml:space="preserve">
+    <value>Move to Previous Item in a running PlayList</value>
+  </data>
+  <data name="Function.PreviousTitlePreset" xml:space="preserve">
+    <value>PreviousTitlePreset</value>
+  </data>
+  <data name="Function.PrevPage" xml:space="preserve">
+    <value>Move to previous page</value>
+  </data>
+  <data name="Function.PTZCreateVirtualInput" xml:space="preserve">
+    <value>Creates a PTZ Virtual Input with the current Position</value>
+  </data>
+  <data name="Function.PTZFocusAuto" xml:space="preserve">
+    <value>PTZFocusAuto</value>
+  </data>
+  <data name="Function.PTZFocusFar" xml:space="preserve">
+    <value>PTZFocusFar</value>
+  </data>
+  <data name="Function.PTZFocusManual" xml:space="preserve">
+    <value>PTZFocusManual</value>
+  </data>
+  <data name="Function.PTZFocusNear" xml:space="preserve">
+    <value>PTZFocusNear</value>
+  </data>
+  <data name="Function.PTZFocusStop" xml:space="preserve">
+    <value>PTZFocusStop</value>
+  </data>
+  <data name="Function.PTZHome" xml:space="preserve">
+    <value>PTZHome</value>
+  </data>
+  <data name="Function.PTZMoveDown" xml:space="preserve">
+    <value>PTZMoveDown</value>
+  </data>
+  <data name="Function.PTZMoveDownLeft" xml:space="preserve">
+    <value>PTZMoveDownLeft</value>
+  </data>
+  <data name="Function.PTZMoveDownRight" xml:space="preserve">
+    <value>PTZMoveDownRight</value>
+  </data>
+  <data name="Function.PTZMoveLeft" xml:space="preserve">
+    <value>PTZMoveLeft</value>
+  </data>
+  <data name="Function.PTZMoveRight" xml:space="preserve">
+    <value>PTZMoveRight</value>
+  </data>
+  <data name="Function.PTZMoveStop" xml:space="preserve">
+    <value>Stop all PTZ movement</value>
+  </data>
+  <data name="Function.PTZMoveToVirtualInputPosition" xml:space="preserve">
+    <value>Moves to the Position of the PTZ Virtual Input without selecting it into Preview</value>
+  </data>
+  <data name="Function.PTZMoveToVirtualInputPositionByIndex" xml:space="preserve">
+    <value>Moves to the Position of the PTZ Virtual Input associated with this Input. Index is first Input found starting from 0</value>
+  </data>
+  <data name="Function.PTZMoveUp" xml:space="preserve">
+    <value>PTZMoveUp</value>
+  </data>
+  <data name="Function.PTZMoveUpLeft" xml:space="preserve">
+    <value>PTZMoveUpLeft</value>
+  </data>
+  <data name="Function.PTZMoveUpRight" xml:space="preserve">
+    <value>PTZMoveUpRight</value>
+  </data>
+  <data name="Function.PTZUpdateVirtualInput" xml:space="preserve">
+    <value>Updates selected PTZ Virtual Input with current Position</value>
+  </data>
+  <data name="Function.PTZZoomIn" xml:space="preserve">
+    <value>PTZZoomIn</value>
+  </data>
+  <data name="Function.PTZZoomOut" xml:space="preserve">
+    <value>PTZZoomOut</value>
+  </data>
+  <data name="Function.PTZZoomStop" xml:space="preserve">
+    <value>PTZZoomStop</value>
+  </data>
+  <data name="Function.QuickPlay" xml:space="preserve">
+    <value>QuickPlay</value>
+  </data>
+  <data name="Function.RemoveInput" xml:space="preserve">
+    <value>RemoveInput</value>
+  </data>
+  <data name="Function.ReplayACamera1" xml:space="preserve">
+    <value>ReplayACamera1</value>
+  </data>
+  <data name="Function.ReplayACamera2" xml:space="preserve">
+    <value>ReplayACamera2</value>
+  </data>
+  <data name="Function.ReplayACamera3" xml:space="preserve">
+    <value>ReplayACamera3</value>
+  </data>
+  <data name="Function.ReplayACamera4" xml:space="preserve">
+    <value>ReplayACamera4</value>
+  </data>
+  <data name="Function.ReplayACamera5" xml:space="preserve">
+    <value>ReplayACamera5</value>
+  </data>
+  <data name="Function.ReplayACamera6" xml:space="preserve">
+    <value>ReplayACamera6</value>
+  </data>
+  <data name="Function.ReplayACamera7" xml:space="preserve">
+    <value>ReplayACamera7</value>
+  </data>
+  <data name="Function.ReplayACamera8" xml:space="preserve">
+    <value>ReplayACamera8</value>
+  </data>
+  <data name="Function.ReplayAppendLastEventText" xml:space="preserve">
+    <value>ReplayAppendLastEventText</value>
+  </data>
+  <data name="Function.ReplayAppendLastEventTextCamera" xml:space="preserve">
+    <value>Adds the text to the specified angle (1-4), example: 3,angle3text</value>
+  </data>
+  <data name="Function.ReplayAppendSelectedEventText" xml:space="preserve">
+    <value>ReplayAppendSelectedEventText</value>
+  </data>
+  <data name="Function.ReplayAppendSelectedEventTextCamera" xml:space="preserve">
+    <value>Adds the text to the specified angle (1-4), example: 3,angle3text</value>
+  </data>
+  <data name="Function.ReplayBCamera1" xml:space="preserve">
+    <value>ReplayBCamera1</value>
+  </data>
+  <data name="Function.ReplayBCamera2" xml:space="preserve">
+    <value>ReplayBCamera2</value>
+  </data>
+  <data name="Function.ReplayBCamera3" xml:space="preserve">
+    <value>ReplayBCamera3</value>
+  </data>
+  <data name="Function.ReplayBCamera4" xml:space="preserve">
+    <value>ReplayBCamera4</value>
+  </data>
+  <data name="Function.ReplayBCamera5" xml:space="preserve">
+    <value>ReplayBCamera5</value>
+  </data>
+  <data name="Function.ReplayBCamera6" xml:space="preserve">
+    <value>ReplayBCamera6</value>
+  </data>
+  <data name="Function.ReplayBCamera7" xml:space="preserve">
+    <value>ReplayBCamera7</value>
+  </data>
+  <data name="Function.ReplayBCamera8" xml:space="preserve">
+    <value>ReplayBCamera8</value>
+  </data>
+  <data name="Function.ReplayCamera1" xml:space="preserve">
+    <value>ReplayCamera1</value>
+  </data>
+  <data name="Function.ReplayCamera2" xml:space="preserve">
+    <value>ReplayCamera2</value>
+  </data>
+  <data name="Function.ReplayCamera3" xml:space="preserve">
+    <value>ReplayCamera3</value>
+  </data>
+  <data name="Function.ReplayCamera4" xml:space="preserve">
+    <value>ReplayCamera4</value>
+  </data>
+  <data name="Function.ReplayCamera5" xml:space="preserve">
+    <value>ReplayCamera5</value>
+  </data>
+  <data name="Function.ReplayCamera6" xml:space="preserve">
+    <value>ReplayCamera6</value>
+  </data>
+  <data name="Function.ReplayCamera7" xml:space="preserve">
+    <value>ReplayCamera7</value>
+  </data>
+  <data name="Function.ReplayCamera8" xml:space="preserve">
+    <value>ReplayCamera8</value>
+  </data>
+  <data name="Function.ReplayCCamera1" xml:space="preserve">
+    <value>ReplayCCamera1</value>
+  </data>
+  <data name="Function.ReplayCCamera2" xml:space="preserve">
+    <value>ReplayCCamera2</value>
+  </data>
+  <data name="Function.ReplayCCamera3" xml:space="preserve">
+    <value>ReplayCCamera3</value>
+  </data>
+  <data name="Function.ReplayCCamera4" xml:space="preserve">
+    <value>ReplayCCamera4</value>
+  </data>
+  <data name="Function.ReplayCCamera5" xml:space="preserve">
+    <value>ReplayCCamera5</value>
+  </data>
+  <data name="Function.ReplayCCamera6" xml:space="preserve">
+    <value>ReplayCCamera6</value>
+  </data>
+  <data name="Function.ReplayCCamera7" xml:space="preserve">
+    <value>ReplayCCamera7</value>
+  </data>
+  <data name="Function.ReplayCCamera8" xml:space="preserve">
+    <value>ReplayCCamera8</value>
+  </data>
+  <data name="Function.ReplayChangeDirection" xml:space="preserve">
+    <value>ReplayChangeDirection</value>
+  </data>
+  <data name="Function.ReplayChangeSpeed" xml:space="preserve">
+    <value>ReplayChangeSpeed</value>
+  </data>
+  <data name="Function.ReplayCopyLastEvent" xml:space="preserve">
+    <value>ReplayCopyLastEvent</value>
+  </data>
+  <data name="Function.ReplayCopySelectedEvent" xml:space="preserve">
+    <value>ReplayCopySelectedEvent</value>
+  </data>
+  <data name="Function.ReplayDCamera1" xml:space="preserve">
+    <value>ReplayDCamera1</value>
+  </data>
+  <data name="Function.ReplayDCamera2" xml:space="preserve">
+    <value>ReplayDCamera2</value>
+  </data>
+  <data name="Function.ReplayDCamera3" xml:space="preserve">
+    <value>ReplayDCamera3</value>
+  </data>
+  <data name="Function.ReplayDCamera4" xml:space="preserve">
+    <value>ReplayDCamera4</value>
+  </data>
+  <data name="Function.ReplayDCamera5" xml:space="preserve">
+    <value>ReplayDCamera5</value>
+  </data>
+  <data name="Function.ReplayDCamera6" xml:space="preserve">
+    <value>ReplayDCamera6</value>
+  </data>
+  <data name="Function.ReplayDCamera7" xml:space="preserve">
+    <value>ReplayDCamera7</value>
+  </data>
+  <data name="Function.ReplayDCamera8" xml:space="preserve">
+    <value>ReplayDCamera8</value>
+  </data>
+  <data name="Function.ReplayDeleteLastEvent" xml:space="preserve">
+    <value>ReplayDeleteLastEvent</value>
+  </data>
+  <data name="Function.ReplayDeleteSelectedEvent" xml:space="preserve">
+    <value>ReplayDeleteSelectedEvent</value>
+  </data>
+  <data name="Function.ReplayDuplicateLastEvent" xml:space="preserve">
+    <value>ReplayDuplicateLastEvent</value>
+  </data>
+  <data name="Function.ReplayDuplicateSelectedEvent" xml:space="preserve">
+    <value>ReplayDuplicateSelectedEvent</value>
+  </data>
+  <data name="Function.ReplayExportLastEvent" xml:space="preserve">
+    <value>ReplayExportLastEvent</value>
+  </data>
+  <data name="Function.ReplayFastBackward" xml:space="preserve">
+    <value>1-30x</value>
+  </data>
+  <data name="Function.ReplayFastForward" xml:space="preserve">
+    <value>1-30x</value>
+  </data>
+  <data name="Function.ReplayJumpFrames" xml:space="preserve">
+    <value>ReplayJumpFrames</value>
+  </data>
+  <data name="Function.ReplayJumpFramesFastOff" xml:space="preserve">
+    <value>ReplayJumpFrames jumps 1 frame for each value instead of 1 second.</value>
+  </data>
+  <data name="Function.ReplayJumpFramesFastOn" xml:space="preserve">
+    <value>ReplayJumpFrames jumps 1 second for each value instead of 1 frame.</value>
+  </data>
+  <data name="Function.ReplayJumpToNow" xml:space="preserve">
+    <value>ReplayJumpToNow</value>
+  </data>
+  <data name="Function.ReplayJumpToSelectedInPoint" xml:space="preserve">
+    <value>Set Position to In point of Selected Event.</value>
+  </data>
+  <data name="Function.ReplayJumpToSelectedOutPoint" xml:space="preserve">
+    <value>Set Position to Out point of Selected Event.</value>
+  </data>
+  <data name="Function.ReplayLastEventCameraOff" xml:space="preserve">
+    <value>Turns off the specified camera angle (1-8)</value>
+  </data>
+  <data name="Function.ReplayLastEventCameraOn" xml:space="preserve">
+    <value>Turns on the specified camera angle (1-8)</value>
+  </data>
+  <data name="Function.ReplayLastEventSingleCameraOn" xml:space="preserve">
+    <value>Turns on only the specified camera angle (1-8)</value>
+  </data>
+  <data name="Function.ReplayLive" xml:space="preserve">
+    <value>ReplayLive</value>
+  </data>
+  <data name="Function.ReplayLiveToggle" xml:space="preserve">
+    <value>ReplayLiveToggle</value>
+  </data>
+  <data name="Function.ReplayMarkCancel" xml:space="preserve">
+    <value>ReplayMarkCancel</value>
+  </data>
+  <data name="Function.ReplayMarkIn" xml:space="preserve">
+    <value>ReplayMarkIn</value>
+  </data>
+  <data name="Function.ReplayMarkInLive" xml:space="preserve">
+    <value>ReplayMarkInLive</value>
+  </data>
+  <data name="Function.ReplayMarkInOut" xml:space="preserve">
+    <value>Number of previous seconds to use when creating a new event.</value>
+  </data>
+  <data name="Function.ReplayMarkInOutLive" xml:space="preserve">
+    <value>Number of previous seconds to use when creating a new event.</value>
+  </data>
+  <data name="Function.ReplayMarkInOutLiveFuture" xml:space="preserve">
+    <value>Number of seconds into the future to use when creating a new event.</value>
+  </data>
+  <data name="Function.ReplayMarkInOutRecorded" xml:space="preserve">
+    <value>Number of previous seconds to use when creating a new event.</value>
+  </data>
+  <data name="Function.ReplayMarkInRecorded" xml:space="preserve">
+    <value>ReplayMarkInRecorded</value>
+  </data>
+  <data name="Function.ReplayMarkInRecordedNow" xml:space="preserve">
+    <value>ReplayMarkInRecordedNow</value>
+  </data>
+  <data name="Function.ReplayMarkOut" xml:space="preserve">
+    <value>ReplayMarkOut</value>
+  </data>
+  <data name="Function.ReplayMoveLastEvent" xml:space="preserve">
+    <value>ReplayMoveLastEvent</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEvent" xml:space="preserve">
+    <value>ReplayMoveSelectedEvent</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEventDown" xml:space="preserve">
+    <value>ReplayMoveSelectedEventDown</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEventUp" xml:space="preserve">
+    <value>ReplayMoveSelectedEventUp</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedInPoint" xml:space="preserve">
+    <value>ReplayMoveSelectedInPoint</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedOutPoint" xml:space="preserve">
+    <value>ReplayMoveSelectedOutPoint</value>
+  </data>
+  <data name="Function.ReplayPause" xml:space="preserve">
+    <value>ReplayPause</value>
+  </data>
+  <data name="Function.ReplayPlay" xml:space="preserve">
+    <value>ReplayPlay</value>
+  </data>
+  <data name="Function.ReplayPlayAllEvents" xml:space="preserve">
+    <value>Play all Events in active list</value>
+  </data>
+  <data name="Function.ReplayPlayAllEventsToOutput" xml:space="preserve">
+    <value>Play all Events in active list</value>
+  </data>
+  <data name="Function.ReplayPlayBackward" xml:space="preserve">
+    <value>ReplayPlayBackward</value>
+  </data>
+  <data name="Function.ReplayPlayEvent" xml:space="preserve">
+    <value>ReplayPlayEvent</value>
+  </data>
+  <data name="Function.ReplayPlayEventsByID" xml:space="preserve">
+    <value>ReplayPlayEventsByID</value>
+  </data>
+  <data name="Function.ReplayPlayEventsByIDToOutput" xml:space="preserve">
+    <value>ReplayPlayEventsByIDToOutput</value>
+  </data>
+  <data name="Function.ReplayPlayEventToOutput" xml:space="preserve">
+    <value>ReplayPlayEventToOutput</value>
+  </data>
+  <data name="Function.ReplayPlayForward" xml:space="preserve">
+    <value>ReplayPlayForward</value>
+  </data>
+  <data name="Function.ReplayPlayLastEvent" xml:space="preserve">
+    <value>ReplayPlayLastEvent</value>
+  </data>
+  <data name="Function.ReplayPlayLastEventToOutput" xml:space="preserve">
+    <value>ReplayPlayLastEventToOutput</value>
+  </data>
+  <data name="Function.ReplayPlayNext" xml:space="preserve">
+    <value>ReplayPlayNext</value>
+  </data>
+  <data name="Function.ReplayPlayPause" xml:space="preserve">
+    <value>ReplayPlayPause</value>
+  </data>
+  <data name="Function.ReplayPlayPrevious" xml:space="preserve">
+    <value>ReplayPlayPrevious</value>
+  </data>
+  <data name="Function.ReplayPlaySelectedEvent" xml:space="preserve">
+    <value>ReplayPlaySelectedEvent</value>
+  </data>
+  <data name="Function.ReplayPlaySelectedEventToOutput" xml:space="preserve">
+    <value>ReplayPlaySelectedEventToOutput</value>
+  </data>
+  <data name="Function.ReplayQuadModeOff" xml:space="preserve">
+    <value>ReplayQuadModeOff</value>
+  </data>
+  <data name="Function.ReplayQuadModeOn" xml:space="preserve">
+    <value>ReplayQuadModeOn</value>
+  </data>
+  <data name="Function.ReplayRecorded" xml:space="preserve">
+    <value>ReplayRecorded</value>
+  </data>
+  <data name="Function.ReplayScrollSelectedEvent" xml:space="preserve">
+    <value>Move back or forward through events list</value>
+  </data>
+  <data name="Function.ReplaySelectAllEvents" xml:space="preserve">
+    <value>Select all events in active channel.</value>
+  </data>
+  <data name="Function.ReplaySelectChannelA" xml:space="preserve">
+    <value>ReplaySelectChannelA</value>
+  </data>
+  <data name="Function.ReplaySelectChannelAB" xml:space="preserve">
+    <value>ReplaySelectChannelAB</value>
+  </data>
+  <data name="Function.ReplaySelectChannelB" xml:space="preserve">
+    <value>ReplaySelectChannelB</value>
+  </data>
+  <data name="Function.ReplaySelectedEventCameraOff" xml:space="preserve">
+    <value>Turns off the specified camera angle (1-8)</value>
+  </data>
+  <data name="Function.ReplaySelectedEventCameraOn" xml:space="preserve">
+    <value>Turns on the specified camera angle (1-8)</value>
+  </data>
+  <data name="Function.ReplaySelectedEventSingleCameraOn" xml:space="preserve">
+    <value>Turns on only the specified camera angle (1-8)</value>
+  </data>
+  <data name="Function.ReplaySelectEvents1" xml:space="preserve">
+    <value>ReplaySelectEvents1</value>
+  </data>
+  <data name="Function.ReplaySelectEvents10" xml:space="preserve">
+    <value>ReplaySelectEvents10</value>
+  </data>
+  <data name="Function.ReplaySelectEvents11" xml:space="preserve">
+    <value>ReplaySelectEvents11</value>
+  </data>
+  <data name="Function.ReplaySelectEvents12" xml:space="preserve">
+    <value>ReplaySelectEvents12</value>
+  </data>
+  <data name="Function.ReplaySelectEvents13" xml:space="preserve">
+    <value>ReplaySelectEvents13</value>
+  </data>
+  <data name="Function.ReplaySelectEvents14" xml:space="preserve">
+    <value>ReplaySelectEvents14</value>
+  </data>
+  <data name="Function.ReplaySelectEvents15" xml:space="preserve">
+    <value>ReplaySelectEvents15</value>
+  </data>
+  <data name="Function.ReplaySelectEvents16" xml:space="preserve">
+    <value>ReplaySelectEvents16</value>
+  </data>
+  <data name="Function.ReplaySelectEvents17" xml:space="preserve">
+    <value>ReplaySelectEvents17</value>
+  </data>
+  <data name="Function.ReplaySelectEvents18" xml:space="preserve">
+    <value>ReplaySelectEvents18</value>
+  </data>
+  <data name="Function.ReplaySelectEvents19" xml:space="preserve">
+    <value>ReplaySelectEvents19</value>
+  </data>
+  <data name="Function.ReplaySelectEvents2" xml:space="preserve">
+    <value>ReplaySelectEvents2</value>
+  </data>
+  <data name="Function.ReplaySelectEvents20" xml:space="preserve">
+    <value>ReplaySelectEvents20</value>
+  </data>
+  <data name="Function.ReplaySelectEvents3" xml:space="preserve">
+    <value>ReplaySelectEvents3</value>
+  </data>
+  <data name="Function.ReplaySelectEvents4" xml:space="preserve">
+    <value>ReplaySelectEvents4</value>
+  </data>
+  <data name="Function.ReplaySelectEvents5" xml:space="preserve">
+    <value>ReplaySelectEvents5</value>
+  </data>
+  <data name="Function.ReplaySelectEvents6" xml:space="preserve">
+    <value>ReplaySelectEvents6</value>
+  </data>
+  <data name="Function.ReplaySelectEvents7" xml:space="preserve">
+    <value>ReplaySelectEvents7</value>
+  </data>
+  <data name="Function.ReplaySelectEvents8" xml:space="preserve">
+    <value>ReplaySelectEvents8</value>
+  </data>
+  <data name="Function.ReplaySelectEvents9" xml:space="preserve">
+    <value>ReplaySelectEvents9</value>
+  </data>
+  <data name="Function.ReplaySelectFirstEvent" xml:space="preserve">
+    <value>ReplaySelectFirstEvent</value>
+  </data>
+  <data name="Function.ReplaySelectLastEvent" xml:space="preserve">
+    <value>ReplaySelectLastEvent</value>
+  </data>
+  <data name="Function.ReplaySelectNextEvent" xml:space="preserve">
+    <value>ReplaySelectNextEvent</value>
+  </data>
+  <data name="Function.ReplaySelectPreviousEvent" xml:space="preserve">
+    <value>ReplaySelectPreviousEvent</value>
+  </data>
+  <data name="Function.ReplaySetAudioSource" xml:space="preserve">
+    <value>Name as per dropdown box. e.g 'Camera1'</value>
+  </data>
+  <data name="Function.ReplaySetChannelAToBTimecode" xml:space="preserve">
+    <value>Set A Timecode to B Timecode</value>
+  </data>
+  <data name="Function.ReplaySetChannelAToBTimecodeAndCamera" xml:space="preserve">
+    <value>Set A Timecode and Camera to B</value>
+  </data>
+  <data name="Function.ReplaySetChannelBToATimecode" xml:space="preserve">
+    <value>Set B Timecode to A Timecode</value>
+  </data>
+  <data name="Function.ReplaySetChannelBToATimecodeAndCamera" xml:space="preserve">
+    <value>Set B Timecode and Camera to A</value>
+  </data>
+  <data name="Function.ReplaySetDirectionBackward" xml:space="preserve">
+    <value>ReplaySetDirectionBackward</value>
+  </data>
+  <data name="Function.ReplaySetDirectionForward" xml:space="preserve">
+    <value>ReplaySetDirectionForward</value>
+  </data>
+  <data name="Function.ReplaySetLastEventText" xml:space="preserve">
+    <value>ReplaySetLastEventText</value>
+  </data>
+  <data name="Function.ReplaySetLastEventTextCamera" xml:space="preserve">
+    <value>Changes the text of the specified angle (1-4), example: 3,angle3text</value>
+  </data>
+  <data name="Function.ReplaySetSelectedEventText" xml:space="preserve">
+    <value>ReplaySetSelectedEventText</value>
+  </data>
+  <data name="Function.ReplaySetSelectedEventTextCamera" xml:space="preserve">
+    <value>Changes the text of the specified angle (1-4), example: 3,angle3text</value>
+  </data>
+  <data name="Function.ReplaySetSpeed" xml:space="preserve">
+    <value>See SetRateSlowMotion</value>
+  </data>
+  <data name="Function.ReplaySetTimecode" xml:space="preserve">
+    <value>Set position to Timecode in format yyyy-MM-ddTHH:mm:ss.fff</value>
+  </data>
+  <data name="Function.ReplayShowHide" xml:space="preserve">
+    <value>ReplayShowHide</value>
+  </data>
+  <data name="Function.ReplayStartRecording" xml:space="preserve">
+    <value>ReplayStartRecording</value>
+  </data>
+  <data name="Function.ReplayStartStopRecording" xml:space="preserve">
+    <value>ReplayStartStopRecording</value>
+  </data>
+  <data name="Function.ReplayStopEvents" xml:space="preserve">
+    <value>ReplayStopEvents</value>
+  </data>
+  <data name="Function.ReplayStopRecording" xml:space="preserve">
+    <value>ReplayStopRecording</value>
+  </data>
+  <data name="Function.ReplaySwapChannels" xml:space="preserve">
+    <value>Swap A to B and vice versa, includes angles and playback status.</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera1" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera1</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera2" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera2</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera3" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera3</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera4" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera4</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera5" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera5</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera6" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera6</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera7" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera7</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera8" xml:space="preserve">
+    <value>ReplayToggleLastEventCamera8</value>
+  </data>
+  <data name="Function.ReplayToggleQuadMode" xml:space="preserve">
+    <value>ReplayToggleQuadMode</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera1" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera1</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera2" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera2</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera3" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera3</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera4" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera4</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera5" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera5</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera6" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera6</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera7" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera7</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera8" xml:space="preserve">
+    <value>ReplayToggleSelectedEventCamera8</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedInPoint" xml:space="preserve">
+    <value>Update In point of Selected Event to current Position.</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedOutPoint" xml:space="preserve">
+    <value>Update Mark Out point of Selected Event to current Position.</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeed" xml:space="preserve">
+    <value>Update Selected Event to use Current Speed.</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeedDefault" xml:space="preserve">
+    <value>Update Selected Event to use Default Speed.</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeedFromValue" xml:space="preserve">
+    <value>See SetRateSlowMotion</value>
+  </data>
+  <data name="Function.ResetInput" xml:space="preserve">
+    <value>ResetInput</value>
+  </data>
+  <data name="Function.Restart" xml:space="preserve">
+    <value>Restart selected Input</value>
+  </data>
+  <data name="Function.ResumeRender" xml:space="preserve">
+    <value>Resume Title Input rendering after making multiple updates</value>
+  </data>
+  <data name="Function.SavePreset" xml:space="preserve">
+    <value>Save preset to the specified Filename.</value>
+  </data>
+  <data name="Function.SaveVideoDelay" xml:space="preserve">
+    <value>Save video clip from Video Delay according to Duration in milliseconds</value>
+  </data>
+  <data name="Function.ScriptStart" xml:space="preserve">
+    <value>ScriptStart</value>
+  </data>
+  <data name="Function.ScriptStartDynamic" xml:space="preserve">
+    <value>Start a dynamic script using code specified as the Value.</value>
+  </data>
+  <data name="Function.ScriptStop" xml:space="preserve">
+    <value>ScriptStop</value>
+  </data>
+  <data name="Function.ScriptStopAll" xml:space="preserve">
+    <value>ScriptStopAll</value>
+  </data>
+  <data name="Function.ScriptStopDynamic" xml:space="preserve">
+    <value>ScriptStopDynamic</value>
+  </data>
+  <data name="Function.SelectCategory" xml:space="preserve">
+    <value>Change to Category according to Value (All,Red,Green,Orange,Purple,Aqua,Blue,Custom1-16,Search)</value>
+  </data>
+  <data name="Function.SelectIndex" xml:space="preserve">
+    <value>Photos,List: Selects item in List according to Value starting from number 1
+Virtual Set: Zooms to selected preset using the current speed settings
+Title: Starts Page animation according to Value starting from number 1</value>
+  </data>
+  <data name="Function.SelectPlayList" xml:space="preserve">
+    <value>Open PlayList with Name matching Value</value>
+  </data>
+  <data name="Function.SelectTitlePreset" xml:space="preserve">
+    <value>SelectTitlePreset</value>
+  </data>
+  <data name="Function.SendKeys" xml:space="preserve">
+    <value>Send keys to active window</value>
+  </data>
+  <data name="Function.SetAlpha" xml:space="preserve">
+    <value>Set Input transparency according to Value. 0 is transparent, 255 is opaque</value>
+  </data>
+  <data name="Function.SetBalance" xml:space="preserve">
+    <value>SetBalance</value>
+  </data>
+  <data name="Function.SetBusAVolume" xml:space="preserve">
+    <value>SetBusAVolume</value>
+  </data>
+  <data name="Function.SetBusAVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetBusBVolume" xml:space="preserve">
+    <value>SetBusBVolume</value>
+  </data>
+  <data name="Function.SetBusBVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetBusCVolume" xml:space="preserve">
+    <value>SetBusCVolume</value>
+  </data>
+  <data name="Function.SetBusCVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetBusDVolume" xml:space="preserve">
+    <value>SetBusDVolume</value>
+  </data>
+  <data name="Function.SetBusDVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetBusEVolume" xml:space="preserve">
+    <value>SetBusEVolume</value>
+  </data>
+  <data name="Function.SetBusEVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetBusFVolume" xml:space="preserve">
+    <value>SetBusFVolume</value>
+  </data>
+  <data name="Function.SetBusFVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetBusGVolume" xml:space="preserve">
+    <value>SetBusGVolume</value>
+  </data>
+  <data name="Function.SetBusGVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetButtonColor" xml:space="preserve">
+    <value>Set button color</value>
+  </data>
+  <data name="Function.SetCCGainB" xml:space="preserve">
+    <value>Change Gain B level of Input.
+1=Original</value>
+  </data>
+  <data name="Function.SetCCGainG" xml:space="preserve">
+    <value>Change Gain G level of Input.
+1=Original</value>
+  </data>
+  <data name="Function.SetCCGainR" xml:space="preserve">
+    <value>Change Gain R level of Input.
+1=Original</value>
+  </data>
+  <data name="Function.SetCCGainRGB" xml:space="preserve">
+    <value>Change Gain RGB level of Input.
+1=Original</value>
+  </data>
+  <data name="Function.SetCCGainY" xml:space="preserve">
+    <value>Change Gain Y level of Input.
+1=Original</value>
+  </data>
+  <data name="Function.SetCCGammaB" xml:space="preserve">
+    <value>Change Gamma B level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCGammaG" xml:space="preserve">
+    <value>Change Gamma G level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCGammaR" xml:space="preserve">
+    <value>Change Gamma R level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCGammaRGB" xml:space="preserve">
+    <value>Change Gamma RGB level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCGammaY" xml:space="preserve">
+    <value>Change Gamma Y level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCHue" xml:space="preserve">
+    <value>Change Hue level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCLiftB" xml:space="preserve">
+    <value>Change Lift B level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCLiftG" xml:space="preserve">
+    <value>Change Lift G level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCLiftR" xml:space="preserve">
+    <value>Change Lift R level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCLiftRGB" xml:space="preserve">
+    <value>Change Lift RGB level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCLiftY" xml:space="preserve">
+    <value>Change Lift Y level of Input.
+0=Original</value>
+  </data>
+  <data name="Function.SetCCSaturation" xml:space="preserve">
+    <value>Change Saturation level of Input.
+0=Original, -1=Greyscale</value>
+  </data>
+  <data name="Function.SetColor" xml:space="preserve">
+    <value>Change Color in Title using HTML #xxxxxxxx format.
+SelectedIndex or SelectedName can be used to select object.</value>
+  </data>
+  <data name="Function.SetCountdown" xml:space="preserve">
+    <value>Set countdown duration according to Value as hh:mm:ss (00:00:00)</value>
+  </data>
+  <data name="Function.SetCrop" xml:space="preserve">
+    <value>Change current Crop value of Input.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetCropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetCropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetCropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetCropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetDynamicInput1" xml:space="preserve">
+    <value>Set Dynamic Input from Input Name or Number</value>
+  </data>
+  <data name="Function.SetDynamicInput2" xml:space="preserve">
+    <value>Set Dynamic Input from Input Name or Number</value>
+  </data>
+  <data name="Function.SetDynamicInput3" xml:space="preserve">
+    <value>Set Dynamic Input from Input Name or Number</value>
+  </data>
+  <data name="Function.SetDynamicInput4" xml:space="preserve">
+    <value>Set Dynamic Input from Input Name or Number</value>
+  </data>
+  <data name="Function.SetDynamicValue1" xml:space="preserve">
+    <value>Set Dynamic Value to use when specifying Dynamic1 as a shortcut value.</value>
+  </data>
+  <data name="Function.SetDynamicValue2" xml:space="preserve">
+    <value>Set Dynamic Value to use when specifying Dynamic2 as a shortcut value.</value>
+  </data>
+  <data name="Function.SetDynamicValue3" xml:space="preserve">
+    <value>Set Dynamic Value to use when specifying Dynamic3 as a shortcut value.</value>
+  </data>
+  <data name="Function.SetDynamicValue4" xml:space="preserve">
+    <value>Set Dynamic Value to use when specifying Dynamic4 as a shortcut value.</value>
+  </data>
+  <data name="Function.SetEffect1Strength" xml:space="preserve">
+    <value>Set Input 1 Effect Strength</value>
+  </data>
+  <data name="Function.SetEffect2Strength" xml:space="preserve">
+    <value>Set Input 2 Effect Strength</value>
+  </data>
+  <data name="Function.SetEffect3Strength" xml:space="preserve">
+    <value>Set Input 3 Effect Strength</value>
+  </data>
+  <data name="Function.SetEffect4Strength" xml:space="preserve">
+    <value>Set Input 4 Effect Strength</value>
+  </data>
+  <data name="Function.SetFader" xml:space="preserve">
+    <value>Set Master Fader T-Bar, 255 will cut to Preview</value>
+  </data>
+  <data name="Function.SetFrameDelay" xml:space="preserve">
+    <value>Set the delay in frames</value>
+  </data>
+  <data name="Function.SetGain" xml:space="preserve">
+    <value>SetGain</value>
+  </data>
+  <data name="Function.SetGainChannel1" xml:space="preserve">
+    <value>SetGainChannel1</value>
+  </data>
+  <data name="Function.SetGainChannel2" xml:space="preserve">
+    <value>SetGainChannel2</value>
+  </data>
+  <data name="Function.SetGlobalVariable" xml:space="preserve">
+    <value>SetGlobalVariable</value>
+  </data>
+  <data name="Function.SetHeadphonesVolume" xml:space="preserve">
+    <value>SetHeadphonesVolume</value>
+  </data>
+  <data name="Function.SetImage" xml:space="preserve">
+    <value>Change Image in Title according to Filename or empty to clear.
+SelectedIndex or SelectedName can be used to select image.</value>
+  </data>
+  <data name="Function.SetImageVisible" xml:space="preserve">
+    <value>Toggle Image Visibility in Title
+SelectedIndex or SelectedName can be used to select image.</value>
+  </data>
+  <data name="Function.SetImageVisibleOff" xml:space="preserve">
+    <value>Hide Image in Title
+SelectedIndex or SelectedName can be used to select image.</value>
+  </data>
+  <data name="Function.SetImageVisibleOn" xml:space="preserve">
+    <value>Show Image in Title
+SelectedIndex or SelectedName can be used to select image.</value>
+  </data>
+  <data name="Function.SetInputName" xml:space="preserve">
+    <value>Set the Display Name of the Input</value>
+  </data>
+  <data name="Function.SetLayer" xml:space="preserve">
+    <value>Change Layer in Input according to Value parameter.
+Example: 1,2 changes Layer1 to Input2</value>
+  </data>
+  <data name="Function.SetLayer10Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer10CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer10CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer10CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer10CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer10Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer10PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer10PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer10Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer10Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer10X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer10Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer10Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer1Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer1CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer1CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer1CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer1CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer1Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer1PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer1PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer1Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer1Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer1X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer1Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer1Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer2Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer2CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer2CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer2CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer2CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer2Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer2PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer2PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer2Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer2Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer2X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer2Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer2Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer3Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer3CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer3CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer3CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer3CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer3Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer3PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer3PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer3Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer3Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer3X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer3Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer3Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer4Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer4CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer4CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer4CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer4CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer4Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer4PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer4PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer4Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer4Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer4X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer4Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer4Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer5Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer5CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer5CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer5CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer5CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer5Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer5PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer5PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer5Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer5Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer5X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer5Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer5Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer6Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer6CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer6CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer6CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer6CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer6Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer6PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer6PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer6Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer6Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer6X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer6Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer6Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer7Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer7CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer7CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer7CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer7CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer7Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer7PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer7PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer7Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer7Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer7X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer7Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer7Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer8Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer8CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer8CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer8CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer8CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer8Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer8PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer8PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer8Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer8Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer8X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer8Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer8Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayer9Crop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer.
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayer9CropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer9CropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer9CropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer.
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer9CropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer.
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayer9Height" xml:space="preserve">
+    <value>Change current Height value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer9PanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayer9PanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayer9Rectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayer9Width" xml:space="preserve">
+    <value>Change current Width value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer9X" xml:space="preserve">
+    <value>Change current X value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer9Y" xml:space="preserve">
+    <value>Change current Y value of Input Layer.
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayer9Zoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetLayerAnimated" xml:space="preserve">
+    <value>Change Layer Index to Input. Animate if input exists in another layer.
+Example: 1,2,1000 changes Layer1 to Input2.</value>
+  </data>
+  <data name="Function.SetLayerDynamicCrop" xml:space="preserve">
+    <value>Change current Crop value of Input Layer from DynamicValue1 (1-10).
+X1,Y1,X2,Y2 (values between 0 and 1)</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropX1" xml:space="preserve">
+    <value>Change current Crop X1 value of Input Layer from DynamicValue1 (1-10).
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropX2" xml:space="preserve">
+    <value>Change current Crop X2 value of Input Layer from DynamicValue1 (1-10).
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropY1" xml:space="preserve">
+    <value>Change current Crop Y1 value of Input Layer from DynamicValue1 (1-10).
+0=No Crop, 1=Full Crop</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropY2" xml:space="preserve">
+    <value>Change current Crop Y2 value of Input Layer from DynamicValue1 (1-10).
+1=No Crop, 0=Full Crop</value>
+  </data>
+  <data name="Function.SetLayerDynamicHeight" xml:space="preserve">
+    <value>Change current Height value of Input Layer from DynamicValue1 (1-10).
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayerDynamicPanX" xml:space="preserve">
+    <value>Change current PanX value of Input Layer from DynamicValue1 (1-10).
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetLayerDynamicPanY" xml:space="preserve">
+    <value>Change current PanY value of Input Layer from DynamicValue1 (1-10).
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetLayerDynamicRectangle" xml:space="preserve">
+    <value>Change current Rectangle values of Input Layer from DynamicValue1 (1-10) in pixels.
+X,Y,Width,Height</value>
+  </data>
+  <data name="Function.SetLayerDynamicWidth" xml:space="preserve">
+    <value>Change current Width value of Input Layer from DynamicValue1 (1-10).
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayerDynamicX" xml:space="preserve">
+    <value>Change current X value of Input Layer from DynamicValue1 (1-10).
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayerDynamicY" xml:space="preserve">
+    <value>Change current Y value of Input Layer from DynamicValue1 (1-10).
+In pixels based on preset resolution</value>
+  </data>
+  <data name="Function.SetLayerDynamicZoom" xml:space="preserve">
+    <value>Change current Zoom level of Input Layer from DynamicValue1 (1-10).
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SetMasterVolume" xml:space="preserve">
+    <value>SetMasterVolume</value>
+  </data>
+  <data name="Function.SetMasterVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetMultiViewOverlay" xml:space="preserve">
+    <value>Change Layer in Input MultiView according to Value parameter.
+Example: 1,2 changes Layer 1 to Input2</value>
+  </data>
+  <data name="Function.SetOutput2" xml:space="preserve">
+    <value>Change what is displayed on Output 2.
+Output,Preview,MultiView,Replay,Mix,Input</value>
+  </data>
+  <data name="Function.SetOutput3" xml:space="preserve">
+    <value>Change what is displayed on Output 3.
+Output,Preview,MultiView,Replay,Mix,Input</value>
+  </data>
+  <data name="Function.SetOutput4" xml:space="preserve">
+    <value>Change what is displayed on Output 4.
+Output,Preview,MultiView,Replay,Mix,Input</value>
+  </data>
+  <data name="Function.SetOutputExternal2" xml:space="preserve">
+    <value>Change what is displayed on the External2 output.
+Output,Preview,MultiView,Replay,Mix,Input</value>
+  </data>
+  <data name="Function.SetOutputFullscreen" xml:space="preserve">
+    <value>Change what is displayed on the Fullscreen output.
+Output,Preview,MultiView,Replay,Mix,Input</value>
+  </data>
+  <data name="Function.SetOutputFullscreen2" xml:space="preserve">
+    <value>Change what is displayed on the Fullscreen2 output.
+Output,Preview,MultiView,Replay,Mix,Input</value>
+  </data>
+  <data name="Function.SetPage" xml:space="preserve">
+    <value>Set current page</value>
+  </data>
+  <data name="Function.SetPanX" xml:space="preserve">
+    <value>Change current PanX value of Input.
+0=centered, -2=100% to left, 2=100% to right</value>
+  </data>
+  <data name="Function.SetPanY" xml:space="preserve">
+    <value>Change current PanY value of Input.
+0=centered, -2=100% to bottom, 2=100% to top</value>
+  </data>
+  <data name="Function.SetPictureEffect" xml:space="preserve">
+    <value>Set transition effect for Photos and PowerPoint Inputs (Fade, Zoom, etc)</value>
+  </data>
+  <data name="Function.SetPictureEffectDuration" xml:space="preserve">
+    <value>Set duration of transition effect in Milliseconds</value>
+  </data>
+  <data name="Function.SetPictureTransition" xml:space="preserve">
+    <value>Set transition time between Photos and PowerPoint slides in Seconds</value>
+  </data>
+  <data name="Function.SetPosition" xml:space="preserve">
+    <value>Set Position of selected Input according to Value in Milliseconds</value>
+  </data>
+  <data name="Function.SetRate" xml:space="preserve">
+    <value>Set Playback speed/rate for Videos and Video Delays
+0.5=50%,1=100%,2=200% etc</value>
+  </data>
+  <data name="Function.SetRateSlowMotion" xml:space="preserve">
+    <value>Set Slow Motion speed for Instant Replay
+0.5=50%,1=100% etc</value>
+  </data>
+  <data name="Function.SetStingerGTInput1" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 1</value>
+  </data>
+  <data name="Function.SetStingerGTInput2" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 2</value>
+  </data>
+  <data name="Function.SetStingerGTInput3" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 3</value>
+  </data>
+  <data name="Function.SetStingerGTInput4" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 4</value>
+  </data>
+  <data name="Function.SetStingerGTInput5" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 5</value>
+  </data>
+  <data name="Function.SetStingerGTInput6" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 6</value>
+  </data>
+  <data name="Function.SetStingerGTInput7" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 7</value>
+  </data>
+  <data name="Function.SetStingerGTInput8" xml:space="preserve">
+    <value>Assign GT Input as animation source for Stinger 8</value>
+  </data>
+  <data name="Function.SetText" xml:space="preserve">
+    <value>Change Text in Title according to Value parameter.
+			SelectedIndex or SelectedName can be used to select Text Field</value>
+  </data>
+  <data name="Function.SetTextColour" xml:space="preserve">
+    <value>Change Colour of Text in Title in HTML format (#xxxxxx)</value>
+  </data>
+  <data name="Function.SetTextVisible" xml:space="preserve">
+    <value>Toggle Text Visibility in Title
+SelectedIndex or SelectedName can be used to select text field.</value>
+  </data>
+  <data name="Function.SetTextVisibleOff" xml:space="preserve">
+    <value>Hide Text in Title
+SelectedIndex or SelectedName can be used to select text field.</value>
+  </data>
+  <data name="Function.SetTextVisibleOn" xml:space="preserve">
+    <value>Show Text in Title
+SelectedIndex or SelectedName can be used to select text field.</value>
+  </data>
+  <data name="Function.SetTickerSpeed" xml:space="preserve">
+    <value>Change Ticker Speed.
+SelectedIndex or SelectedName can be used to select ticker field.</value>
+  </data>
+  <data name="Function.SetTransitionDuration1" xml:space="preserve">
+    <value>Change Transition Duration for Button 1</value>
+  </data>
+  <data name="Function.SetTransitionDuration2" xml:space="preserve">
+    <value>Change Transition Duration for Button 2</value>
+  </data>
+  <data name="Function.SetTransitionDuration3" xml:space="preserve">
+    <value>Change Transition Duration for Button 3</value>
+  </data>
+  <data name="Function.SetTransitionDuration4" xml:space="preserve">
+    <value>Change Transition Duration for Button 4</value>
+  </data>
+  <data name="Function.SetTransitionEffect1" xml:space="preserve">
+    <value>Change Transition for Button 1</value>
+  </data>
+  <data name="Function.SetTransitionEffect2" xml:space="preserve">
+    <value>Change Transition for Button 2</value>
+  </data>
+  <data name="Function.SetTransitionEffect3" xml:space="preserve">
+    <value>Change Transition for Button 3</value>
+  </data>
+  <data name="Function.SetTransitionEffect4" xml:space="preserve">
+    <value>Change Transition for Button 4</value>
+  </data>
+  <data name="Function.SetVariable" xml:space="preserve">
+    <value>SetVariable</value>
+  </data>
+  <data name="Function.SetVolume" xml:space="preserve">
+    <value>SetVolume</value>
+  </data>
+  <data name="Function.SetVolumeBusMixer" xml:space="preserve">
+    <value>Set Volume of an Input's Bus Mixer (M,A,B,C,D,E,F,G)</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerA" xml:space="preserve">
+    <value>Set Volume of an Input's A Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerB" xml:space="preserve">
+    <value>Set Volume of an Input's B Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerC" xml:space="preserve">
+    <value>Set Volume of an Input's C Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerD" xml:space="preserve">
+    <value>Set Volume of an Input's D Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerE" xml:space="preserve">
+    <value>Set Volume of an Input's E Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerF" xml:space="preserve">
+    <value>Set Volume of an Input's F Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerG" xml:space="preserve">
+    <value>Set Volume of an Input's G Bus</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerM" xml:space="preserve">
+    <value>Set Volume of an Input's Master Bus</value>
+  </data>
+  <data name="Function.SetVolumeChannel1" xml:space="preserve">
+    <value>When using SeparateMono on an Audio Input, this can be used to set channel volumes independently.</value>
+  </data>
+  <data name="Function.SetVolumeChannel2" xml:space="preserve">
+    <value>When using SeparateMono on an Audio Input, this can be used to set channel volumes independently.</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel (1 to 16)</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer1" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 1</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer10" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 10</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer11" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 11</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer12" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 12</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer13" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 13</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer14" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 14</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer15" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 15</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer16" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 16</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer2" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 2</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer3" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 3</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer4" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 4</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer5" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 5</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer6" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 6</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer7" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 7</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer8" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 8</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer9" xml:space="preserve">
+    <value>Set Volume of an Input's sub channel 9</value>
+  </data>
+  <data name="Function.SetVolumeFade" xml:space="preserve">
+    <value>Set volume gradually over x milliseconds.</value>
+  </data>
+  <data name="Function.SetZoom" xml:space="preserve">
+    <value>Change current Zoom level of Input.
+1=100%, 0.5=50%, 2=200%</value>
+  </data>
+  <data name="Function.SharpenOff" xml:space="preserve">
+    <value>SharpenOff</value>
+  </data>
+  <data name="Function.SharpenOn" xml:space="preserve">
+    <value>SharpenOn</value>
+  </data>
+  <data name="Function.Snapshot" xml:space="preserve">
+    <value>Create a snapshot image of the current Output. Optional Value specifies save Filename, otherwise a save file window will appear. Filename can specify date, for example mysnapshot {0:dd MMM yyyy}.jpg</value>
+  </data>
+  <data name="Function.SnapshotInput" xml:space="preserve">
+    <value>Create a snapshot image of the selected Input. Optional Value specifies save Filename, otherwise a save file window will appear. Filename can specify date, for example mysnapshot {0:dd MMM yyyy}.jpg</value>
+  </data>
+  <data name="Function.Solo" xml:space="preserve">
+    <value>Solo</value>
+  </data>
+  <data name="Function.SoloAllOff" xml:space="preserve">
+    <value>Turn off Solo for all Inputs and Busses</value>
+  </data>
+  <data name="Function.SoloOff" xml:space="preserve">
+    <value>SoloOff</value>
+  </data>
+  <data name="Function.SoloOn" xml:space="preserve">
+    <value>SoloOn</value>
+  </data>
+  <data name="Function.SoloPFL" xml:space="preserve">
+    <value>Toggle between AFL or PFL mode for Solo</value>
+  </data>
+  <data name="Function.SoloPFLOff" xml:space="preserve">
+    <value>Turn off PFL mode for Solo</value>
+  </data>
+  <data name="Function.SoloPFLOn" xml:space="preserve">
+    <value>Turn on PFL mode for Solo</value>
+  </data>
+  <data name="Function.StartCountdown" xml:space="preserve">
+    <value>StartCountdown</value>
+  </data>
+  <data name="Function.StartExternal" xml:space="preserve">
+    <value>StartExternal</value>
+  </data>
+  <data name="Function.StartMultiCorder" xml:space="preserve">
+    <value>StartMultiCorder</value>
+  </data>
+  <data name="Function.StartPlayList" xml:space="preserve">
+    <value>StartPlayList</value>
+  </data>
+  <data name="Function.StartRecording" xml:space="preserve">
+    <value>StartRecording</value>
+  </data>
+  <data name="Function.StartSRTOutput" xml:space="preserve">
+    <value>Optional output number starting from 0. Leave blank to control Output 1 only.</value>
+  </data>
+  <data name="Function.StartStopExternal" xml:space="preserve">
+    <value>StartStopExternal</value>
+  </data>
+  <data name="Function.StartStopMultiCorder" xml:space="preserve">
+    <value>StartStopMultiCorder</value>
+  </data>
+  <data name="Function.StartStopRecording" xml:space="preserve">
+    <value>StartStopRecording</value>
+  </data>
+  <data name="Function.StartStopSRTOutput" xml:space="preserve">
+    <value>Optional output number starting from 0. Leave blank to control Output 1 only.</value>
+  </data>
+  <data name="Function.StartStopStreaming" xml:space="preserve">
+    <value>Optional stream number starting from 0. Leave blank to control all streams.</value>
+  </data>
+  <data name="Function.StartStreaming" xml:space="preserve">
+    <value>Optional stream number starting from 0. Leave blank to control all streams.</value>
+  </data>
+  <data name="Function.Stinger1" xml:space="preserve">
+    <value>Stinger1</value>
+  </data>
+  <data name="Function.Stinger2" xml:space="preserve">
+    <value>Stinger2</value>
+  </data>
+  <data name="Function.Stinger3" xml:space="preserve">
+    <value>Stinger3</value>
+  </data>
+  <data name="Function.Stinger4" xml:space="preserve">
+    <value>Stinger4</value>
+  </data>
+  <data name="Function.Stinger5" xml:space="preserve">
+    <value>Stinger5</value>
+  </data>
+  <data name="Function.Stinger6" xml:space="preserve">
+    <value>Stinger6</value>
+  </data>
+  <data name="Function.Stinger7" xml:space="preserve">
+    <value>Stinger7</value>
+  </data>
+  <data name="Function.Stinger8" xml:space="preserve">
+    <value>Stinger8</value>
+  </data>
+  <data name="Function.StopCountdown" xml:space="preserve">
+    <value>Stop and Reset Countdown</value>
+  </data>
+  <data name="Function.StopExternal" xml:space="preserve">
+    <value>StopExternal</value>
+  </data>
+  <data name="Function.StopMultiCorder" xml:space="preserve">
+    <value>StopMultiCorder</value>
+  </data>
+  <data name="Function.StopPlayList" xml:space="preserve">
+    <value>StopPlayList</value>
+  </data>
+  <data name="Function.StopRecording" xml:space="preserve">
+    <value>StopRecording</value>
+  </data>
+  <data name="Function.StopSRTOutput" xml:space="preserve">
+    <value>Optional output number starting from 0. Leave blank to control Output 1 only.</value>
+  </data>
+  <data name="Function.StopStreaming" xml:space="preserve">
+    <value>Optional stream number starting from 0. Leave blank to control all streams.</value>
+  </data>
+  <data name="Function.StreamingSetKey" xml:space="preserve">
+    <value>Set Key on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,mystreamkey</value>
+  </data>
+  <data name="Function.StreamingSetPassword" xml:space="preserve">
+    <value>Set Password on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,password</value>
+  </data>
+  <data name="Function.StreamingSetURL" xml:space="preserve">
+    <value>Set URL on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,rtmp://myurl/</value>
+  </data>
+  <data name="Function.StreamingSetUsername" xml:space="preserve">
+    <value>Set Username on Custom RTMP Stream. Optional stream number starting from 0 at start followed by comma, e.g 0,username</value>
+  </data>
+  <data name="Function.SuspendCountdown" xml:space="preserve">
+    <value>Pause Countdown Only</value>
+  </data>
+  <data name="Function.SwapLayerAnimated" xml:space="preserve">
+    <value>Animate swapping the Layers in Input according to Value parameter.
+Example: 1,2,1000 swaps Layer1 and Layer2 over 1000 milliseconds.</value>
+  </data>
+  <data name="Function.SyncInternalButtonState" xml:space="preserve">
+    <value>Sync vMix state to internal button state</value>
+  </data>
+  <data name="Function.SyncState" xml:space="preserve">
+    <value>Sync vMix state to UTC</value>
+  </data>
+  <data name="Function.TitleBeginAnimation" xml:space="preserve">
+    <value>TitleBeginAnimation</value>
+  </data>
+  <data name="Function.Transition1" xml:space="preserve">
+    <value>Clicks one of the four Transition buttons in the main vMix window.</value>
+  </data>
+  <data name="Function.Transition2" xml:space="preserve">
+    <value>Transition2</value>
+  </data>
+  <data name="Function.Transition3" xml:space="preserve">
+    <value>Transition3</value>
+  </data>
+  <data name="Function.Transition4" xml:space="preserve">
+    <value>Transition4</value>
+  </data>
+  <data name="Function.Undo" xml:space="preserve">
+    <value>Undo closing Input.</value>
+  </data>
+  <data name="Function.ValueChanged" xml:space="preserve">
+    <value>ValueChanged</value>
+  </data>
+  <data name="Function.VideoCallAudioSource" xml:space="preserve">
+    <value>Master,Headphones,BusA,BusB,BusC,BusD,BusE,BusF,BusG</value>
+  </data>
+  <data name="Function.VideoCallConnect" xml:space="preserve">
+    <value>VideoCallConnect</value>
+  </data>
+  <data name="Function.VideoCallReconnect" xml:space="preserve">
+    <value>VideoCallReconnect</value>
+  </data>
+  <data name="Function.VideoCallVideoSource" xml:space="preserve">
+    <value>Output1,Output2,Output3,Output4</value>
+  </data>
+  <data name="Function.VideoDelayStartRecording" xml:space="preserve">
+    <value>Start Video Delay Recording</value>
+  </data>
+  <data name="Function.VideoDelayStartStopRecording" xml:space="preserve">
+    <value>Toggle Video Delay Recording</value>
+  </data>
+  <data name="Function.VideoDelayStopRecording" xml:space="preserve">
+    <value>Stop Video Delay Recording</value>
+  </data>
+  <data name="Function.WaitForCompletion" xml:space="preserve">
+    <value>Wait for a Video Input to reach the end of playback.</value>
+  </data>
+  <data name="Function.Win" xml:space="preserve">
+    <value>Execute windows application</value>
+  </data>
+  <data name="Function.WriteDurationToRecordingLog" xml:space="preserve">
+    <value>Write current recording duration to log file with optional tag text Value.</value>
+  </data>
+  <data name="Function.ZoomJoinMeeting" xml:space="preserve">
+    <value>ZoomJoinMeeting</value>
+  </data>
+  <data name="Function.ZoomMuteSelf" xml:space="preserve">
+    <value>ZoomMuteSelf</value>
+  </data>
+  <data name="Function.ZoomSelectParticipantByName" xml:space="preserve">
+    <value>ZoomSelectParticipantByName</value>
+  </data>
+  <data name="Function.ZoomUnMuteSelf" xml:space="preserve">
+    <value>ZoomUnMuteSelf</value>
   </data>
   <data name="WidgetSettings.Window.Title" xml:space="preserve">
     <value>Properties</value>
@@ -1304,6 +4030,30 @@ This option is useful for List Widget.</value>
   </data>
   <data name="Culture.Available" xml:space="preserve">
     <value>_</value>
+  </data>
+  <data name="DataProvider.Name.Default" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="DataProvider.Name.ExcelData" xml:space="preserve">
+    <value>Excel Data</value>
+  </data>
+  <data name="DataProvider.Name.XMLData" xml:space="preserve">
+    <value>XML Data</value>
+  </data>
+  <data name="DataProvider.Name.JSONData" xml:space="preserve">
+    <value>JSON Data</value>
+  </data>
+  <data name="DataProvider.Name.GoogleSheetsData" xml:space="preserve">
+    <value>Google Sheets Data</value>
+  </data>
+  <data name="DataProvider.Name.NDIMonitor" xml:space="preserve">
+    <value>NDI Monitor</value>
+  </data>
+  <data name="DataProvider.Name.FileSystemData" xml:space="preserve">
+    <value>File System Data</value>
+  </data>
+  <data name="DataProvider.Name.WeatherData" xml:space="preserve">
+    <value>Weather Data</value>
   </data>
   <data name="DataProvider.Excel.FilePath" xml:space="preserve">
     <value>File Path</value>

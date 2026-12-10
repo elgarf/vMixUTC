@@ -67,7 +67,11 @@ namespace vMixController.PropertiesControls
         public DataSourceControl()
         {
             InitializeComponent();
-            Sources = new ObservableCollection<string>(Singleton<SharedData>.Instance.GetDataSources());
+            Update();
+
+            // Refresh the source list every time the settings panel is opened: widgets may
+            // have been added, removed or renamed since this control was constructed.
+            Loaded += (s, e) => Update();
         }
 
         private void ComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)

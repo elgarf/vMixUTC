@@ -249,6 +249,8 @@ namespace vMixAPI
 
         private void Elements_CollectionChanged(object sender, System.Collections.Specialized.NotifyCollectionChangedEventArgs e)
         {
+            if (e.NewItems == null)
+                return;
             foreach (var item in e.NewItems.OfType<InputBase>())
             {
                 item.InputNumber = this.Number;

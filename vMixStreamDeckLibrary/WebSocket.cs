@@ -235,7 +235,7 @@ namespace vMixStreamDeckLibrary
 								}
 								case 127:
 								{
-									byte[] array3 = new byte[64];
+									byte[] array3 = new byte[8];
 									this.m_ReceiveStream.Read(array3, 0, 8);
 									Array.Reverse(array3);
 									this.m_PendingData = (int)BitConverter.ToUInt64(array3, 0);

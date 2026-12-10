@@ -242,14 +242,17 @@ namespace vMixController.Classes
                     s = GetXmlSerializer<ObservableCollection<Pair<string, string>>>();
                     var globals = (ObservableCollection<Pair<string, string>>)s.Deserialize(reader);
                     //Add or update global variable, according to controller variables
-                    foreach (var item in globals)
-                    {
-                        var globalSettings = ((ViewModelLocator)App.Current.FindResource("Locator"))?.GlobalSettings;
-                        if (globalSettings.Variables.Count(x => x.A == item.A) == 0)
-                            globalSettings.Variables.Add(item);
-                        else
-                            globalSettings.Variables.Where(x => x.A == item.A).First().B = item.B;
-                    }
+                    if (globals != null)
+                        foreach (var item in globals)
+                        {
+                            var globalSettings = ((ViewModelLocator)App.Current.FindResource("Locator"))?.GlobalSettings;
+                            if (globalSettings == null)
+                                continue;
+                            if (globalSettings.Variables.Count(x => x.A == item.A) == 0)
+                                globalSettings.Variables.Add(item);
+                            else
+                                globalSettings.Variables.Where(x => x.A == item.A).First().B = item.B;
+                        }
                     reader.ReadEndElement();
                 }
 
@@ -429,8 +432,14 @@ namespace vMixController.Classes
 
         public static string GetNextCopyName(string originalName)
         {
+            // Suffix is localized so a widget named in Chinese gets the localized suffix instead of "copy".
+            // "xxx copy". The English word is still recognized when scanning backwards,
+            // so controllers saved under an English UI keep working.
+            var copySuffix = vMixControllerSkin.Localization.LocalizationManager.Instance
+                .GetLocalizedOrOriginal("Widget.CopyNameSuffix", "copy");
+
             if (string.IsNullOrWhiteSpace(originalName))
-                return "copy";
+                return copySuffix;
 
             // 1. Если в конце число → увеличиваем его
             var numberMatch = Regex.Match(originalName, @"^(.*?)(\d+)$");
@@ -441,14 +450,15 @@ namespace vMixController.Classes
                 return $"{prefix}{number + 1}";
             }
 
-            // 2. Если заканчивается на "copy" → добавляем "2"
-            if (originalName.EndsWith("copy", StringComparison.OrdinalIgnoreCase))
+            // 2. Если уже заканчивается на суффикс копии (локализованный или английский) → добавляем "2"
+            if (originalName.EndsWith(copySuffix, StringComparison.CurrentCultureIgnoreCase)
+                || originalName.EndsWith("copy", StringComparison.OrdinalIgnoreCase))
             {
                 return originalName + " 2";
             }
 
-            // 3. Во всех остальных случаях → добавляем "copy"
-            return originalName + " copy";
+            // 3. Во всех остальных случаях → добавляем суффикс
+            return originalName + " " + copySuffix;
         }
 
         public static object NormalizeParameterValue(object value)
@@ -751,7 +761,7 @@ namespace vMixController.Classes
                     (byte)a,
                     (byte)Math.Max(0, Math.Min(255, Convert.ToInt32(double.Parse($"{r * 255D:0.00}")))),
                     (byte)Math.Max(0, Math.Min(255, Convert.ToInt32(double.Parse($"{g * 255D:0.00}")))),
-                    (byte)Math.Max(0, Math.Min(255, Convert.ToInt32(double.Parse($"{bl * 250D:0.00}")))));
+                    (byte)Math.Max(0, Math.Min(255, Convert.ToInt32(double.Parse($"{bl * 255D:0.00}")))));
         }
 
 

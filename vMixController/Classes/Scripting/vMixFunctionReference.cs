@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using vMixControllerSkin.Localization;
 
 namespace vMixController.Classes.Scripting
 {
@@ -12,6 +13,22 @@ namespace vMixController.Classes.Scripting
         public int Timeout { get; set; } = 5000;
         public string Description { get; set; }
         public string Function { get; set; }
+
+        /// <summary>
+        /// Tooltip text for the command list. Looks up the localized value by the
+        /// function name and falls back to the English description (or the function
+        /// name itself) when no translation exists yet.
+        /// </summary>
+        public string TooltipText
+        {
+            get
+            {
+                var english = string.IsNullOrWhiteSpace(Description) ? Function : Description;
+                var key = $"Function.{Function}";
+                return LocalizationManager.Instance.GetLocalizedOrOriginal(key, english);
+            }
+        }
+
         public bool Native { get; set; }
         private string _formatString;
         //Input - 0, Int Value - 1, String Value - 2

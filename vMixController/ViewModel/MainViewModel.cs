@@ -1,4 +1,4 @@
-using CommonServiceLocator;
+﻿using CommonServiceLocator;
 using GalaSoft.MvvmLight;
 using GalaSoft.MvvmLight.CommandWpf;
 using GalaSoft.MvvmLight.Messaging;
@@ -28,7 +28,6 @@ using System.Xml.Serialization;
 using vMixAPI;
 using vMixController.Classes;
 using vMixController.Classes.Scripting;
-using vMixController.Classes.vMixController.Classes;
 using vMixController.Extensions;
 using vMixControllerSkin.Localization;
 using vMixController.Messages;
@@ -82,6 +81,7 @@ namespace vMixController.ViewModel
         Point _relativeClickPoint;
         Thickness _rawSelectorPosition = new Thickness();
         bool _skipClick = false;
+        bool _touchDownOnInteractive = false;
 
 
         private bool _isHotkeysEnabled = true;
@@ -405,6 +405,8 @@ namespace vMixController.ViewModel
         private void LocalizationManager_CultureChanged(object sender, EventArgs e)
         {
             LocalizeVirtualInputs(Model);
+            RefreshTitle();
+            RefreshDataProviderNames();
         }
 
         private Status _status = Classes.Status.Offline;
@@ -511,6 +513,43 @@ namespace vMixController.ViewModel
 
                 _externalDataProviders = value;
                 RaisePropertyChanged(nameof(ExternalDataProviders));
+            }
+        }
+
+        /// <summary>
+        /// Maps a data provider's English AssemblyDescription to its localized display name.
+        /// Falls back to the original description when no translation exists.
+        /// </summary>
+        private static string GetDataProviderDisplayName(string description)
+        {
+            // The weather provider ships with an empty AssemblyDescription; give it a stable key.
+            if (string.IsNullOrWhiteSpace(description))
+                return LocalizationManager.Instance.GetLocalizedOrOriginal("DataProvider.Name.WeatherData", "Weather Data");
+
+            var key = "DataProvider.Name." + description.Replace(" ", "");
+            return LocalizationManager.Instance.GetLocalizedOrOriginal(key, description);
+        }
+
+        /// <summary>
+        /// Re-translates the external data provider menu entries after a language change.
+        /// The original English name is recovered from the template control's Name; the
+        /// "Default" entry has no Name, so an empty name is treated as "Default".
+        /// </summary>
+        private void RefreshDataProviderNames()
+        {
+            if (ExternalDataProviders == null)
+                return;
+
+            foreach (var item in ExternalDataProviders)
+            {
+                if (item == null)
+                    continue;
+
+                var original = item.B?.Name;
+                if (string.IsNullOrWhiteSpace(original))
+                    original = "Default";
+
+                item.A = GetDataProviderDisplayName(original);
             }
         }
 
@@ -742,7 +781,7 @@ namespace vMixController.ViewModel
         #endregion
 
 
-        private string _title = string.Format(CultureInfo.CreateSpecificCulture("en-US").DateTimeFormat, "vMix Universal Title Controller ({0:d})", GetBuildDateTime(Assembly.GetExecutingAssembly()));
+        private string _title = BuildLocalizedTitle();
 
         /// <summary>
         /// Sets and gets the Title property.
@@ -761,6 +800,29 @@ namespace vMixController.ViewModel
                 _title = value;
                 RaisePropertyChanged(nameof(Title));
             }
+        }
+
+        /// <summary>
+        /// Builds the window title from the localized MainWindow.Title resource plus the
+        /// build date, using the current UI culture's date format.
+        /// </summary>
+        private static string BuildLocalizedTitle()
+        {
+            var title = LocalizationManager.Instance["MainWindow.Title"];
+            return string.Format(CultureInfo.CurrentUICulture.DateTimeFormat, "{0} ({1:d})", title, GetBuildDateTime(Assembly.GetExecutingAssembly()));
+        }
+
+        /// <summary>
+        /// Rebuilds the window title for the current culture, preserving the
+        /// " [Update Available]" suffix when an update has been detected.
+        /// </summary>
+        private void RefreshTitle()
+        {
+            var title = BuildLocalizedTitle();
+            if (!string.IsNullOrEmpty(_updateLink))
+                title += " [Update Available]";
+            _title = title;
+            RaisePropertyChanged(nameof(Title));
         }
 
         private bool _isGhosted = false;
@@ -1261,7 +1323,7 @@ namespace vMixController.ViewModel
                     ?? (_switchLockCommand = new RelayCommand<vMixController.Widgets.vMixControl>(
                     p =>
                     {
-                        SaveUndo(string.Format(LocalizationManager.Instance["Undo.LockChanged"], p.Type, p.Name));
+                        SaveUndo(string.Format(LocalizationManager.Instance["Undo.LockChanged"], p.LocalizedType, p.Name));
                         p.Locked = !p.Locked;
                         p.IsPasswordLocked = p.IsPasswordLockable && p.Locked && (!string.IsNullOrWhiteSpace(WindowSettings.UserName) || !string.IsNullOrWhiteSpace(WindowSettings.Password));
                     }));
@@ -1281,7 +1343,7 @@ namespace vMixController.ViewModel
                     ?? (_removeWidgetCommand = new RelayCommand<vMixController.Widgets.vMixControl>(
                     p =>
                     {
-                        SaveUndo(string.Format(LocalizationManager.Instance["Undo.WidgetRemoved"], p.Type, p.Name));
+                        SaveUndo(string.Format(LocalizationManager.Instance["Undo.WidgetRemoved"], p.LocalizedType, p.Name));
 
                         int processed = 0;
                         foreach (var widget in Widgets.Where(x => x.Selected).ToArray())
@@ -1499,11 +1561,15 @@ namespace vMixController.ViewModel
                                 Owner = App.Current.MainWindow
                             };
                         p.BeforePropertiesChanged();
+                        var previousName = p.Name;
                         var result = _settings.ShowDialog();
                         if (result.HasValue && result.Value)
                         {
-                            SaveUndo(string.Format(LocalizationManager.Instance["Undo.WidgetPropertiesChanged"], p.Type, p.Name));
+                            SaveUndo(string.Format(LocalizationManager.Instance["Undo.WidgetPropertiesChanged"], p.LocalizedType, p.Name));
                             _settings.SaveConnectedWidgetProperties();
+
+                            // The name is applied above; keep other widgets' references in sync.
+                            MigrateWidgetReferences(previousName, p.Name);
                         }
                         p.AfterPropertiesChanged();
 
@@ -1519,6 +1585,42 @@ namespace vMixController.ViewModel
                         FocusManager.SetFocusedElement(null, null);*/
                     }));
             }
+        }
+
+        /// <summary>
+        /// Keeps cross-widget references in sync when a widget is renamed.
+        /// Only <see cref="vMixControlExternalData.SelectionSourceName"/> and
+        /// <see cref="vMixControlList.DataSource"/> store another widget's Name,
+        /// so those are the only places that need updating.
+        /// </summary>
+        private void MigrateWidgetReferences(string oldName, string newName)
+        {
+            if (string.IsNullOrWhiteSpace(oldName) || string.IsNullOrWhiteSpace(newName) || oldName == newName)
+                return;
+
+            var updated = 0;
+
+            foreach (var widget in Widgets)
+            {
+                if (widget is vMixControlExternalData externalData
+                    && externalData.SelectionSourceName == oldName)
+                {
+                    externalData.SelectionSourceName = newName;
+                    updated++;
+                }
+
+                if (widget is vMixControlList list
+                    && list.DataSource != null
+                    && list.DataSource.A == oldName)
+                {
+                    list.DataSource.A = newName;
+                    list.RefreshDataSourceBinding();
+                    updated++;
+                }
+            }
+
+            if (updated > 0)
+                _logger.Info("Widget renamed '{0}' -> '{1}', {2} reference(s) updated.", oldName, newName, updated);
         }
 
         Action<Point> _createWidget;
@@ -1556,7 +1658,7 @@ namespace vMixController.ViewModel
                                 widget.Update();
 
 
-                                SaveUndo(string.Format(LocalizationManager.Instance["Undo.WidgetCreated"], widget.Type));
+                                SaveUndo(string.Format(LocalizationManager.Instance["Undo.WidgetCreated"], widget.LocalizedType));
                                 var undoStackDepthBeforeProperties = _undoStack.Count;
 
                                 InsertWidgetByZIndex(widget);
@@ -1622,7 +1724,12 @@ namespace vMixController.ViewModel
                             return;
                         }
                         SelectorEnabled = false;
-                        if (!Keyboard.IsKeyDown(Key.LeftCtrl) && !Keyboard.IsKeyDown(Key.RightCtrl))
+                        // S2: when a touch taps an interactive control such as a button, WPF promotes it to a mouse event
+                        // that bubbles to LayoutGrid, whose no-Ctrl branch clears the whole selection. Touch has no Ctrl,
+                        // so one button tap would wipe a multi-selection. The check is cached on Down (on Up LayoutGrid has
+                        // already captured the mouse and OriginalSource is unreliable), and requires the Up event to be touch-promoted too.
+                        if (!Keyboard.IsKeyDown(Key.LeftCtrl) && !Keyboard.IsKeyDown(Key.RightCtrl) &&
+                            !(_touchDownOnInteractive && p.StylusDevice?.TabletDevice?.Type == TabletDeviceType.Touch))
                             foreach (var item in _widgets)
                             {
                                 item.Selected = false;
@@ -1668,6 +1775,8 @@ namespace vMixController.ViewModel
                         if (WindowSettings.Locked)
                             return;
 
+                        _touchDownOnInteractive = IsPromotedTouchOnInteractive(p);
+
                         var mw = App.Current?.MainWindow as vMixController.MainWindow;
                         var pos = mw?.LayoutGrid != null
                             ? (mw.ToCanvasContentPoint(Mouse.GetPosition(mw.LayoutGrid), WindowSettings.UseInfiniteCanvas))
@@ -1695,6 +1804,32 @@ namespace vMixController.ViewModel
             }
         }
 
+
+        // S2 helper: whether the mouse event was promoted from a touch that landed on an interactive control.
+        // OriginalSource is a template-internal element (ContentPresenter etc.), so climb the visual tree
+        // (falling back to the logical tree for non-Visual text elements); the interactive-control set matches
+        // MainWindow.IsInteractiveElementForTouch. A real mouse has StylusDevice == null and always returns false.
+        private static bool IsPromotedTouchOnInteractive(MouseButtonEventArgs e)
+        {
+            if (e.StylusDevice?.TabletDevice?.Type != TabletDeviceType.Touch)
+                return false;
+            DependencyObject dep = e.OriginalSource as DependencyObject;
+            while (dep != null)
+            {
+                if (dep is System.Windows.Controls.Primitives.ButtonBase || dep is System.Windows.Controls.Primitives.Thumb
+                    || dep is System.Windows.Controls.ComboBox || dep is System.Windows.Controls.TextBox
+                    || dep is System.Windows.Controls.Slider)
+                    return true;
+                // Text elements such as Run are DependencyObjects but not Visuals, so VisualTreeHelper.GetParent throws
+                // InvalidOperationException; fall back to the logical tree for non-Visuals (Run logical parent is its host TextBlock,
+                // which is a Visual, so the next iteration returns to the visual tree)
+                if (dep is Visual visualDep)
+                    dep = VisualTreeHelper.GetParent(visualDep);
+                else
+                    dep = LogicalTreeHelper.GetParent(dep);
+            }
+            return false;
+        }
 
         private RelayCommand<MouseEventArgs> _mouseMove;
 
@@ -2322,17 +2457,15 @@ namespace vMixController.ViewModel
             state.Inputs.Insert(0, input);
         }
 
+        /// <summary>
+        /// Intentionally does nothing now: the virtual input titles ("[Active]" / "[Preview]")
+        /// are referenced by scripts and property editors via Title matching, so localizing
+        /// them would break controllers that were saved under another UI language.
+        /// The inputs keep the stable English titles defined in State.CreateAsync.
+        /// </summary>
         private void LocalizeVirtualInputs(vMixAPI.State state)
         {
-            if (state?.Inputs == null) return;
-
-            var active = state.Inputs.FirstOrDefault(x => x.Key == "-1");
-            if (active != null)
-                active.Title = LocalizationManager.Instance["MainViewModel.VirtualInputs.Active"];
-
-            var preview = state.Inputs.FirstOrDefault(x => x.Key == "0");
-            if (preview != null)
-                preview.Title = LocalizationManager.Instance["MainViewModel.VirtualInputs.Preview"];
+            // No-op: see summary above. Kept as a method so existing call sites stay valid.
         }
 
         private void State_OnStateCreated(object sender, EventArgs e)
@@ -2805,7 +2938,7 @@ namespace vMixController.ViewModel
             if (files.Count() > 0)
                 ExternalDataProviders.Add(new Pair<string, vMixControl>()
                 {
-                    A = "Default",
+                    A = GetDataProviderDisplayName("Default"),
                     B = new vMixControlExternalData()
                     {
                         Color = ViewModel.vMixWidgetSettingsViewModel.Colors[1].A,
@@ -2828,7 +2961,7 @@ namespace vMixController.ViewModel
                         BorderColor = ViewModel.vMixWidgetSettingsViewModel.Colors[0].B
                     };
                     control.Update();
-                    ExternalDataProviders.Add(new Pair<string, vMixControl>() { A = control.Name, B = control });
+                    ExternalDataProviders.Add(new Pair<string, vMixControl>() { A = GetDataProviderDisplayName(control.Name), B = control });
 
                 }
                 catch (Exception e)
@@ -3165,7 +3298,7 @@ namespace vMixController.ViewModel
             }
 
             var url = new Uri(vMixAPI.StateFabrique.GetUrl(WindowSettings.IP, WindowSettings.Port));
-            vMixAPI.APIRequestManagerV2.GetApiResponseAsync(url.ToString(), new WeakAction((response, exception) =>
+            _ = vMixAPI.APIRequestManagerV2.GetApiResponseAsync(url.ToString(), new WeakAction((response, exception) =>
             {
                 var dispatcher = Application.Current?.Dispatcher;
                 Action updateAction = () =>
@@ -3179,7 +3312,7 @@ namespace vMixController.ViewModel
                     }
                     if (Model != null && (Model.Ip == WindowSettings.IP && Model.Port == WindowSettings.Port))
                     {
-                        var oldInputs = Model.Inputs.Select(x => x.Key).Skip(3);
+                        var oldInputs = Model.Inputs.Select(x => x.Key).Skip(2);
                         var newInputs = Regex.Matches(response, @"<input[^>]*key=""([^""]+)""").OfType<Match>().Select(x => x.Groups[1].Value);
                         if (oldInputs.Count() != newInputs.Count() || oldInputs.Intersect(newInputs).Count() != oldInputs.Count())
                             Status = Status.InputsChanged;

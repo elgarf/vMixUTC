@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Globalization;
+using System.Linq;
 using System.Xml;
 
 namespace vMixController.Classes.Scripting
@@ -90,7 +91,7 @@ namespace vMixController.Classes.Scripting
             bool hasErrors = false;
             vMixControlExpressionHelper.BuildInputMaps(doc, out var inputNumberByKey, out var inputKeyByNumber);
 
-            foreach (var command in _commands)
+            foreach (var command in _commands.ToList())
             {
                 if (!command.UseInActiveState)
                 {
@@ -121,9 +122,17 @@ namespace vMixController.Classes.Scripting
                 }
 
                 // 4. Форматирование ожидаемого значения и сравнение
-                string expectedValuePattern = string.Format(command.Action.ActiveStateValue,
-                    args.InputNumber, args.IntParameter, args.StringParameter, args.IntParameter - 1,
-                    args.InputNumber, "", args.KeyByInt, args.KeyByString);
+                string expectedValuePattern;
+                try
+                {
+                    expectedValuePattern = string.Format(command.Action.ActiveStateValue,
+                        args.InputNumber, args.IntParameter, args.StringParameter, args.IntParameter - 1,
+                        args.InputNumber, "", args.KeyByInt, args.KeyByString);
+                }
+                catch (FormatException)
+                {
+                    continue;
+                }
 
                 if (ValuesMatch(actualValue, expectedValuePattern))
                 {
@@ -149,7 +158,7 @@ namespace vMixController.Classes.Scripting
 
                 CalculateExpression<int>(item.Parameter, PopulateVariables, Exp_EvaluateFunction, out int intParam);
                 CalculateExpression<object>(item.StringParameter, PopulateVariables, Exp_EvaluateFunction, out object strParam);
-                CalculateExpression<float>(item.Parameter, PopulateVariables, Exp_EvaluateFunction, out float floatParam);
+                CalculateExpression<float>(item.FloatParameter, PopulateVariables, Exp_EvaluateFunction, out float floatParam);
 
                 int strParamAsInt;
                 // Использование 'out var' доступно в C# 7.0, поддерживаемом .NET 4.7.2
@@ -195,9 +204,16 @@ namespace vMixController.Classes.Scripting
                 return null;
             }
 
-            return string.Format(pathTemplate,
-                args.InputKey, args.IntParameter, args.StringParameter, args.IntParameter - 1,
-                args.InputNumber, "", args.KeyByInt, args.KeyByString, args.FloatParameter);
+            try
+            {
+                return string.Format(pathTemplate,
+                    args.InputKey, args.IntParameter, args.StringParameter, args.IntParameter - 1,
+                    args.InputNumber, "", args.KeyByInt, args.KeyByString, args.FloatParameter);
+            }
+            catch (FormatException)
+            {
+                return pathTemplate;
+            }
         }
 
         /// <summary>

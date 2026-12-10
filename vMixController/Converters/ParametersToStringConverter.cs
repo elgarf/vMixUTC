@@ -24,7 +24,7 @@ namespace vMixController.Converters
         public object Convert(object value, Type targetType, object parameter, CultureInfo culture)
         {
             var val = (ICollection<One<string>>)value;
-            if (val.Count > 0)
+            if (val.Count > 1)
                 return val.Skip(1).Select(x => x.A).Aggregate((x, y) => x + y);
             return "";
         }

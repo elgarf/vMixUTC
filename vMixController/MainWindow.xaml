@@ -406,7 +406,7 @@
                 <MenuItem.ItemContainerStyle>
                     <Style TargetType="MenuItem">
                         <Style.Setters>
-                            <Setter Property="Header" Value="{Binding NativeName}"/>
+                            <Setter Property="Header" Value="{Binding Converter={c:CultureDisplayNameConverter}}"/>
                             <Setter Property="Tag" Value="{Binding}"/>
                             <Setter Property="IsChecked">
                                 <Setter.Value>
@@ -837,7 +837,7 @@
                             <RowDefinition Height="2*"/>
                             <RowDefinition/>
                         </Grid.RowDefinitions>
-                        <ScrollViewer Grid.RowSpan="2" Grid.ColumnSpan="2" x:Name="MainScrollViewer" Tag="{Binding IsHotkeysEnabled, Converter={wpfc:BoolToInverseBoolConverter}}"  IsManipulationEnabled="True" PreviewMouseWheel="ScrollViewer_PreviewMouseWheel">
+                        <ScrollViewer Grid.RowSpan="2" Grid.ColumnSpan="2" x:Name="MainScrollViewer" Tag="{Binding IsHotkeysEnabled, Converter={wpfc:BoolToInverseBoolConverter}}"  IsManipulationEnabled="False" PreviewMouseWheel="ScrollViewer_PreviewMouseWheel" PreviewTouchDown="MainScrollViewer_PreviewTouchDown" PreviewTouchMove="MainScrollViewer_PreviewTouchMove" PreviewTouchUp="MainScrollViewer_PreviewTouchUp">
                             <ScrollViewer.Style>
                                 <Style TargetType="ScrollViewer">
                                     <Setter Property="VerticalScrollBarVisibility" Value="Auto"/>

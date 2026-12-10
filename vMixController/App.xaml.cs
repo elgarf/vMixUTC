@@ -71,21 +71,43 @@ namespace vMixController
             var ss = new SplashScreenGdip.SplashScreen(400, _splashImage);
             SplashScreen = ss;
             ss.Closed += Ss_Closed;
-            Task.Run(() => ss.Run());
+            _ = Task.Run(() => ss.Run());
 
             //var e = (UIElement)Activator.CreateInstance(typeof(UTCSplashScreen));
         }
 
         private static void Ss_Closed(object sender, EventArgs e)
         {
-            Task.Run(() =>
+            // Activate the main window after the splash screen closes, so the app
+            // comes to the foreground and receives focus on startup.
+            // The original while(!activated) loop retried forever: when the process
+            // is not in the foreground, Window.Activate() keeps returning false and
+            // makes Windows flash the taskbar button, causing endless blinking.
+            // Retry a bounded number of times until the main window is ready, then
+            // activate once - preserving the original intent without the infinite loop.
+            _ = Task.Run(() =>
             {
-                bool activated = false;
-                while (!activated)
+                const int MaxAttempts = 20; // Wait at most ~1s (20 × 50ms)
+                for (int attempt = 0; attempt < MaxAttempts; attempt++)
                 {
+                    bool done = Application.Current.Dispatcher.Invoke(() =>
+                    {
+                        var window = Application.Current?.MainWindow;
+                        if (window == null || !window.IsLoaded)
+                            return false; // Main window not ready yet
+
+                        // Window is ready: activate once and stop. Do not retry on a
+                        // false return from Activate(), or a background process would
+                        // keep flashing the taskbar button.
+                        window.Activate();
+                        window.Focus();
+                        return true;
+                    });
+
+                    if (done)
+                        break;
+
                     Thread.Sleep(50);
-                    
-                    activated = Application.Current.Dispatcher.Invoke(() => Application.Current.MainWindow.Activate());
                 }
             });
         }

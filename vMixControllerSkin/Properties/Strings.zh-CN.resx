@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -370,6 +370,9 @@
   <data name="MainWindow.Tab.Layout" xml:space="preserve">
     <value>布局</value>
   </data>
+  <data name="MainWindow.Title" xml:space="preserve">
+    <value>vMix UTC 通用标题控制器</value>
+  </data>
   <data name="MainWindow.Settings.WindowProperties" xml:space="preserve">
     <value>窗口属性</value>
   </data>
@@ -518,6 +521,9 @@
   <data name="PropertyEditor.ExternalData.LoopData" xml:space="preserve">
     <value>循环数据</value>
   </data>
+  <data name="PropertyEditor.ExternalData.SelectionSource" xml:space="preserve">
+    <value>选择来源（列表控件名称）</value>
+  </data>
   <data name="PropertyEditor.Timer.SplitText" xml:space="preserve">
     <value>拆分文本</value>
   </data>
@@ -535,6 +541,12 @@
   </data>
   <data name="PropertyEditor.Timer.RecoverOnSync.Help" xml:space="preserve">
     <value>同步时从 vMix 状态恢复计时器值，某些格式字符串下可能无法工作。</value>
+  </data>
+  <data name="PropertyEditor.Timer.DisplayZeroWhenStopped" xml:space="preserve">
+    <value>停止时显示 00:00:00</value>
+  </data>
+  <data name="PropertyEditor.Timer.DisplayZeroWhenStopped.Help" xml:space="preserve">
+    <value>关闭后，停止时保留当前时间显示。</value>
   </data>
   <data name="PropertyEditor.Timer.Events" xml:space="preserve">
     <value>事件</value>
@@ -583,6 +595,9 @@
   </data>
   <data name="Widget.Playlist.ToolTip.Next" xml:space="preserve">
     <value>下一项</value>
+  </data>
+  <data name="Widget.CopyNameSuffix" xml:space="preserve">
+    <value>副本</value>
   </data>
   <data name="Widget.Button.ToolTip.PossibleLoopDetected" xml:space="preserve">
     <value>检测到可能的循环</value>
@@ -677,6 +692,9 @@
   <data name="ScriptEditor.Field.Index" xml:space="preserve">
     <value>索引</value>
   </data>
+  <data name="ScriptEditor.Field.Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
   <data name="ScriptEditor.Field.Duration" xml:space="preserve">
     <value>时长</value>
   </data>
@@ -752,6 +770,2511 @@
   <data name="ScriptEditor.Help.CodeEditor.3" xml:space="preserve">
     <value>建议先从可视化构造器开始，然后再切换到代码编辑。</value>
   </data>
+  <data name="WidgetType.Label" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="WidgetType.External Data" xml:space="preserve">
+    <value>外部数据</value>
+  </data>
+  <data name="WidgetType.MIDI Device" xml:space="preserve">
+    <value>MIDI 设备</value>
+  </data>
+  <data name="WidgetType.List" xml:space="preserve">
+    <value>列表</value>
+  </data>
+  <data name="WidgetType.Container" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="WidgetType.Stream Deck Device" xml:space="preserve">
+    <value>Stream Deck 设备</value>
+  </data>
+  <data name="WidgetType.TBar" xml:space="preserve">
+    <value>推子</value>
+  </data>
+  <data name="WidgetType.Clock" xml:space="preserve">
+    <value>时钟</value>
+  </data>
+  <data name="WidgetType.Score" xml:space="preserve">
+    <value>比分</value>
+  </data>
+  <data name="WidgetType.Button" xml:space="preserve">
+    <value>按钮</value>
+  </data>
+  <data name="WidgetType.Playlist" xml:space="preserve">
+    <value>播放列表</value>
+  </data>
+  <data name="WidgetType.Multi State" xml:space="preserve">
+    <value>多状态</value>
+  </data>
+  <data name="WidgetType.Region" xml:space="preserve">
+    <value>区域</value>
+  </data>
+  <data name="WidgetType.Timer" xml:space="preserve">
+    <value>计时器</value>
+  </data>
+  <data name="WidgetType.Text Field" xml:space="preserve">
+    <value>文本框</value>
+  </data>
+  <data name="WidgetType.VariableViewer" xml:space="preserve">
+    <value>变量查看器</value>
+  </data>
+  <data name="WidgetType.Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="WidgetColor.Gray" xml:space="preserve">
+    <value>灰色</value>
+  </data>
+  <data name="WidgetColor.Slate Gray" xml:space="preserve">
+    <value>石板灰</value>
+  </data>
+  <data name="WidgetColor.Blue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="WidgetColor.Aqua" xml:space="preserve">
+    <value>水蓝</value>
+  </data>
+  <data name="WidgetColor.Aquamarine" xml:space="preserve">
+    <value>海蓝宝石</value>
+  </data>
+  <data name="WidgetColor.Fuchsia" xml:space="preserve">
+    <value>紫红</value>
+  </data>
+  <data name="WidgetColor.Purple" xml:space="preserve">
+    <value>紫色</value>
+  </data>
+  <data name="WidgetColor.Orange" xml:space="preserve">
+    <value>橙色</value>
+  </data>
+  <data name="WidgetColor.Green" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="WidgetColor.Emerald" xml:space="preserve">
+    <value>祖母绿</value>
+  </data>
+  <data name="WidgetColor.Red" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="WidgetColor.Yellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="WidgetColor.White" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="WidgetColor.Brown" xml:space="preserve">
+    <value>棕色</value>
+  </data>
+  <data name="WidgetColor.Rose" xml:space="preserve">
+    <value>玫红</value>
+  </data>
+  <data name="WidgetColor.Indigo" xml:space="preserve">
+    <value>靛蓝</value>
+  </data>
+  <data name="WidgetColor.Olive" xml:space="preserve">
+    <value>橄榄色</value>
+  </data>
+  <data name="WidgetColor.Dark Teal" xml:space="preserve">
+    <value>深青</value>
+  </data>
+  <data name="WidgetColor.Dark Taupe" xml:space="preserve">
+    <value>深灰褐</value>
+  </data>
+  <data name="WidgetColor.Dark Periwinkle" xml:space="preserve">
+    <value>深长春花蓝</value>
+  </data>
+  <data name="Function.ActivatorRefresh" xml:space="preserve">
+    <value>刷新所有激活器设备</value>
+  </data>
+  <data name="Function.ActiveInput" xml:space="preserve">
+    <value>发送到输出</value>
+  </data>
+  <data name="Function.AddInput" xml:space="preserve">
+    <value>创建新输入</value>
+  </data>
+  <data name="Function.AdjustCountdown" xml:space="preserve">
+    <value>调整倒计时（加减秒）</value>
+  </data>
+  <data name="Function.API" xml:space="preserve">
+    <value>调用 API</value>
+  </data>
+  <data name="Function.APIPOST" xml:space="preserve">
+    <value>调用 API (POST)</value>
+  </data>
+  <data name="Function.Audio" xml:space="preserve">
+    <value>切换静音</value>
+  </data>
+  <data name="Function.AudioAuto" xml:space="preserve">
+    <value>音频自动</value>
+  </data>
+  <data name="Function.AudioAutoOff" xml:space="preserve">
+    <value>音频自动关</value>
+  </data>
+  <data name="Function.AudioAutoOn" xml:space="preserve">
+    <value>音频自动开</value>
+  </data>
+  <data name="Function.AudioBus" xml:space="preserve">
+    <value>母线音频</value>
+  </data>
+  <data name="Function.AudioBusOff" xml:space="preserve">
+    <value>母线音频关</value>
+  </data>
+  <data name="Function.AudioBusOn" xml:space="preserve">
+    <value>母线音频开</value>
+  </data>
+  <data name="Function.AudioChannelMatrixApplyPreset" xml:space="preserve">
+    <value>应用通道矩阵预设</value>
+  </data>
+  <data name="Function.AudioMixerShowHide" xml:space="preserve">
+    <value>音频混音器显示/隐藏</value>
+  </data>
+  <data name="Function.AudioOff" xml:space="preserve">
+    <value>音频关</value>
+  </data>
+  <data name="Function.AudioOn" xml:space="preserve">
+    <value>音频开</value>
+  </data>
+  <data name="Function.AudioPluginOff" xml:space="preserve">
+    <value>关闭音频插件</value>
+  </data>
+  <data name="Function.AudioPluginOn" xml:space="preserve">
+    <value>开启音频插件</value>
+  </data>
+  <data name="Function.AudioPluginOnOff" xml:space="preserve">
+    <value>切换音频插件</value>
+  </data>
+  <data name="Function.AudioPluginShow" xml:space="preserve">
+    <value>显示音频插件编辑器</value>
+  </data>
+  <data name="Function.AutoPauseOff" xml:space="preserve">
+    <value>自动暂停关</value>
+  </data>
+  <data name="Function.AutoPauseOn" xml:space="preserve">
+    <value>自动暂停开</value>
+  </data>
+  <data name="Function.AutoPlayFirst" xml:space="preserve">
+    <value>切换自动播放第一个</value>
+  </data>
+  <data name="Function.AutoPlayFirstOff" xml:space="preserve">
+    <value>自动播放第一个关</value>
+  </data>
+  <data name="Function.AutoPlayFirstOn" xml:space="preserve">
+    <value>自动播放第一个开</value>
+  </data>
+  <data name="Function.AutoPlayNext" xml:space="preserve">
+    <value>切换自动播放下一个</value>
+  </data>
+  <data name="Function.AutoPlayNextOff" xml:space="preserve">
+    <value>自动播放下一个关</value>
+  </data>
+  <data name="Function.AutoPlayNextOn" xml:space="preserve">
+    <value>自动播放下一个开</value>
+  </data>
+  <data name="Function.AutoPlayOff" xml:space="preserve">
+    <value>自动播放关</value>
+  </data>
+  <data name="Function.AutoPlayOn" xml:space="preserve">
+    <value>自动播放开</value>
+  </data>
+  <data name="Function.AutoRestartOff" xml:space="preserve">
+    <value>自动重启关</value>
+  </data>
+  <data name="Function.AutoRestartOn" xml:space="preserve">
+    <value>自动重启开</value>
+  </data>
+  <data name="Function.BrowserBack" xml:space="preserve">
+    <value>浏览器后退</value>
+  </data>
+  <data name="Function.BrowserForward" xml:space="preserve">
+    <value>浏览器前进</value>
+  </data>
+  <data name="Function.BrowserKeyboardDisabled" xml:space="preserve">
+    <value>浏览器键盘禁用</value>
+  </data>
+  <data name="Function.BrowserKeyboardEnabled" xml:space="preserve">
+    <value>浏览器键盘启用</value>
+  </data>
+  <data name="Function.BrowserMouseDisabled" xml:space="preserve">
+    <value>浏览器鼠标禁用</value>
+  </data>
+  <data name="Function.BrowserMouseEnabled" xml:space="preserve">
+    <value>浏览器鼠标启用</value>
+  </data>
+  <data name="Function.BrowserNavigate" xml:space="preserve">
+    <value>浏览器导航</value>
+  </data>
+  <data name="Function.BrowserReload" xml:space="preserve">
+    <value>浏览器刷新</value>
+  </data>
+  <data name="Function.BusAAudio" xml:space="preserve">
+    <value>母线 A 音频切换</value>
+  </data>
+  <data name="Function.BusAAudioOff" xml:space="preserve">
+    <value>母线 A 音频关</value>
+  </data>
+  <data name="Function.BusAAudioOn" xml:space="preserve">
+    <value>母线 A 音频开</value>
+  </data>
+  <data name="Function.BusAAudioPluginOff" xml:space="preserve">
+    <value>母线 A 音频插件关</value>
+  </data>
+  <data name="Function.BusAAudioPluginOn" xml:space="preserve">
+    <value>母线 A 音频插件开</value>
+  </data>
+  <data name="Function.BusAAudioPluginOnOff" xml:space="preserve">
+    <value>母线 A 音频插件切换</value>
+  </data>
+  <data name="Function.BusAAudioPluginShow" xml:space="preserve">
+    <value>母线 A 音频显示插件</value>
+  </data>
+  <data name="Function.BusBAudio" xml:space="preserve">
+    <value>母线 B 音频切换</value>
+  </data>
+  <data name="Function.BusBAudioOff" xml:space="preserve">
+    <value>母线 B 音频关</value>
+  </data>
+  <data name="Function.BusBAudioOn" xml:space="preserve">
+    <value>母线 B 音频开</value>
+  </data>
+  <data name="Function.BusBAudioPluginOff" xml:space="preserve">
+    <value>母线 B 音频插件关</value>
+  </data>
+  <data name="Function.BusBAudioPluginOn" xml:space="preserve">
+    <value>母线 B 音频插件开</value>
+  </data>
+  <data name="Function.BusBAudioPluginOnOff" xml:space="preserve">
+    <value>母线 B 音频插件切换</value>
+  </data>
+  <data name="Function.BusBAudioPluginShow" xml:space="preserve">
+    <value>母线 B 音频显示插件</value>
+  </data>
+  <data name="Function.BusXAudio" xml:space="preserve">
+    <value>母线 X 音频切换</value>
+  </data>
+  <data name="Function.BusXAudioOff" xml:space="preserve">
+    <value>母线 X 音频关</value>
+  </data>
+  <data name="Function.BusXAudioOn" xml:space="preserve">
+    <value>母线 X 音频开</value>
+  </data>
+  <data name="Function.BusXAudioPluginOff" xml:space="preserve">
+    <value>母线 X 音频插件关</value>
+  </data>
+  <data name="Function.BusXAudioPluginOn" xml:space="preserve">
+    <value>母线 X 音频插件开</value>
+  </data>
+  <data name="Function.BusXAudioPluginOnOff" xml:space="preserve">
+    <value>母线 X 音频插件切换</value>
+  </data>
+  <data name="Function.BusXAudioPluginShow" xml:space="preserve">
+    <value>母线 X 音频显示插件</value>
+  </data>
+  <data name="Function.BusXSendToMaster" xml:space="preserve">
+    <value>母线 X 发送到主输出</value>
+  </data>
+  <data name="Function.BusXSendToMasterOff" xml:space="preserve">
+    <value>母线 X 发送到主输出关</value>
+  </data>
+  <data name="Function.BusXSendToMasterOn" xml:space="preserve">
+    <value>母线 X 发送到主输出开</value>
+  </data>
+  <data name="Function.BusXSolo" xml:space="preserve">
+    <value>母线 X 独奏切换</value>
+  </data>
+  <data name="Function.BusXSoloOff" xml:space="preserve">
+    <value>母线 X 独奏关</value>
+  </data>
+  <data name="Function.BusXSoloOn" xml:space="preserve">
+    <value>母线 X 独奏开</value>
+  </data>
+  <data name="Function.CallManagerShowHide" xml:space="preserve">
+    <value>显示/隐藏呼叫管理器</value>
+  </data>
+  <data name="Function.ChangeCountdown" xml:space="preserve">
+    <value>更改倒计时时间</value>
+  </data>
+  <data name="Function.ColourCorrectionAuto" xml:space="preserve">
+    <value>自动校色</value>
+  </data>
+  <data name="Function.ColourCorrectionReset" xml:space="preserve">
+    <value>重置校色</value>
+  </data>
+  <data name="Function.CreateVirtualInput" xml:space="preserve">
+    <value>创建虚拟输入</value>
+  </data>
+  <data name="Function.CutDirect" xml:space="preserve">
+    <value>直接切入输出</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOff" xml:space="preserve">
+    <value>数据源自动下一行关</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOn" xml:space="preserve">
+    <value>数据源自动下一行开</value>
+  </data>
+  <data name="Function.DataSourceAutoNextOnOff" xml:space="preserve">
+    <value>数据源自动下一行切换</value>
+  </data>
+  <data name="Function.DataSourceNextRow" xml:space="preserve">
+    <value>数据源下一行</value>
+  </data>
+  <data name="Function.DataSourcePause" xml:space="preserve">
+    <value>数据源暂停</value>
+  </data>
+  <data name="Function.DataSourcePlay" xml:space="preserve">
+    <value>数据源播放</value>
+  </data>
+  <data name="Function.DataSourcePlayPause" xml:space="preserve">
+    <value>数据源播放/暂停</value>
+  </data>
+  <data name="Function.DataSourcePreviousRow" xml:space="preserve">
+    <value>数据源上一行</value>
+  </data>
+  <data name="Function.DataSourceSelectRow" xml:space="preserve">
+    <value>数据源选择行</value>
+  </data>
+  <data name="Function.DeinterlaceOff" xml:space="preserve">
+    <value>去隔行关</value>
+  </data>
+  <data name="Function.DeinterlaceOn" xml:space="preserve">
+    <value>去隔行开</value>
+  </data>
+  <data name="Function.Delay" xml:space="preserve">
+    <value>延时</value>
+  </data>
+  <data name="Function.Effect1" xml:space="preserve">
+    <value>效果 1 切换</value>
+  </data>
+  <data name="Function.Effect1Off" xml:space="preserve">
+    <value>效果 1 关</value>
+  </data>
+  <data name="Function.Effect1On" xml:space="preserve">
+    <value>效果 1 开</value>
+  </data>
+  <data name="Function.Effect2" xml:space="preserve">
+    <value>效果 2 切换</value>
+  </data>
+  <data name="Function.Effect2Off" xml:space="preserve">
+    <value>效果 2 关</value>
+  </data>
+  <data name="Function.Effect2On" xml:space="preserve">
+    <value>效果 2 开</value>
+  </data>
+  <data name="Function.Effect3" xml:space="preserve">
+    <value>效果 3 切换</value>
+  </data>
+  <data name="Function.Effect3Off" xml:space="preserve">
+    <value>效果 3 关</value>
+  </data>
+  <data name="Function.Effect3On" xml:space="preserve">
+    <value>效果 3 开</value>
+  </data>
+  <data name="Function.Effect4" xml:space="preserve">
+    <value>效果 4 切换</value>
+  </data>
+  <data name="Function.Effect4Off" xml:space="preserve">
+    <value>效果 4 关</value>
+  </data>
+  <data name="Function.Effect4On" xml:space="preserve">
+    <value>效果 4 开</value>
+  </data>
+  <data name="Function.Else" xml:space="preserve">
+    <value>否则 (ELSE)</value>
+  </data>
+  <data name="Function.EndIf" xml:space="preserve">
+    <value>结束条件 (ENDIF)</value>
+  </data>
+  <data name="Function.ExecLink" xml:space="preserve">
+    <value>执行链接</value>
+  </data>
+  <data name="Function.FadeToBlack" xml:space="preserve">
+    <value>淡出到黑场 (FTB)</value>
+  </data>
+  <data name="Function.Fullscreen" xml:space="preserve">
+    <value>切换全屏</value>
+  </data>
+  <data name="Function.FullscreenOff" xml:space="preserve">
+    <value>全屏关</value>
+  </data>
+  <data name="Function.FullscreenOn" xml:space="preserve">
+    <value>全屏开</value>
+  </data>
+  <data name="Function.GO" xml:space="preserve">
+    <value>触发 GO 动作</value>
+  </data>
+  <data name="Function.GoTo" xml:space="preserve">
+    <value>跳转</value>
+  </data>
+  <data name="Function.HasVariable" xml:space="preserve">
+    <value>是否存在变量</value>
+  </data>
+  <data name="Function.If" xml:space="preserve">
+    <value>条件判断 (IF)</value>
+  </data>
+  <data name="Function.InputPreviewHide" xml:space="preserve">
+    <value>隐藏输入大预览</value>
+  </data>
+  <data name="Function.InputPreviewShow" xml:space="preserve">
+    <value>显示输入大预览</value>
+  </data>
+  <data name="Function.InputPreviewShowHide" xml:space="preserve">
+    <value>切换输入大预览</value>
+  </data>
+  <data name="Function.IsPressed" xml:space="preserve">
+    <value>按钮是否按下</value>
+  </data>
+  <data name="Function.KeyPress" xml:space="preserve">
+    <value>模拟按键</value>
+  </data>
+  <data name="Function.LastPreset" xml:space="preserve">
+    <value>加载上次预设</value>
+  </data>
+  <data name="Function.LayerOff" xml:space="preserve">
+    <value>关闭图层</value>
+  </data>
+  <data name="Function.LayerOn" xml:space="preserve">
+    <value>开启图层</value>
+  </data>
+  <data name="Function.LayerOnOff" xml:space="preserve">
+    <value>切换图层</value>
+  </data>
+  <data name="Function.ListAdd" xml:space="preserve">
+    <value>列表添加文件</value>
+  </data>
+  <data name="Function.ListExport" xml:space="preserve">
+    <value>导出列表 (M3U)</value>
+  </data>
+  <data name="Function.ListPlayOut" xml:space="preserve">
+    <value>列表播放输出</value>
+  </data>
+  <data name="Function.ListRemove" xml:space="preserve">
+    <value>列表移除项</value>
+  </data>
+  <data name="Function.ListRemoveAll" xml:space="preserve">
+    <value>清空列表</value>
+  </data>
+  <data name="Function.ListShowHide" xml:space="preserve">
+    <value>列表显示/隐藏</value>
+  </data>
+  <data name="Function.ListShuffle" xml:space="preserve">
+    <value>列表随机打乱</value>
+  </data>
+  <data name="Function.LIVEOff" xml:space="preserve">
+    <value>LIVE 关</value>
+  </data>
+  <data name="Function.LIVEOn" xml:space="preserve">
+    <value>LIVE 开</value>
+  </data>
+  <data name="Function.LivePlayPause" xml:space="preserve">
+    <value>LIVE 播放/暂停</value>
+  </data>
+  <data name="Function.LIVEToggle" xml:space="preserve">
+    <value>LIVE 切换</value>
+  </data>
+  <data name="Function.Loop" xml:space="preserve">
+    <value>切换循环</value>
+  </data>
+  <data name="Function.LoopOff" xml:space="preserve">
+    <value>循环关</value>
+  </data>
+  <data name="Function.LoopOn" xml:space="preserve">
+    <value>循环开</value>
+  </data>
+  <data name="Function.MarkIn" xml:space="preserve">
+    <value>标记入点</value>
+  </data>
+  <data name="Function.MarkOut" xml:space="preserve">
+    <value>标记出点</value>
+  </data>
+  <data name="Function.MarkReset" xml:space="preserve">
+    <value>重置标记</value>
+  </data>
+  <data name="Function.MarkResetIn" xml:space="preserve">
+    <value>重置入点</value>
+  </data>
+  <data name="Function.MarkResetOut" xml:space="preserve">
+    <value>重置出点</value>
+  </data>
+  <data name="Function.MasterAudio" xml:space="preserve">
+    <value>主音频切换</value>
+  </data>
+  <data name="Function.MasterAudioOff" xml:space="preserve">
+    <value>主音频关</value>
+  </data>
+  <data name="Function.MasterAudioOn" xml:space="preserve">
+    <value>主音频开</value>
+  </data>
+  <data name="Function.MasterAudioPluginOff" xml:space="preserve">
+    <value>主音频插件关</value>
+  </data>
+  <data name="Function.MasterAudioPluginOn" xml:space="preserve">
+    <value>主音频插件开</value>
+  </data>
+  <data name="Function.MasterAudioPluginOnOff" xml:space="preserve">
+    <value>主音频插件切换</value>
+  </data>
+  <data name="Function.MasterAudioPluginShow" xml:space="preserve">
+    <value>主音频显示插件</value>
+  </data>
+  <data name="Function.MirrorOff" xml:space="preserve">
+    <value>镜像关</value>
+  </data>
+  <data name="Function.MirrorOn" xml:space="preserve">
+    <value>镜像开</value>
+  </data>
+  <data name="Function.MoveInput" xml:space="preserve">
+    <value>移动输入</value>
+  </data>
+  <data name="Function.MoveLayer" xml:space="preserve">
+    <value>移动图层</value>
+  </data>
+  <data name="Function.MoveMultiViewOverlay" xml:space="preserve">
+    <value>移动多画面叠加</value>
+  </data>
+  <data name="Function.MultiViewOverlay" xml:space="preserve">
+    <value>切换多画面叠加</value>
+  </data>
+  <data name="Function.MultiViewOverlayOff" xml:space="preserve">
+    <value>多画面叠加关</value>
+  </data>
+  <data name="Function.MultiViewOverlayOn" xml:space="preserve">
+    <value>多画面叠加开</value>
+  </data>
+  <data name="Function.NDICommand" xml:space="preserve">
+    <value>发送NDI命令</value>
+  </data>
+  <data name="Function.NDISelectSourceByIndex" xml:space="preserve">
+    <value>按索引选择NDI源</value>
+  </data>
+  <data name="Function.NDISelectSourceByName" xml:space="preserve">
+    <value>按名称选择NDI源</value>
+  </data>
+  <data name="Function.NDIStartRecording" xml:space="preserve">
+    <value>NDI开始录制</value>
+  </data>
+  <data name="Function.NDIStopRecording" xml:space="preserve">
+    <value>NDI停止录制</value>
+  </data>
+  <data name="Function.NextItem" xml:space="preserve">
+    <value>列表下一项</value>
+  </data>
+  <data name="Function.NextPage" xml:space="preserve">
+    <value>下一页</value>
+  </data>
+  <data name="Function.NextPicture" xml:space="preserve">
+    <value>下一张图片</value>
+  </data>
+  <data name="Function.NextPlayListEntry" xml:space="preserve">
+    <value>播放列表下一项</value>
+  </data>
+  <data name="Function.NextTitlePreset" xml:space="preserve">
+    <value>下一个标题预设</value>
+  </data>
+  <data name="Function.OMTSelectSourceByIndex" xml:space="preserve">
+    <value>按索引选择OMT源</value>
+  </data>
+  <data name="Function.OMTSelectSourceByName" xml:space="preserve">
+    <value>按名称选择OMT源</value>
+  </data>
+  <data name="Function.OpenPreset" xml:space="preserve">
+    <value>加载预设</value>
+  </data>
+  <data name="Function.OverlayInput1" xml:space="preserve">
+    <value>叠加层 1</value>
+  </data>
+  <data name="Function.OverlayInput1In" xml:space="preserve">
+    <value>叠加层 1 进入</value>
+  </data>
+  <data name="Function.OverlayInput1Last" xml:space="preserve">
+    <value>叠加层 1 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput1Off" xml:space="preserve">
+    <value>叠加层 1 关闭</value>
+  </data>
+  <data name="Function.OverlayInput1Out" xml:space="preserve">
+    <value>叠加层 1 退出</value>
+  </data>
+  <data name="Function.OverlayInput1Zoom" xml:space="preserve">
+    <value>叠加层 1 缩放</value>
+  </data>
+  <data name="Function.OverlayInput2" xml:space="preserve">
+    <value>叠加层 2</value>
+  </data>
+  <data name="Function.OverlayInput2In" xml:space="preserve">
+    <value>叠加层 2 进入</value>
+  </data>
+  <data name="Function.OverlayInput2Last" xml:space="preserve">
+    <value>叠加层 2 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput2Off" xml:space="preserve">
+    <value>叠加层 2 关闭</value>
+  </data>
+  <data name="Function.OverlayInput2Out" xml:space="preserve">
+    <value>叠加层 2 退出</value>
+  </data>
+  <data name="Function.OverlayInput2Zoom" xml:space="preserve">
+    <value>叠加层 2 缩放</value>
+  </data>
+  <data name="Function.OverlayInput3" xml:space="preserve">
+    <value>叠加层 3</value>
+  </data>
+  <data name="Function.OverlayInput3In" xml:space="preserve">
+    <value>叠加层 3 进入</value>
+  </data>
+  <data name="Function.OverlayInput3Last" xml:space="preserve">
+    <value>叠加层 3 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput3Off" xml:space="preserve">
+    <value>叠加层 3 关闭</value>
+  </data>
+  <data name="Function.OverlayInput3Out" xml:space="preserve">
+    <value>叠加层 3 退出</value>
+  </data>
+  <data name="Function.OverlayInput3Zoom" xml:space="preserve">
+    <value>叠加层 3 缩放</value>
+  </data>
+  <data name="Function.OverlayInput4" xml:space="preserve">
+    <value>叠加层 4</value>
+  </data>
+  <data name="Function.OverlayInput4In" xml:space="preserve">
+    <value>叠加层 4 进入</value>
+  </data>
+  <data name="Function.OverlayInput4Last" xml:space="preserve">
+    <value>叠加层 4 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput4Off" xml:space="preserve">
+    <value>叠加层 4 关闭</value>
+  </data>
+  <data name="Function.OverlayInput4Out" xml:space="preserve">
+    <value>叠加层 4 退出</value>
+  </data>
+  <data name="Function.OverlayInput4Zoom" xml:space="preserve">
+    <value>叠加层 4 缩放</value>
+  </data>
+  <data name="Function.OverlayInput5" xml:space="preserve">
+    <value>叠加层 5</value>
+  </data>
+  <data name="Function.OverlayInput5In" xml:space="preserve">
+    <value>叠加层 5 进入</value>
+  </data>
+  <data name="Function.OverlayInput5Last" xml:space="preserve">
+    <value>叠加层 5 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput5Off" xml:space="preserve">
+    <value>叠加层 5 关闭</value>
+  </data>
+  <data name="Function.OverlayInput5Out" xml:space="preserve">
+    <value>叠加层 5 退出</value>
+  </data>
+  <data name="Function.OverlayInput5Zoom" xml:space="preserve">
+    <value>叠加层 5 缩放</value>
+  </data>
+  <data name="Function.OverlayInput6" xml:space="preserve">
+    <value>叠加层 6</value>
+  </data>
+  <data name="Function.OverlayInput6In" xml:space="preserve">
+    <value>叠加层 6 进入</value>
+  </data>
+  <data name="Function.OverlayInput6Last" xml:space="preserve">
+    <value>叠加层 6 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput6Off" xml:space="preserve">
+    <value>叠加层 6 关闭</value>
+  </data>
+  <data name="Function.OverlayInput6Out" xml:space="preserve">
+    <value>叠加层 6 退出</value>
+  </data>
+  <data name="Function.OverlayInput6Zoom" xml:space="preserve">
+    <value>叠加层 6 缩放</value>
+  </data>
+  <data name="Function.OverlayInput7" xml:space="preserve">
+    <value>叠加层 7</value>
+  </data>
+  <data name="Function.OverlayInput7In" xml:space="preserve">
+    <value>叠加层 7 进入</value>
+  </data>
+  <data name="Function.OverlayInput7Last" xml:space="preserve">
+    <value>叠加层 7 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput7Off" xml:space="preserve">
+    <value>叠加层 7 关闭</value>
+  </data>
+  <data name="Function.OverlayInput7Out" xml:space="preserve">
+    <value>叠加层 7 退出</value>
+  </data>
+  <data name="Function.OverlayInput7Zoom" xml:space="preserve">
+    <value>叠加层 7 缩放</value>
+  </data>
+  <data name="Function.OverlayInput8" xml:space="preserve">
+    <value>叠加层 8</value>
+  </data>
+  <data name="Function.OverlayInput8In" xml:space="preserve">
+    <value>叠加层 8 进入</value>
+  </data>
+  <data name="Function.OverlayInput8Last" xml:space="preserve">
+    <value>叠加层 8 上次输入</value>
+  </data>
+  <data name="Function.OverlayInput8Off" xml:space="preserve">
+    <value>叠加层 8 关闭</value>
+  </data>
+  <data name="Function.OverlayInput8Out" xml:space="preserve">
+    <value>叠加层 8 退出</value>
+  </data>
+  <data name="Function.OverlayInput8Zoom" xml:space="preserve">
+    <value>叠加层 8 缩放</value>
+  </data>
+  <data name="Function.OverlayInputAllOff" xml:space="preserve">
+    <value>关闭所有叠加层</value>
+  </data>
+  <data name="Function.Pause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="Function.PauseCountdown" xml:space="preserve">
+    <value>暂停/继续倒计时</value>
+  </data>
+  <data name="Function.PauseRender" xml:space="preserve">
+    <value>暂停标题渲染</value>
+  </data>
+  <data name="Function.Play" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Function.PlayPause" xml:space="preserve">
+    <value>播放/暂停</value>
+  </data>
+  <data name="Function.PreviewInput" xml:space="preserve">
+    <value>发送到预览</value>
+  </data>
+  <data name="Function.PreviewInputNext" xml:space="preserve">
+    <value>预览下一个输入</value>
+  </data>
+  <data name="Function.PreviewInputPrevious" xml:space="preserve">
+    <value>预览上一个输入</value>
+  </data>
+  <data name="Function.PreviewOverlayInput1" xml:space="preserve">
+    <value>预览叠加层 1</value>
+  </data>
+  <data name="Function.PreviewOverlayInput2" xml:space="preserve">
+    <value>预览叠加层 2</value>
+  </data>
+  <data name="Function.PreviewOverlayInput3" xml:space="preserve">
+    <value>预览叠加层 3</value>
+  </data>
+  <data name="Function.PreviewOverlayInput4" xml:space="preserve">
+    <value>预览叠加层 4</value>
+  </data>
+  <data name="Function.PreviewOverlayInput5" xml:space="preserve">
+    <value>预览叠加层 5</value>
+  </data>
+  <data name="Function.PreviewOverlayInput6" xml:space="preserve">
+    <value>预览叠加层 6</value>
+  </data>
+  <data name="Function.PreviewOverlayInput7" xml:space="preserve">
+    <value>预览叠加层 7</value>
+  </data>
+  <data name="Function.PreviewOverlayInput8" xml:space="preserve">
+    <value>预览叠加层 8</value>
+  </data>
+  <data name="Function.PreviousItem" xml:space="preserve">
+    <value>列表上一项</value>
+  </data>
+  <data name="Function.PreviousPicture" xml:space="preserve">
+    <value>上一张图片</value>
+  </data>
+  <data name="Function.PreviousPlayListEntry" xml:space="preserve">
+    <value>播放列表上一项</value>
+  </data>
+  <data name="Function.PreviousTitlePreset" xml:space="preserve">
+    <value>上一个标题预设</value>
+  </data>
+  <data name="Function.PrevPage" xml:space="preserve">
+    <value>上一页</value>
+  </data>
+  <data name="Function.PTZCreateVirtualInput" xml:space="preserve">
+    <value>创建云台虚拟输入</value>
+  </data>
+  <data name="Function.PTZFocusAuto" xml:space="preserve">
+    <value>云台自动对焦</value>
+  </data>
+  <data name="Function.PTZFocusFar" xml:space="preserve">
+    <value>云台对焦远处</value>
+  </data>
+  <data name="Function.PTZFocusManual" xml:space="preserve">
+    <value>云台手动对焦</value>
+  </data>
+  <data name="Function.PTZFocusNear" xml:space="preserve">
+    <value>云台对焦近处</value>
+  </data>
+  <data name="Function.PTZFocusStop" xml:space="preserve">
+    <value>云台对焦停止</value>
+  </data>
+  <data name="Function.PTZHome" xml:space="preserve">
+    <value>云台回中</value>
+  </data>
+  <data name="Function.PTZMoveDown" xml:space="preserve">
+    <value>云台下移</value>
+  </data>
+  <data name="Function.PTZMoveDownLeft" xml:space="preserve">
+    <value>云台左下移</value>
+  </data>
+  <data name="Function.PTZMoveDownRight" xml:space="preserve">
+    <value>云台右下移</value>
+  </data>
+  <data name="Function.PTZMoveLeft" xml:space="preserve">
+    <value>云台左移</value>
+  </data>
+  <data name="Function.PTZMoveRight" xml:space="preserve">
+    <value>云台右移</value>
+  </data>
+  <data name="Function.PTZMoveStop" xml:space="preserve">
+    <value>云台停止移动</value>
+  </data>
+  <data name="Function.PTZMoveToVirtualInputPosition" xml:space="preserve">
+    <value>移动到云台虚拟输入位置</value>
+  </data>
+  <data name="Function.PTZMoveToVirtualInputPositionByIndex" xml:space="preserve">
+    <value>按索引移动到云台虚拟输入位置</value>
+  </data>
+  <data name="Function.PTZMoveUp" xml:space="preserve">
+    <value>云台上移</value>
+  </data>
+  <data name="Function.PTZMoveUpLeft" xml:space="preserve">
+    <value>云台左上移</value>
+  </data>
+  <data name="Function.PTZMoveUpRight" xml:space="preserve">
+    <value>云台右上移</value>
+  </data>
+  <data name="Function.PTZUpdateVirtualInput" xml:space="preserve">
+    <value>更新云台虚拟输入</value>
+  </data>
+  <data name="Function.PTZZoomIn" xml:space="preserve">
+    <value>云台变焦放大</value>
+  </data>
+  <data name="Function.PTZZoomOut" xml:space="preserve">
+    <value>云台变焦缩小</value>
+  </data>
+  <data name="Function.PTZZoomStop" xml:space="preserve">
+    <value>云台变焦停止</value>
+  </data>
+  <data name="Function.QuickPlay" xml:space="preserve">
+    <value>快速播放</value>
+  </data>
+  <data name="Function.RemoveInput" xml:space="preserve">
+    <value>移除输入</value>
+  </data>
+  <data name="Function.ReplayACamera1" xml:space="preserve">
+    <value>回放A通道相机 1</value>
+  </data>
+  <data name="Function.ReplayACamera2" xml:space="preserve">
+    <value>回放A通道相机 2</value>
+  </data>
+  <data name="Function.ReplayACamera3" xml:space="preserve">
+    <value>回放A通道相机 3</value>
+  </data>
+  <data name="Function.ReplayACamera4" xml:space="preserve">
+    <value>回放A通道相机 4</value>
+  </data>
+  <data name="Function.ReplayACamera5" xml:space="preserve">
+    <value>回放A通道相机 5</value>
+  </data>
+  <data name="Function.ReplayACamera6" xml:space="preserve">
+    <value>回放A通道相机 6</value>
+  </data>
+  <data name="Function.ReplayACamera7" xml:space="preserve">
+    <value>回放A通道相机 7</value>
+  </data>
+  <data name="Function.ReplayACamera8" xml:space="preserve">
+    <value>回放A通道相机 8</value>
+  </data>
+  <data name="Function.ReplayAppendLastEventText" xml:space="preserve">
+    <value>回放 追加上个事件文本</value>
+  </data>
+  <data name="Function.ReplayAppendLastEventTextCamera" xml:space="preserve">
+    <value>回放 追加上个事件文本相机</value>
+  </data>
+  <data name="Function.ReplayAppendSelectedEventText" xml:space="preserve">
+    <value>回放 追加选中事件文本</value>
+  </data>
+  <data name="Function.ReplayAppendSelectedEventTextCamera" xml:space="preserve">
+    <value>回放 追加选中事件文本相机</value>
+  </data>
+  <data name="Function.ReplayBCamera1" xml:space="preserve">
+    <value>回放B通道相机 1</value>
+  </data>
+  <data name="Function.ReplayBCamera2" xml:space="preserve">
+    <value>回放B通道相机 2</value>
+  </data>
+  <data name="Function.ReplayBCamera3" xml:space="preserve">
+    <value>回放B通道相机 3</value>
+  </data>
+  <data name="Function.ReplayBCamera4" xml:space="preserve">
+    <value>回放B通道相机 4</value>
+  </data>
+  <data name="Function.ReplayBCamera5" xml:space="preserve">
+    <value>回放B通道相机 5</value>
+  </data>
+  <data name="Function.ReplayBCamera6" xml:space="preserve">
+    <value>回放B通道相机 6</value>
+  </data>
+  <data name="Function.ReplayBCamera7" xml:space="preserve">
+    <value>回放B通道相机 7</value>
+  </data>
+  <data name="Function.ReplayBCamera8" xml:space="preserve">
+    <value>回放B通道相机 8</value>
+  </data>
+  <data name="Function.ReplayCamera1" xml:space="preserve">
+    <value>回放相机 1</value>
+  </data>
+  <data name="Function.ReplayCamera2" xml:space="preserve">
+    <value>回放相机 2</value>
+  </data>
+  <data name="Function.ReplayCamera3" xml:space="preserve">
+    <value>回放相机 3</value>
+  </data>
+  <data name="Function.ReplayCamera4" xml:space="preserve">
+    <value>回放相机 4</value>
+  </data>
+  <data name="Function.ReplayCamera5" xml:space="preserve">
+    <value>回放相机 5</value>
+  </data>
+  <data name="Function.ReplayCamera6" xml:space="preserve">
+    <value>回放相机 6</value>
+  </data>
+  <data name="Function.ReplayCamera7" xml:space="preserve">
+    <value>回放相机 7</value>
+  </data>
+  <data name="Function.ReplayCamera8" xml:space="preserve">
+    <value>回放相机 8</value>
+  </data>
+  <data name="Function.ReplayCCamera1" xml:space="preserve">
+    <value>回放C通道相机 1</value>
+  </data>
+  <data name="Function.ReplayCCamera2" xml:space="preserve">
+    <value>回放C通道相机 2</value>
+  </data>
+  <data name="Function.ReplayCCamera3" xml:space="preserve">
+    <value>回放C通道相机 3</value>
+  </data>
+  <data name="Function.ReplayCCamera4" xml:space="preserve">
+    <value>回放C通道相机 4</value>
+  </data>
+  <data name="Function.ReplayCCamera5" xml:space="preserve">
+    <value>回放C通道相机 5</value>
+  </data>
+  <data name="Function.ReplayCCamera6" xml:space="preserve">
+    <value>回放C通道相机 6</value>
+  </data>
+  <data name="Function.ReplayCCamera7" xml:space="preserve">
+    <value>回放C通道相机 7</value>
+  </data>
+  <data name="Function.ReplayCCamera8" xml:space="preserve">
+    <value>回放C通道相机 8</value>
+  </data>
+  <data name="Function.ReplayChangeDirection" xml:space="preserve">
+    <value>回放 更改方向</value>
+  </data>
+  <data name="Function.ReplayChangeSpeed" xml:space="preserve">
+    <value>回放 更改速度</value>
+  </data>
+  <data name="Function.ReplayCopyLastEvent" xml:space="preserve">
+    <value>回放 复制上个事件</value>
+  </data>
+  <data name="Function.ReplayCopySelectedEvent" xml:space="preserve">
+    <value>回放 复制选中事件</value>
+  </data>
+  <data name="Function.ReplayDCamera1" xml:space="preserve">
+    <value>回放D通道相机 1</value>
+  </data>
+  <data name="Function.ReplayDCamera2" xml:space="preserve">
+    <value>回放D通道相机 2</value>
+  </data>
+  <data name="Function.ReplayDCamera3" xml:space="preserve">
+    <value>回放D通道相机 3</value>
+  </data>
+  <data name="Function.ReplayDCamera4" xml:space="preserve">
+    <value>回放D通道相机 4</value>
+  </data>
+  <data name="Function.ReplayDCamera5" xml:space="preserve">
+    <value>回放D通道相机 5</value>
+  </data>
+  <data name="Function.ReplayDCamera6" xml:space="preserve">
+    <value>回放D通道相机 6</value>
+  </data>
+  <data name="Function.ReplayDCamera7" xml:space="preserve">
+    <value>回放D通道相机 7</value>
+  </data>
+  <data name="Function.ReplayDCamera8" xml:space="preserve">
+    <value>回放D通道相机 8</value>
+  </data>
+  <data name="Function.ReplayDeleteLastEvent" xml:space="preserve">
+    <value>回放 删除上个事件</value>
+  </data>
+  <data name="Function.ReplayDeleteSelectedEvent" xml:space="preserve">
+    <value>回放 删除选中事件</value>
+  </data>
+  <data name="Function.ReplayDuplicateLastEvent" xml:space="preserve">
+    <value>回放 复制上个事件副本</value>
+  </data>
+  <data name="Function.ReplayDuplicateSelectedEvent" xml:space="preserve">
+    <value>回放 复制选中事件副本</value>
+  </data>
+  <data name="Function.ReplayExportLastEvent" xml:space="preserve">
+    <value>回放 导出上个事件</value>
+  </data>
+  <data name="Function.ReplayFastBackward" xml:space="preserve">
+    <value>回放 快退</value>
+  </data>
+  <data name="Function.ReplayFastForward" xml:space="preserve">
+    <value>回放 快进</value>
+  </data>
+  <data name="Function.ReplayJumpFrames" xml:space="preserve">
+    <value>回放 跳转帧</value>
+  </data>
+  <data name="Function.ReplayJumpFramesFastOff" xml:space="preserve">
+    <value>回放 快速跳帧关</value>
+  </data>
+  <data name="Function.ReplayJumpFramesFastOn" xml:space="preserve">
+    <value>回放 快速跳帧开</value>
+  </data>
+  <data name="Function.ReplayJumpToNow" xml:space="preserve">
+    <value>回放 跳到当前</value>
+  </data>
+  <data name="Function.ReplayJumpToSelectedInPoint" xml:space="preserve">
+    <value>回放 跳到选中入点</value>
+  </data>
+  <data name="Function.ReplayJumpToSelectedOutPoint" xml:space="preserve">
+    <value>回放 跳到选中出点</value>
+  </data>
+  <data name="Function.ReplayLastEventCameraOff" xml:space="preserve">
+    <value>回放 上个事件相机关</value>
+  </data>
+  <data name="Function.ReplayLastEventCameraOn" xml:space="preserve">
+    <value>回放 上个事件相机开</value>
+  </data>
+  <data name="Function.ReplayLastEventSingleCameraOn" xml:space="preserve">
+    <value>回放 上个事件单相机开</value>
+  </data>
+  <data name="Function.ReplayLive" xml:space="preserve">
+    <value>回放 直播</value>
+  </data>
+  <data name="Function.ReplayLiveToggle" xml:space="preserve">
+    <value>回放 直播切换</value>
+  </data>
+  <data name="Function.ReplayMarkCancel" xml:space="preserve">
+    <value>回放 取消标记</value>
+  </data>
+  <data name="Function.ReplayMarkIn" xml:space="preserve">
+    <value>回放 标记入点</value>
+  </data>
+  <data name="Function.ReplayMarkInLive" xml:space="preserve">
+    <value>回放 标记入点(直播)</value>
+  </data>
+  <data name="Function.ReplayMarkInOut" xml:space="preserve">
+    <value>回放 标记入出点</value>
+  </data>
+  <data name="Function.ReplayMarkInOutLive" xml:space="preserve">
+    <value>回放 标记入出点(直播)</value>
+  </data>
+  <data name="Function.ReplayMarkInOutLiveFuture" xml:space="preserve">
+    <value>回放 标记入出点(直播未来)</value>
+  </data>
+  <data name="Function.ReplayMarkInOutRecorded" xml:space="preserve">
+    <value>回放 标记入出点(录制)</value>
+  </data>
+  <data name="Function.ReplayMarkInRecorded" xml:space="preserve">
+    <value>回放 标记入点(录制)</value>
+  </data>
+  <data name="Function.ReplayMarkInRecordedNow" xml:space="preserve">
+    <value>回放 标记入点(录制现在)</value>
+  </data>
+  <data name="Function.ReplayMarkOut" xml:space="preserve">
+    <value>回放 标记出点</value>
+  </data>
+  <data name="Function.ReplayMoveLastEvent" xml:space="preserve">
+    <value>回放 移动上个事件</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEvent" xml:space="preserve">
+    <value>回放 移动选中事件</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEventDown" xml:space="preserve">
+    <value>回放 下移选中事件</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedEventUp" xml:space="preserve">
+    <value>回放 上移选中事件</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedInPoint" xml:space="preserve">
+    <value>回放 移动选中入点</value>
+  </data>
+  <data name="Function.ReplayMoveSelectedOutPoint" xml:space="preserve">
+    <value>回放 移动选中出点</value>
+  </data>
+  <data name="Function.ReplayPause" xml:space="preserve">
+    <value>回放 暂停</value>
+  </data>
+  <data name="Function.ReplayPlay" xml:space="preserve">
+    <value>回放 播放</value>
+  </data>
+  <data name="Function.ReplayPlayAllEvents" xml:space="preserve">
+    <value>回放 播放所有事件</value>
+  </data>
+  <data name="Function.ReplayPlayAllEventsToOutput" xml:space="preserve">
+    <value>回放 播放所有事件到输出</value>
+  </data>
+  <data name="Function.ReplayPlayBackward" xml:space="preserve">
+    <value>回放 向后播放</value>
+  </data>
+  <data name="Function.ReplayPlayEvent" xml:space="preserve">
+    <value>回放 播放事件</value>
+  </data>
+  <data name="Function.ReplayPlayEventsByID" xml:space="preserve">
+    <value>回放 按ID播放事件</value>
+  </data>
+  <data name="Function.ReplayPlayEventsByIDToOutput" xml:space="preserve">
+    <value>回放 按ID播放事件到输出</value>
+  </data>
+  <data name="Function.ReplayPlayEventToOutput" xml:space="preserve">
+    <value>回放 播放事件到输出</value>
+  </data>
+  <data name="Function.ReplayPlayForward" xml:space="preserve">
+    <value>回放 向前播放</value>
+  </data>
+  <data name="Function.ReplayPlayLastEvent" xml:space="preserve">
+    <value>回放 播放上个事件</value>
+  </data>
+  <data name="Function.ReplayPlayLastEventToOutput" xml:space="preserve">
+    <value>回放 播放上个事件到输出</value>
+  </data>
+  <data name="Function.ReplayPlayNext" xml:space="preserve">
+    <value>回放 播放下一个</value>
+  </data>
+  <data name="Function.ReplayPlayPause" xml:space="preserve">
+    <value>回放 播放/暂停</value>
+  </data>
+  <data name="Function.ReplayPlayPrevious" xml:space="preserve">
+    <value>回放 播放上一个</value>
+  </data>
+  <data name="Function.ReplayPlaySelectedEvent" xml:space="preserve">
+    <value>回放 播放选中事件</value>
+  </data>
+  <data name="Function.ReplayPlaySelectedEventToOutput" xml:space="preserve">
+    <value>回放 播放选中事件到输出</value>
+  </data>
+  <data name="Function.ReplayQuadModeOff" xml:space="preserve">
+    <value>回放 四画面关</value>
+  </data>
+  <data name="Function.ReplayQuadModeOn" xml:space="preserve">
+    <value>回放 四画面开</value>
+  </data>
+  <data name="Function.ReplayRecorded" xml:space="preserve">
+    <value>回放 录制</value>
+  </data>
+  <data name="Function.ReplayScrollSelectedEvent" xml:space="preserve">
+    <value>回放 滚动选中事件</value>
+  </data>
+  <data name="Function.ReplaySelectAllEvents" xml:space="preserve">
+    <value>回放 选择所有事件</value>
+  </data>
+  <data name="Function.ReplaySelectChannelA" xml:space="preserve">
+    <value>回放 选择通道A</value>
+  </data>
+  <data name="Function.ReplaySelectChannelAB" xml:space="preserve">
+    <value>回放 选择通道AB</value>
+  </data>
+  <data name="Function.ReplaySelectChannelB" xml:space="preserve">
+    <value>回放 选择通道B</value>
+  </data>
+  <data name="Function.ReplaySelectedEventCameraOff" xml:space="preserve">
+    <value>回放 选中事件相机关</value>
+  </data>
+  <data name="Function.ReplaySelectedEventCameraOn" xml:space="preserve">
+    <value>回放 选中事件相机开</value>
+  </data>
+  <data name="Function.ReplaySelectedEventSingleCameraOn" xml:space="preserve">
+    <value>回放 选中事件单相机开</value>
+  </data>
+  <data name="Function.ReplaySelectEvents1" xml:space="preserve">
+    <value>回放选择事件 1</value>
+  </data>
+  <data name="Function.ReplaySelectEvents10" xml:space="preserve">
+    <value>回放选择事件 10</value>
+  </data>
+  <data name="Function.ReplaySelectEvents11" xml:space="preserve">
+    <value>回放选择事件 11</value>
+  </data>
+  <data name="Function.ReplaySelectEvents12" xml:space="preserve">
+    <value>回放选择事件 12</value>
+  </data>
+  <data name="Function.ReplaySelectEvents13" xml:space="preserve">
+    <value>回放选择事件 13</value>
+  </data>
+  <data name="Function.ReplaySelectEvents14" xml:space="preserve">
+    <value>回放选择事件 14</value>
+  </data>
+  <data name="Function.ReplaySelectEvents15" xml:space="preserve">
+    <value>回放选择事件 15</value>
+  </data>
+  <data name="Function.ReplaySelectEvents16" xml:space="preserve">
+    <value>回放选择事件 16</value>
+  </data>
+  <data name="Function.ReplaySelectEvents17" xml:space="preserve">
+    <value>回放选择事件 17</value>
+  </data>
+  <data name="Function.ReplaySelectEvents18" xml:space="preserve">
+    <value>回放选择事件 18</value>
+  </data>
+  <data name="Function.ReplaySelectEvents19" xml:space="preserve">
+    <value>回放选择事件 19</value>
+  </data>
+  <data name="Function.ReplaySelectEvents2" xml:space="preserve">
+    <value>回放选择事件 2</value>
+  </data>
+  <data name="Function.ReplaySelectEvents20" xml:space="preserve">
+    <value>回放选择事件 20</value>
+  </data>
+  <data name="Function.ReplaySelectEvents3" xml:space="preserve">
+    <value>回放选择事件 3</value>
+  </data>
+  <data name="Function.ReplaySelectEvents4" xml:space="preserve">
+    <value>回放选择事件 4</value>
+  </data>
+  <data name="Function.ReplaySelectEvents5" xml:space="preserve">
+    <value>回放选择事件 5</value>
+  </data>
+  <data name="Function.ReplaySelectEvents6" xml:space="preserve">
+    <value>回放选择事件 6</value>
+  </data>
+  <data name="Function.ReplaySelectEvents7" xml:space="preserve">
+    <value>回放选择事件 7</value>
+  </data>
+  <data name="Function.ReplaySelectEvents8" xml:space="preserve">
+    <value>回放选择事件 8</value>
+  </data>
+  <data name="Function.ReplaySelectEvents9" xml:space="preserve">
+    <value>回放选择事件 9</value>
+  </data>
+  <data name="Function.ReplaySelectFirstEvent" xml:space="preserve">
+    <value>回放 选择第一个事件</value>
+  </data>
+  <data name="Function.ReplaySelectLastEvent" xml:space="preserve">
+    <value>回放 选择最后一个事件</value>
+  </data>
+  <data name="Function.ReplaySelectNextEvent" xml:space="preserve">
+    <value>回放 选择下一个事件</value>
+  </data>
+  <data name="Function.ReplaySelectPreviousEvent" xml:space="preserve">
+    <value>回放 选择上一个事件</value>
+  </data>
+  <data name="Function.ReplaySetAudioSource" xml:space="preserve">
+    <value>回放 设置音频源</value>
+  </data>
+  <data name="Function.ReplaySetChannelAToBTimecode" xml:space="preserve">
+    <value>回放 通道A到B时间码</value>
+  </data>
+  <data name="Function.ReplaySetChannelAToBTimecodeAndCamera" xml:space="preserve">
+    <value>回放 通道A到B时间码和相机</value>
+  </data>
+  <data name="Function.ReplaySetChannelBToATimecode" xml:space="preserve">
+    <value>回放 通道B到A时间码</value>
+  </data>
+  <data name="Function.ReplaySetChannelBToATimecodeAndCamera" xml:space="preserve">
+    <value>回放 通道B到A时间码和相机</value>
+  </data>
+  <data name="Function.ReplaySetDirectionBackward" xml:space="preserve">
+    <value>回放 设置方向向后</value>
+  </data>
+  <data name="Function.ReplaySetDirectionForward" xml:space="preserve">
+    <value>回放 设置方向向前</value>
+  </data>
+  <data name="Function.ReplaySetLastEventText" xml:space="preserve">
+    <value>回放 设置上个事件文本</value>
+  </data>
+  <data name="Function.ReplaySetLastEventTextCamera" xml:space="preserve">
+    <value>回放 设置上个事件文本相机</value>
+  </data>
+  <data name="Function.ReplaySetSelectedEventText" xml:space="preserve">
+    <value>回放 设置选中事件文本</value>
+  </data>
+  <data name="Function.ReplaySetSelectedEventTextCamera" xml:space="preserve">
+    <value>回放 设置选中事件文本相机</value>
+  </data>
+  <data name="Function.ReplaySetSpeed" xml:space="preserve">
+    <value>回放 设置速度</value>
+  </data>
+  <data name="Function.ReplaySetTimecode" xml:space="preserve">
+    <value>回放 设置时间码</value>
+  </data>
+  <data name="Function.ReplayShowHide" xml:space="preserve">
+    <value>回放 显示/隐藏</value>
+  </data>
+  <data name="Function.ReplayStartRecording" xml:space="preserve">
+    <value>回放 开始录制</value>
+  </data>
+  <data name="Function.ReplayStartStopRecording" xml:space="preserve">
+    <value>回放 开始/停止录制</value>
+  </data>
+  <data name="Function.ReplayStopEvents" xml:space="preserve">
+    <value>回放 停止事件</value>
+  </data>
+  <data name="Function.ReplayStopRecording" xml:space="preserve">
+    <value>回放 停止录制</value>
+  </data>
+  <data name="Function.ReplaySwapChannels" xml:space="preserve">
+    <value>回放 交换通道</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera1" xml:space="preserve">
+    <value>回放切换上个事件相机 1</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera2" xml:space="preserve">
+    <value>回放切换上个事件相机 2</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera3" xml:space="preserve">
+    <value>回放切换上个事件相机 3</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera4" xml:space="preserve">
+    <value>回放切换上个事件相机 4</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera5" xml:space="preserve">
+    <value>回放切换上个事件相机 5</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera6" xml:space="preserve">
+    <value>回放切换上个事件相机 6</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera7" xml:space="preserve">
+    <value>回放切换上个事件相机 7</value>
+  </data>
+  <data name="Function.ReplayToggleLastEventCamera8" xml:space="preserve">
+    <value>回放切换上个事件相机 8</value>
+  </data>
+  <data name="Function.ReplayToggleQuadMode" xml:space="preserve">
+    <value>回放 切换四画面</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera1" xml:space="preserve">
+    <value>回放切换选中事件相机 1</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera2" xml:space="preserve">
+    <value>回放切换选中事件相机 2</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera3" xml:space="preserve">
+    <value>回放切换选中事件相机 3</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera4" xml:space="preserve">
+    <value>回放切换选中事件相机 4</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera5" xml:space="preserve">
+    <value>回放切换选中事件相机 5</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera6" xml:space="preserve">
+    <value>回放切换选中事件相机 6</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera7" xml:space="preserve">
+    <value>回放切换选中事件相机 7</value>
+  </data>
+  <data name="Function.ReplayToggleSelectedEventCamera8" xml:space="preserve">
+    <value>回放切换选中事件相机 8</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedInPoint" xml:space="preserve">
+    <value>回放 更新选中入点</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedOutPoint" xml:space="preserve">
+    <value>回放 更新选中出点</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeed" xml:space="preserve">
+    <value>回放 更新选中速度</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeedDefault" xml:space="preserve">
+    <value>回放 更新选中速度(默认)</value>
+  </data>
+  <data name="Function.ReplayUpdateSelectedSpeedFromValue" xml:space="preserve">
+    <value>回放 更新选中速度(按值)</value>
+  </data>
+  <data name="Function.ResetInput" xml:space="preserve">
+    <value>重置输入</value>
+  </data>
+  <data name="Function.Restart" xml:space="preserve">
+    <value>重启输入</value>
+  </data>
+  <data name="Function.ResumeRender" xml:space="preserve">
+    <value>恢复标题渲染</value>
+  </data>
+  <data name="Function.SavePreset" xml:space="preserve">
+    <value>保存预设</value>
+  </data>
+  <data name="Function.SaveVideoDelay" xml:space="preserve">
+    <value>保存视频延时片段</value>
+  </data>
+  <data name="Function.ScriptStart" xml:space="preserve">
+    <value>开始动态脚本</value>
+  </data>
+  <data name="Function.ScriptStartDynamic" xml:space="preserve">
+    <value>开始动态脚本</value>
+  </data>
+  <data name="Function.ScriptStop" xml:space="preserve">
+    <value>停止动态脚本</value>
+  </data>
+  <data name="Function.ScriptStopAll" xml:space="preserve">
+    <value>停止所有脚本</value>
+  </data>
+  <data name="Function.ScriptStopDynamic" xml:space="preserve">
+    <value>停止动态脚本</value>
+  </data>
+  <data name="Function.SelectCategory" xml:space="preserve">
+    <value>选择分类</value>
+  </data>
+  <data name="Function.SelectIndex" xml:space="preserve">
+    <value>选择索引项</value>
+  </data>
+  <data name="Function.SelectPlayList" xml:space="preserve">
+    <value>选择播放列表</value>
+  </data>
+  <data name="Function.SelectTitlePreset" xml:space="preserve">
+    <value>选择标题预设</value>
+  </data>
+  <data name="Function.SendKeys" xml:space="preserve">
+    <value>发送按键到活动窗口</value>
+  </data>
+  <data name="Function.SetAlpha" xml:space="preserve">
+    <value>设置透明度</value>
+  </data>
+  <data name="Function.SetBalance" xml:space="preserve">
+    <value>设置左右平衡</value>
+  </data>
+  <data name="Function.SetBusAVolume" xml:space="preserve">
+    <value>设置母线A音量</value>
+  </data>
+  <data name="Function.SetBusAVolumeFade" xml:space="preserve">
+    <value>母线A音量渐变</value>
+  </data>
+  <data name="Function.SetBusBVolume" xml:space="preserve">
+    <value>设置母线B音量</value>
+  </data>
+  <data name="Function.SetBusBVolumeFade" xml:space="preserve">
+    <value>母线B音量渐变</value>
+  </data>
+  <data name="Function.SetBusCVolume" xml:space="preserve">
+    <value>设置母线C音量</value>
+  </data>
+  <data name="Function.SetBusCVolumeFade" xml:space="preserve">
+    <value>母线C音量渐变</value>
+  </data>
+  <data name="Function.SetBusDVolume" xml:space="preserve">
+    <value>设置母线D音量</value>
+  </data>
+  <data name="Function.SetBusDVolumeFade" xml:space="preserve">
+    <value>母线D音量渐变</value>
+  </data>
+  <data name="Function.SetBusEVolume" xml:space="preserve">
+    <value>设置母线E音量</value>
+  </data>
+  <data name="Function.SetBusEVolumeFade" xml:space="preserve">
+    <value>母线E音量渐变</value>
+  </data>
+  <data name="Function.SetBusFVolume" xml:space="preserve">
+    <value>设置母线F音量</value>
+  </data>
+  <data name="Function.SetBusFVolumeFade" xml:space="preserve">
+    <value>母线F音量渐变</value>
+  </data>
+  <data name="Function.SetBusGVolume" xml:space="preserve">
+    <value>设置母线G音量</value>
+  </data>
+  <data name="Function.SetBusGVolumeFade" xml:space="preserve">
+    <value>母线G音量渐变</value>
+  </data>
+  <data name="Function.SetButtonColor" xml:space="preserve">
+    <value>设置按钮颜色</value>
+  </data>
+  <data name="Function.SetCCGainB" xml:space="preserve">
+    <value>设置增益B</value>
+  </data>
+  <data name="Function.SetCCGainG" xml:space="preserve">
+    <value>设置增益G</value>
+  </data>
+  <data name="Function.SetCCGainR" xml:space="preserve">
+    <value>设置增益R</value>
+  </data>
+  <data name="Function.SetCCGainRGB" xml:space="preserve">
+    <value>设置增益RGB</value>
+  </data>
+  <data name="Function.SetCCGainY" xml:space="preserve">
+    <value>设置增益Y</value>
+  </data>
+  <data name="Function.SetCCGammaB" xml:space="preserve">
+    <value>设置伽马B</value>
+  </data>
+  <data name="Function.SetCCGammaG" xml:space="preserve">
+    <value>设置伽马G</value>
+  </data>
+  <data name="Function.SetCCGammaR" xml:space="preserve">
+    <value>设置伽马R</value>
+  </data>
+  <data name="Function.SetCCGammaRGB" xml:space="preserve">
+    <value>设置伽马RGB</value>
+  </data>
+  <data name="Function.SetCCGammaY" xml:space="preserve">
+    <value>设置伽马Y</value>
+  </data>
+  <data name="Function.SetCCHue" xml:space="preserve">
+    <value>设置色相</value>
+  </data>
+  <data name="Function.SetCCLiftB" xml:space="preserve">
+    <value>设置Lift B</value>
+  </data>
+  <data name="Function.SetCCLiftG" xml:space="preserve">
+    <value>设置Lift G</value>
+  </data>
+  <data name="Function.SetCCLiftR" xml:space="preserve">
+    <value>设置Lift R</value>
+  </data>
+  <data name="Function.SetCCLiftRGB" xml:space="preserve">
+    <value>设置Lift RGB</value>
+  </data>
+  <data name="Function.SetCCLiftY" xml:space="preserve">
+    <value>设置Lift Y</value>
+  </data>
+  <data name="Function.SetCCSaturation" xml:space="preserve">
+    <value>设置饱和度</value>
+  </data>
+  <data name="Function.SetColor" xml:space="preserve">
+    <value>设置颜色</value>
+  </data>
+  <data name="Function.SetCountdown" xml:space="preserve">
+    <value>设置倒计时</value>
+  </data>
+  <data name="Function.SetCrop" xml:space="preserve">
+    <value>设置裁剪</value>
+  </data>
+  <data name="Function.SetCropX1" xml:space="preserve">
+    <value>设置裁剪X1</value>
+  </data>
+  <data name="Function.SetCropX2" xml:space="preserve">
+    <value>设置裁剪X2</value>
+  </data>
+  <data name="Function.SetCropY1" xml:space="preserve">
+    <value>设置裁剪Y1</value>
+  </data>
+  <data name="Function.SetCropY2" xml:space="preserve">
+    <value>设置裁剪Y2</value>
+  </data>
+  <data name="Function.SetDynamicInput1" xml:space="preserve">
+    <value>设置动态输入 1</value>
+  </data>
+  <data name="Function.SetDynamicInput2" xml:space="preserve">
+    <value>设置动态输入 2</value>
+  </data>
+  <data name="Function.SetDynamicInput3" xml:space="preserve">
+    <value>设置动态输入 3</value>
+  </data>
+  <data name="Function.SetDynamicInput4" xml:space="preserve">
+    <value>设置动态输入 4</value>
+  </data>
+  <data name="Function.SetDynamicValue1" xml:space="preserve">
+    <value>设置动态值 1</value>
+  </data>
+  <data name="Function.SetDynamicValue2" xml:space="preserve">
+    <value>设置动态值 2</value>
+  </data>
+  <data name="Function.SetDynamicValue3" xml:space="preserve">
+    <value>设置动态值 3</value>
+  </data>
+  <data name="Function.SetDynamicValue4" xml:space="preserve">
+    <value>设置动态值 4</value>
+  </data>
+  <data name="Function.SetEffect1Strength" xml:space="preserve">
+    <value>设置效果1强度</value>
+  </data>
+  <data name="Function.SetEffect2Strength" xml:space="preserve">
+    <value>设置效果2强度</value>
+  </data>
+  <data name="Function.SetEffect3Strength" xml:space="preserve">
+    <value>设置效果3强度</value>
+  </data>
+  <data name="Function.SetEffect4Strength" xml:space="preserve">
+    <value>设置效果4强度</value>
+  </data>
+  <data name="Function.SetFader" xml:space="preserve">
+    <value>设置主推子</value>
+  </data>
+  <data name="Function.SetFrameDelay" xml:space="preserve">
+    <value>设置帧延迟</value>
+  </data>
+  <data name="Function.SetGain" xml:space="preserve">
+    <value>设置增益</value>
+  </data>
+  <data name="Function.SetGainChannel1" xml:space="preserve">
+    <value>设置通道1增益</value>
+  </data>
+  <data name="Function.SetGainChannel2" xml:space="preserve">
+    <value>设置通道2增益</value>
+  </data>
+  <data name="Function.SetGlobalVariable" xml:space="preserve">
+    <value>设置全局变量</value>
+  </data>
+  <data name="Function.SetHeadphonesVolume" xml:space="preserve">
+    <value>设置耳机音量</value>
+  </data>
+  <data name="Function.SetImage" xml:space="preserve">
+    <value>设置图片</value>
+  </data>
+  <data name="Function.SetImageVisible" xml:space="preserve">
+    <value>切换图片可见性</value>
+  </data>
+  <data name="Function.SetImageVisibleOff" xml:space="preserve">
+    <value>隐藏图片</value>
+  </data>
+  <data name="Function.SetImageVisibleOn" xml:space="preserve">
+    <value>显示图片</value>
+  </data>
+  <data name="Function.SetInputName" xml:space="preserve">
+    <value>设置输入名称</value>
+  </data>
+  <data name="Function.SetLayer" xml:space="preserve">
+    <value>设置图层</value>
+  </data>
+  <data name="Function.SetLayer10Crop" xml:space="preserve">
+    <value>图层 10 裁剪</value>
+  </data>
+  <data name="Function.SetLayer10CropX1" xml:space="preserve">
+    <value>图层 10 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer10CropX2" xml:space="preserve">
+    <value>图层 10 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer10CropY1" xml:space="preserve">
+    <value>图层 10 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer10CropY2" xml:space="preserve">
+    <value>图层 10 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer10Height" xml:space="preserve">
+    <value>图层 10 高度</value>
+  </data>
+  <data name="Function.SetLayer10PanX" xml:space="preserve">
+    <value>图层 10 平移X</value>
+  </data>
+  <data name="Function.SetLayer10PanY" xml:space="preserve">
+    <value>图层 10 平移Y</value>
+  </data>
+  <data name="Function.SetLayer10Rectangle" xml:space="preserve">
+    <value>图层 10 矩形</value>
+  </data>
+  <data name="Function.SetLayer10Width" xml:space="preserve">
+    <value>图层 10 宽度</value>
+  </data>
+  <data name="Function.SetLayer10X" xml:space="preserve">
+    <value>图层 10 X位置</value>
+  </data>
+  <data name="Function.SetLayer10Y" xml:space="preserve">
+    <value>图层 10 Y位置</value>
+  </data>
+  <data name="Function.SetLayer10Zoom" xml:space="preserve">
+    <value>图层 10 缩放</value>
+  </data>
+  <data name="Function.SetLayer1Crop" xml:space="preserve">
+    <value>图层 1 裁剪</value>
+  </data>
+  <data name="Function.SetLayer1CropX1" xml:space="preserve">
+    <value>图层 1 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer1CropX2" xml:space="preserve">
+    <value>图层 1 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer1CropY1" xml:space="preserve">
+    <value>图层 1 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer1CropY2" xml:space="preserve">
+    <value>图层 1 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer1Height" xml:space="preserve">
+    <value>图层 1 高度</value>
+  </data>
+  <data name="Function.SetLayer1PanX" xml:space="preserve">
+    <value>图层 1 平移X</value>
+  </data>
+  <data name="Function.SetLayer1PanY" xml:space="preserve">
+    <value>图层 1 平移Y</value>
+  </data>
+  <data name="Function.SetLayer1Rectangle" xml:space="preserve">
+    <value>图层 1 矩形</value>
+  </data>
+  <data name="Function.SetLayer1Width" xml:space="preserve">
+    <value>图层 1 宽度</value>
+  </data>
+  <data name="Function.SetLayer1X" xml:space="preserve">
+    <value>图层 1 X位置</value>
+  </data>
+  <data name="Function.SetLayer1Y" xml:space="preserve">
+    <value>图层 1 Y位置</value>
+  </data>
+  <data name="Function.SetLayer1Zoom" xml:space="preserve">
+    <value>图层 1 缩放</value>
+  </data>
+  <data name="Function.SetLayer2Crop" xml:space="preserve">
+    <value>图层 2 裁剪</value>
+  </data>
+  <data name="Function.SetLayer2CropX1" xml:space="preserve">
+    <value>图层 2 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer2CropX2" xml:space="preserve">
+    <value>图层 2 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer2CropY1" xml:space="preserve">
+    <value>图层 2 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer2CropY2" xml:space="preserve">
+    <value>图层 2 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer2Height" xml:space="preserve">
+    <value>图层 2 高度</value>
+  </data>
+  <data name="Function.SetLayer2PanX" xml:space="preserve">
+    <value>图层 2 平移X</value>
+  </data>
+  <data name="Function.SetLayer2PanY" xml:space="preserve">
+    <value>图层 2 平移Y</value>
+  </data>
+  <data name="Function.SetLayer2Rectangle" xml:space="preserve">
+    <value>图层 2 矩形</value>
+  </data>
+  <data name="Function.SetLayer2Width" xml:space="preserve">
+    <value>图层 2 宽度</value>
+  </data>
+  <data name="Function.SetLayer2X" xml:space="preserve">
+    <value>图层 2 X位置</value>
+  </data>
+  <data name="Function.SetLayer2Y" xml:space="preserve">
+    <value>图层 2 Y位置</value>
+  </data>
+  <data name="Function.SetLayer2Zoom" xml:space="preserve">
+    <value>图层 2 缩放</value>
+  </data>
+  <data name="Function.SetLayer3Crop" xml:space="preserve">
+    <value>图层 3 裁剪</value>
+  </data>
+  <data name="Function.SetLayer3CropX1" xml:space="preserve">
+    <value>图层 3 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer3CropX2" xml:space="preserve">
+    <value>图层 3 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer3CropY1" xml:space="preserve">
+    <value>图层 3 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer3CropY2" xml:space="preserve">
+    <value>图层 3 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer3Height" xml:space="preserve">
+    <value>图层 3 高度</value>
+  </data>
+  <data name="Function.SetLayer3PanX" xml:space="preserve">
+    <value>图层 3 平移X</value>
+  </data>
+  <data name="Function.SetLayer3PanY" xml:space="preserve">
+    <value>图层 3 平移Y</value>
+  </data>
+  <data name="Function.SetLayer3Rectangle" xml:space="preserve">
+    <value>图层 3 矩形</value>
+  </data>
+  <data name="Function.SetLayer3Width" xml:space="preserve">
+    <value>图层 3 宽度</value>
+  </data>
+  <data name="Function.SetLayer3X" xml:space="preserve">
+    <value>图层 3 X位置</value>
+  </data>
+  <data name="Function.SetLayer3Y" xml:space="preserve">
+    <value>图层 3 Y位置</value>
+  </data>
+  <data name="Function.SetLayer3Zoom" xml:space="preserve">
+    <value>图层 3 缩放</value>
+  </data>
+  <data name="Function.SetLayer4Crop" xml:space="preserve">
+    <value>图层 4 裁剪</value>
+  </data>
+  <data name="Function.SetLayer4CropX1" xml:space="preserve">
+    <value>图层 4 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer4CropX2" xml:space="preserve">
+    <value>图层 4 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer4CropY1" xml:space="preserve">
+    <value>图层 4 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer4CropY2" xml:space="preserve">
+    <value>图层 4 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer4Height" xml:space="preserve">
+    <value>图层 4 高度</value>
+  </data>
+  <data name="Function.SetLayer4PanX" xml:space="preserve">
+    <value>图层 4 平移X</value>
+  </data>
+  <data name="Function.SetLayer4PanY" xml:space="preserve">
+    <value>图层 4 平移Y</value>
+  </data>
+  <data name="Function.SetLayer4Rectangle" xml:space="preserve">
+    <value>图层 4 矩形</value>
+  </data>
+  <data name="Function.SetLayer4Width" xml:space="preserve">
+    <value>图层 4 宽度</value>
+  </data>
+  <data name="Function.SetLayer4X" xml:space="preserve">
+    <value>图层 4 X位置</value>
+  </data>
+  <data name="Function.SetLayer4Y" xml:space="preserve">
+    <value>图层 4 Y位置</value>
+  </data>
+  <data name="Function.SetLayer4Zoom" xml:space="preserve">
+    <value>图层 4 缩放</value>
+  </data>
+  <data name="Function.SetLayer5Crop" xml:space="preserve">
+    <value>图层 5 裁剪</value>
+  </data>
+  <data name="Function.SetLayer5CropX1" xml:space="preserve">
+    <value>图层 5 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer5CropX2" xml:space="preserve">
+    <value>图层 5 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer5CropY1" xml:space="preserve">
+    <value>图层 5 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer5CropY2" xml:space="preserve">
+    <value>图层 5 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer5Height" xml:space="preserve">
+    <value>图层 5 高度</value>
+  </data>
+  <data name="Function.SetLayer5PanX" xml:space="preserve">
+    <value>图层 5 平移X</value>
+  </data>
+  <data name="Function.SetLayer5PanY" xml:space="preserve">
+    <value>图层 5 平移Y</value>
+  </data>
+  <data name="Function.SetLayer5Rectangle" xml:space="preserve">
+    <value>图层 5 矩形</value>
+  </data>
+  <data name="Function.SetLayer5Width" xml:space="preserve">
+    <value>图层 5 宽度</value>
+  </data>
+  <data name="Function.SetLayer5X" xml:space="preserve">
+    <value>图层 5 X位置</value>
+  </data>
+  <data name="Function.SetLayer5Y" xml:space="preserve">
+    <value>图层 5 Y位置</value>
+  </data>
+  <data name="Function.SetLayer5Zoom" xml:space="preserve">
+    <value>图层 5 缩放</value>
+  </data>
+  <data name="Function.SetLayer6Crop" xml:space="preserve">
+    <value>图层 6 裁剪</value>
+  </data>
+  <data name="Function.SetLayer6CropX1" xml:space="preserve">
+    <value>图层 6 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer6CropX2" xml:space="preserve">
+    <value>图层 6 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer6CropY1" xml:space="preserve">
+    <value>图层 6 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer6CropY2" xml:space="preserve">
+    <value>图层 6 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer6Height" xml:space="preserve">
+    <value>图层 6 高度</value>
+  </data>
+  <data name="Function.SetLayer6PanX" xml:space="preserve">
+    <value>图层 6 平移X</value>
+  </data>
+  <data name="Function.SetLayer6PanY" xml:space="preserve">
+    <value>图层 6 平移Y</value>
+  </data>
+  <data name="Function.SetLayer6Rectangle" xml:space="preserve">
+    <value>图层 6 矩形</value>
+  </data>
+  <data name="Function.SetLayer6Width" xml:space="preserve">
+    <value>图层 6 宽度</value>
+  </data>
+  <data name="Function.SetLayer6X" xml:space="preserve">
+    <value>图层 6 X位置</value>
+  </data>
+  <data name="Function.SetLayer6Y" xml:space="preserve">
+    <value>图层 6 Y位置</value>
+  </data>
+  <data name="Function.SetLayer6Zoom" xml:space="preserve">
+    <value>图层 6 缩放</value>
+  </data>
+  <data name="Function.SetLayer7Crop" xml:space="preserve">
+    <value>图层 7 裁剪</value>
+  </data>
+  <data name="Function.SetLayer7CropX1" xml:space="preserve">
+    <value>图层 7 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer7CropX2" xml:space="preserve">
+    <value>图层 7 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer7CropY1" xml:space="preserve">
+    <value>图层 7 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer7CropY2" xml:space="preserve">
+    <value>图层 7 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer7Height" xml:space="preserve">
+    <value>图层 7 高度</value>
+  </data>
+  <data name="Function.SetLayer7PanX" xml:space="preserve">
+    <value>图层 7 平移X</value>
+  </data>
+  <data name="Function.SetLayer7PanY" xml:space="preserve">
+    <value>图层 7 平移Y</value>
+  </data>
+  <data name="Function.SetLayer7Rectangle" xml:space="preserve">
+    <value>图层 7 矩形</value>
+  </data>
+  <data name="Function.SetLayer7Width" xml:space="preserve">
+    <value>图层 7 宽度</value>
+  </data>
+  <data name="Function.SetLayer7X" xml:space="preserve">
+    <value>图层 7 X位置</value>
+  </data>
+  <data name="Function.SetLayer7Y" xml:space="preserve">
+    <value>图层 7 Y位置</value>
+  </data>
+  <data name="Function.SetLayer7Zoom" xml:space="preserve">
+    <value>图层 7 缩放</value>
+  </data>
+  <data name="Function.SetLayer8Crop" xml:space="preserve">
+    <value>图层 8 裁剪</value>
+  </data>
+  <data name="Function.SetLayer8CropX1" xml:space="preserve">
+    <value>图层 8 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer8CropX2" xml:space="preserve">
+    <value>图层 8 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer8CropY1" xml:space="preserve">
+    <value>图层 8 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer8CropY2" xml:space="preserve">
+    <value>图层 8 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer8Height" xml:space="preserve">
+    <value>图层 8 高度</value>
+  </data>
+  <data name="Function.SetLayer8PanX" xml:space="preserve">
+    <value>图层 8 平移X</value>
+  </data>
+  <data name="Function.SetLayer8PanY" xml:space="preserve">
+    <value>图层 8 平移Y</value>
+  </data>
+  <data name="Function.SetLayer8Rectangle" xml:space="preserve">
+    <value>图层 8 矩形</value>
+  </data>
+  <data name="Function.SetLayer8Width" xml:space="preserve">
+    <value>图层 8 宽度</value>
+  </data>
+  <data name="Function.SetLayer8X" xml:space="preserve">
+    <value>图层 8 X位置</value>
+  </data>
+  <data name="Function.SetLayer8Y" xml:space="preserve">
+    <value>图层 8 Y位置</value>
+  </data>
+  <data name="Function.SetLayer8Zoom" xml:space="preserve">
+    <value>图层 8 缩放</value>
+  </data>
+  <data name="Function.SetLayer9Crop" xml:space="preserve">
+    <value>图层 9 裁剪</value>
+  </data>
+  <data name="Function.SetLayer9CropX1" xml:space="preserve">
+    <value>图层 9 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayer9CropX2" xml:space="preserve">
+    <value>图层 9 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayer9CropY1" xml:space="preserve">
+    <value>图层 9 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayer9CropY2" xml:space="preserve">
+    <value>图层 9 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayer9Height" xml:space="preserve">
+    <value>图层 9 高度</value>
+  </data>
+  <data name="Function.SetLayer9PanX" xml:space="preserve">
+    <value>图层 9 平移X</value>
+  </data>
+  <data name="Function.SetLayer9PanY" xml:space="preserve">
+    <value>图层 9 平移Y</value>
+  </data>
+  <data name="Function.SetLayer9Rectangle" xml:space="preserve">
+    <value>图层 9 矩形</value>
+  </data>
+  <data name="Function.SetLayer9Width" xml:space="preserve">
+    <value>图层 9 宽度</value>
+  </data>
+  <data name="Function.SetLayer9X" xml:space="preserve">
+    <value>图层 9 X位置</value>
+  </data>
+  <data name="Function.SetLayer9Y" xml:space="preserve">
+    <value>图层 9 Y位置</value>
+  </data>
+  <data name="Function.SetLayer9Zoom" xml:space="preserve">
+    <value>图层 9 缩放</value>
+  </data>
+  <data name="Function.SetLayerAnimated" xml:space="preserve">
+    <value>动画设置图层</value>
+  </data>
+  <data name="Function.SetLayerDynamicCrop" xml:space="preserve">
+    <value>动态图层 裁剪</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropX1" xml:space="preserve">
+    <value>动态图层 裁剪X1</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropX2" xml:space="preserve">
+    <value>动态图层 裁剪X2</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropY1" xml:space="preserve">
+    <value>动态图层 裁剪Y1</value>
+  </data>
+  <data name="Function.SetLayerDynamicCropY2" xml:space="preserve">
+    <value>动态图层 裁剪Y2</value>
+  </data>
+  <data name="Function.SetLayerDynamicHeight" xml:space="preserve">
+    <value>动态图层 高度</value>
+  </data>
+  <data name="Function.SetLayerDynamicPanX" xml:space="preserve">
+    <value>动态图层 平移X</value>
+  </data>
+  <data name="Function.SetLayerDynamicPanY" xml:space="preserve">
+    <value>动态图层 平移Y</value>
+  </data>
+  <data name="Function.SetLayerDynamicRectangle" xml:space="preserve">
+    <value>动态图层 矩形</value>
+  </data>
+  <data name="Function.SetLayerDynamicWidth" xml:space="preserve">
+    <value>动态图层 宽度</value>
+  </data>
+  <data name="Function.SetLayerDynamicX" xml:space="preserve">
+    <value>动态图层 X位置</value>
+  </data>
+  <data name="Function.SetLayerDynamicY" xml:space="preserve">
+    <value>动态图层 Y位置</value>
+  </data>
+  <data name="Function.SetLayerDynamicZoom" xml:space="preserve">
+    <value>动态图层 缩放</value>
+  </data>
+  <data name="Function.SetMasterVolume" xml:space="preserve">
+    <value>设置主音量</value>
+  </data>
+  <data name="Function.SetMasterVolumeFade" xml:space="preserve">
+    <value>主音量渐变</value>
+  </data>
+  <data name="Function.SetMultiViewOverlay" xml:space="preserve">
+    <value>设置多画面叠加</value>
+  </data>
+  <data name="Function.SetOutput2" xml:space="preserve">
+    <value>设置输出2内容</value>
+  </data>
+  <data name="Function.SetOutput3" xml:space="preserve">
+    <value>设置输出3内容</value>
+  </data>
+  <data name="Function.SetOutput4" xml:space="preserve">
+    <value>设置输出4内容</value>
+  </data>
+  <data name="Function.SetOutputExternal2" xml:space="preserve">
+    <value>设置外部2输出内容</value>
+  </data>
+  <data name="Function.SetOutputFullscreen" xml:space="preserve">
+    <value>设置全屏输出内容</value>
+  </data>
+  <data name="Function.SetOutputFullscreen2" xml:space="preserve">
+    <value>设置全屏2输出内容</value>
+  </data>
+  <data name="Function.SetPage" xml:space="preserve">
+    <value>设置页面</value>
+  </data>
+  <data name="Function.SetPanX" xml:space="preserve">
+    <value>设置平移X</value>
+  </data>
+  <data name="Function.SetPanY" xml:space="preserve">
+    <value>设置平移Y</value>
+  </data>
+  <data name="Function.SetPictureEffect" xml:space="preserve">
+    <value>设置图片效果</value>
+  </data>
+  <data name="Function.SetPictureEffectDuration" xml:space="preserve">
+    <value>设置图片效果时长</value>
+  </data>
+  <data name="Function.SetPictureTransition" xml:space="preserve">
+    <value>设置图片转场</value>
+  </data>
+  <data name="Function.SetPosition" xml:space="preserve">
+    <value>设置位置</value>
+  </data>
+  <data name="Function.SetRate" xml:space="preserve">
+    <value>设置播放速率</value>
+  </data>
+  <data name="Function.SetRateSlowMotion" xml:space="preserve">
+    <value>设置慢动作速率</value>
+  </data>
+  <data name="Function.SetStingerGTInput1" xml:space="preserve">
+    <value>设置 Stinger 1 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput2" xml:space="preserve">
+    <value>设置 Stinger 2 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput3" xml:space="preserve">
+    <value>设置 Stinger 3 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput4" xml:space="preserve">
+    <value>设置 Stinger 4 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput5" xml:space="preserve">
+    <value>设置 Stinger 5 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput6" xml:space="preserve">
+    <value>设置 Stinger 6 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput7" xml:space="preserve">
+    <value>设置 Stinger 7 GT 输入</value>
+  </data>
+  <data name="Function.SetStingerGTInput8" xml:space="preserve">
+    <value>设置 Stinger 8 GT 输入</value>
+  </data>
+  <data name="Function.SetText" xml:space="preserve">
+    <value>设置文本</value>
+  </data>
+  <data name="Function.SetTextColour" xml:space="preserve">
+    <value>设置文本颜色</value>
+  </data>
+  <data name="Function.SetTextVisible" xml:space="preserve">
+    <value>切换文本可见性</value>
+  </data>
+  <data name="Function.SetTextVisibleOff" xml:space="preserve">
+    <value>隐藏文本</value>
+  </data>
+  <data name="Function.SetTextVisibleOn" xml:space="preserve">
+    <value>显示文本</value>
+  </data>
+  <data name="Function.SetTickerSpeed" xml:space="preserve">
+    <value>设置滚动字幕速度</value>
+  </data>
+  <data name="Function.SetTransitionDuration1" xml:space="preserve">
+    <value>设置转场时长按钮 1</value>
+  </data>
+  <data name="Function.SetTransitionDuration2" xml:space="preserve">
+    <value>设置转场时长按钮 2</value>
+  </data>
+  <data name="Function.SetTransitionDuration3" xml:space="preserve">
+    <value>设置转场时长按钮 3</value>
+  </data>
+  <data name="Function.SetTransitionDuration4" xml:space="preserve">
+    <value>设置转场时长按钮 4</value>
+  </data>
+  <data name="Function.SetTransitionEffect1" xml:space="preserve">
+    <value>设置转场效果按钮 1</value>
+  </data>
+  <data name="Function.SetTransitionEffect2" xml:space="preserve">
+    <value>设置转场效果按钮 2</value>
+  </data>
+  <data name="Function.SetTransitionEffect3" xml:space="preserve">
+    <value>设置转场效果按钮 3</value>
+  </data>
+  <data name="Function.SetTransitionEffect4" xml:space="preserve">
+    <value>设置转场效果按钮 4</value>
+  </data>
+  <data name="Function.SetVariable" xml:space="preserve">
+    <value>设置局部变量</value>
+  </data>
+  <data name="Function.SetVolume" xml:space="preserve">
+    <value>设置音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixer" xml:space="preserve">
+    <value>设置母线混音器  音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerA" xml:space="preserve">
+    <value>设置母线混音器 A 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerB" xml:space="preserve">
+    <value>设置母线混音器 B 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerC" xml:space="preserve">
+    <value>设置母线混音器 C 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerD" xml:space="preserve">
+    <value>设置母线混音器 D 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerE" xml:space="preserve">
+    <value>设置母线混音器 E 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerF" xml:space="preserve">
+    <value>设置母线混音器 F 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerG" xml:space="preserve">
+    <value>设置母线混音器 G 音量</value>
+  </data>
+  <data name="Function.SetVolumeBusMixerM" xml:space="preserve">
+    <value>设置母线混音器 主 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannel1" xml:space="preserve">
+    <value>设置通道1音量</value>
+  </data>
+  <data name="Function.SetVolumeChannel2" xml:space="preserve">
+    <value>设置通道2音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer" xml:space="preserve">
+    <value>设置子通道音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer1" xml:space="preserve">
+    <value>设置通道混音器 1 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer10" xml:space="preserve">
+    <value>设置通道混音器 10 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer11" xml:space="preserve">
+    <value>设置通道混音器 11 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer12" xml:space="preserve">
+    <value>设置通道混音器 12 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer13" xml:space="preserve">
+    <value>设置通道混音器 13 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer14" xml:space="preserve">
+    <value>设置通道混音器 14 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer15" xml:space="preserve">
+    <value>设置通道混音器 15 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer16" xml:space="preserve">
+    <value>设置通道混音器 16 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer2" xml:space="preserve">
+    <value>设置通道混音器 2 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer3" xml:space="preserve">
+    <value>设置通道混音器 3 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer4" xml:space="preserve">
+    <value>设置通道混音器 4 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer5" xml:space="preserve">
+    <value>设置通道混音器 5 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer6" xml:space="preserve">
+    <value>设置通道混音器 6 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer7" xml:space="preserve">
+    <value>设置通道混音器 7 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer8" xml:space="preserve">
+    <value>设置通道混音器 8 音量</value>
+  </data>
+  <data name="Function.SetVolumeChannelMixer9" xml:space="preserve">
+    <value>设置通道混音器 9 音量</value>
+  </data>
+  <data name="Function.SetVolumeFade" xml:space="preserve">
+    <value>渐变设置音量</value>
+  </data>
+  <data name="Function.SetZoom" xml:space="preserve">
+    <value>设置缩放</value>
+  </data>
+  <data name="Function.SharpenOff" xml:space="preserve">
+    <value>锐化关</value>
+  </data>
+  <data name="Function.SharpenOn" xml:space="preserve">
+    <value>锐化开</value>
+  </data>
+  <data name="Function.Snapshot" xml:space="preserve">
+    <value>输出快照</value>
+  </data>
+  <data name="Function.SnapshotInput" xml:space="preserve">
+    <value>输入快照</value>
+  </data>
+  <data name="Function.Solo" xml:space="preserve">
+    <value>切换独奏</value>
+  </data>
+  <data name="Function.SoloAllOff" xml:space="preserve">
+    <value>全部取消独奏</value>
+  </data>
+  <data name="Function.SoloOff" xml:space="preserve">
+    <value>独奏关</value>
+  </data>
+  <data name="Function.SoloOn" xml:space="preserve">
+    <value>独奏开</value>
+  </data>
+  <data name="Function.SoloPFL" xml:space="preserve">
+    <value>独奏PFL切换</value>
+  </data>
+  <data name="Function.SoloPFLOff" xml:space="preserve">
+    <value>独奏PFL关</value>
+  </data>
+  <data name="Function.SoloPFLOn" xml:space="preserve">
+    <value>独奏PFL开</value>
+  </data>
+  <data name="Function.StartCountdown" xml:space="preserve">
+    <value>开始倒计时</value>
+  </data>
+  <data name="Function.StartExternal" xml:space="preserve">
+    <value>开始外部输出</value>
+  </data>
+  <data name="Function.StartMultiCorder" xml:space="preserve">
+    <value>开始多路录制</value>
+  </data>
+  <data name="Function.StartPlayList" xml:space="preserve">
+    <value>开始播放列表</value>
+  </data>
+  <data name="Function.StartRecording" xml:space="preserve">
+    <value>开始录制</value>
+  </data>
+  <data name="Function.StartSRTOutput" xml:space="preserve">
+    <value>开始 SRT 输出</value>
+  </data>
+  <data name="Function.StartStopExternal" xml:space="preserve">
+    <value>开始/停止外部输出</value>
+  </data>
+  <data name="Function.StartStopMultiCorder" xml:space="preserve">
+    <value>开始/停止多路录制</value>
+  </data>
+  <data name="Function.StartStopRecording" xml:space="preserve">
+    <value>开始/停止录制</value>
+  </data>
+  <data name="Function.StartStopSRTOutput" xml:space="preserve">
+    <value>开始/停止 SRT 输出</value>
+  </data>
+  <data name="Function.StartStopStreaming" xml:space="preserve">
+    <value>开始/停止推流</value>
+  </data>
+  <data name="Function.StartStreaming" xml:space="preserve">
+    <value>开始推流</value>
+  </data>
+  <data name="Function.Stinger1" xml:space="preserve">
+    <value>Stinger 转场 1</value>
+  </data>
+  <data name="Function.Stinger2" xml:space="preserve">
+    <value>Stinger 转场 2</value>
+  </data>
+  <data name="Function.Stinger3" xml:space="preserve">
+    <value>Stinger 转场 3</value>
+  </data>
+  <data name="Function.Stinger4" xml:space="preserve">
+    <value>Stinger 转场 4</value>
+  </data>
+  <data name="Function.Stinger5" xml:space="preserve">
+    <value>Stinger 转场 5</value>
+  </data>
+  <data name="Function.Stinger6" xml:space="preserve">
+    <value>Stinger 转场 6</value>
+  </data>
+  <data name="Function.Stinger7" xml:space="preserve">
+    <value>Stinger 转场 7</value>
+  </data>
+  <data name="Function.Stinger8" xml:space="preserve">
+    <value>Stinger 转场 8</value>
+  </data>
+  <data name="Function.StopCountdown" xml:space="preserve">
+    <value>停止倒计时</value>
+  </data>
+  <data name="Function.StopExternal" xml:space="preserve">
+    <value>停止外部输出</value>
+  </data>
+  <data name="Function.StopMultiCorder" xml:space="preserve">
+    <value>停止多路录制</value>
+  </data>
+  <data name="Function.StopPlayList" xml:space="preserve">
+    <value>停止播放列表</value>
+  </data>
+  <data name="Function.StopRecording" xml:space="preserve">
+    <value>停止录制</value>
+  </data>
+  <data name="Function.StopSRTOutput" xml:space="preserve">
+    <value>停止 SRT 输出</value>
+  </data>
+  <data name="Function.StopStreaming" xml:space="preserve">
+    <value>停止推流</value>
+  </data>
+  <data name="Function.StreamingSetKey" xml:space="preserve">
+    <value>设置推流密钥</value>
+  </data>
+  <data name="Function.StreamingSetPassword" xml:space="preserve">
+    <value>设置推流密码</value>
+  </data>
+  <data name="Function.StreamingSetURL" xml:space="preserve">
+    <value>设置推流 URL</value>
+  </data>
+  <data name="Function.StreamingSetUsername" xml:space="preserve">
+    <value>设置推流用户名</value>
+  </data>
+  <data name="Function.SuspendCountdown" xml:space="preserve">
+    <value>暂停倒计时</value>
+  </data>
+  <data name="Function.SwapLayerAnimated" xml:space="preserve">
+    <value>动画交换图层</value>
+  </data>
+  <data name="Function.SyncInternalButtonState" xml:space="preserve">
+    <value>同步内部按钮状态</value>
+  </data>
+  <data name="Function.SyncState" xml:space="preserve">
+    <value>同步状态</value>
+  </data>
+  <data name="Function.TitleBeginAnimation" xml:space="preserve">
+    <value>标题开始动画</value>
+  </data>
+  <data name="Function.Transition1" xml:space="preserve">
+    <value>转场按钮 1</value>
+  </data>
+  <data name="Function.Transition2" xml:space="preserve">
+    <value>转场按钮 2</value>
+  </data>
+  <data name="Function.Transition3" xml:space="preserve">
+    <value>转场按钮 3</value>
+  </data>
+  <data name="Function.Transition4" xml:space="preserve">
+    <value>转场按钮 4</value>
+  </data>
+  <data name="Function.Undo" xml:space="preserve">
+    <value>撤销</value>
+  </data>
+  <data name="Function.ValueChanged" xml:space="preserve">
+    <value>值是否变化</value>
+  </data>
+  <data name="Function.VideoCallAudioSource" xml:space="preserve">
+    <value>视频通话音频源</value>
+  </data>
+  <data name="Function.VideoCallConnect" xml:space="preserve">
+    <value>视频通话连接</value>
+  </data>
+  <data name="Function.VideoCallReconnect" xml:space="preserve">
+    <value>视频通话重连</value>
+  </data>
+  <data name="Function.VideoCallVideoSource" xml:space="preserve">
+    <value>视频通话视频源</value>
+  </data>
+  <data name="Function.VideoDelayStartRecording" xml:space="preserve">
+    <value>视频延时开始录制</value>
+  </data>
+  <data name="Function.VideoDelayStartStopRecording" xml:space="preserve">
+    <value>视频延时开始/停止录制</value>
+  </data>
+  <data name="Function.VideoDelayStopRecording" xml:space="preserve">
+    <value>视频延时停止录制</value>
+  </data>
+  <data name="Function.WaitForCompletion" xml:space="preserve">
+    <value>等待完成</value>
+  </data>
+  <data name="Function.Win" xml:space="preserve">
+    <value>执行WIN命令</value>
+  </data>
+  <data name="Function.WriteDurationToRecordingLog" xml:space="preserve">
+    <value>写录制时长到日志</value>
+  </data>
+  <data name="Function.ZoomJoinMeeting" xml:space="preserve">
+    <value>加入Zoom会议</value>
+  </data>
+  <data name="Function.ZoomMuteSelf" xml:space="preserve">
+    <value>Zoom静音自己</value>
+  </data>
+  <data name="Function.ZoomSelectParticipantByName" xml:space="preserve">
+    <value>按名称选择Zoom参与者</value>
+  </data>
+  <data name="Function.ZoomUnMuteSelf" xml:space="preserve">
+    <value>Zoom取消静音自己</value>
+  </data>
   <data name="WidgetSettings.Window.Title" xml:space="preserve">
     <value>属性</value>
   </data>
@@ -771,7 +3294,7 @@
     <value>颜色</value>
   </data>
   <data name="WidgetSettings.Field.ZIndex" xml:space="preserve">
-    <value>Z-Index</value>
+    <value>层级</value>
   </data>
   <data name="WidgetSettings.Hotkeys" xml:space="preserve">
     <value>快捷键</value>
@@ -1185,43 +3708,43 @@
     <value>-1秒</value>
   </data>
   <data name="Undo.ControllerLoaded" xml:space="preserve">
-    <value>Controller Loaded</value>
+    <value>控制器已加载</value>
   </data>
   <data name="Undo.LockChanged" xml:space="preserve">
-    <value>Widget {1}[{0}] Lock Changed</value>
+    <value>控件 {1}[{0}] 锁定状态已更改</value>
   </data>
   <data name="Undo.WidgetRemoved" xml:space="preserve">
-    <value>Widget {1}[{0}] Removed</value>
+    <value>控件 {1}[{0}] 已删除</value>
   </data>
   <data name="Undo.WidgetCopied" xml:space="preserve">
-    <value>Widget Copied</value>
+    <value>控件已复制</value>
   </data>
   <data name="Undo.WidgetPageChanged" xml:space="preserve">
-    <value>Widget Page Changed</value>
+    <value>控件页面已切换</value>
   </data>
   <data name="Undo.WidgetCaptionShowHidden" xml:space="preserve">
-    <value>Widget Caption Showed Or Hidden</value>
+    <value>控件标题已显示或隐藏</value>
   </data>
   <data name="Undo.WidgetPropertiesChanged" xml:space="preserve">
-    <value>Widget {1}[{0}] Properties Changed</value>
+    <value>控件 {1}[{0}] 属性已修改</value>
   </data>
   <data name="Undo.WidgetCreated" xml:space="preserve">
-    <value>Widget [{0}] Created</value>
+    <value>控件 [{0}] 已创建</value>
   </data>
   <data name="Undo.WidgetCreatedFromTemplate" xml:space="preserve">
-    <value>Widget Created From Template {0}</value>
+    <value>从模板 {0} 创建控件</value>
   </data>
   <data name="Undo.ControllerCreated" xml:space="preserve">
-    <value>Controller Created</value>
+    <value>控制器已创建</value>
   </data>
   <data name="Undo.WidgetMoved" xml:space="preserve">
-    <value>Widget Moved</value>
+    <value>控件已移动</value>
   </data>
   <data name="Undo.WidgetResized" xml:space="preserve">
-    <value>Widget Resized</value>
+    <value>控件已调整大小</value>
   </data>
   <data name="Undo.WidgetsDuplicated" xml:space="preserve">
-    <value>Widgets Duplicated</value>
+    <value>控件已批量复制</value>
   </data>
   <data name="MainWindow.StatusBar.ShowLinks" xml:space="preserve">
     <value>显示小组件连接</value>
@@ -1303,6 +3826,30 @@
   </data>
   <data name="Culture.Available" xml:space="preserve">
     <value>_</value>
+  </data>
+  <data name="DataProvider.Name.Default" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="DataProvider.Name.ExcelData" xml:space="preserve">
+    <value>Excel 数据</value>
+  </data>
+  <data name="DataProvider.Name.XMLData" xml:space="preserve">
+    <value>XML 数据</value>
+  </data>
+  <data name="DataProvider.Name.JSONData" xml:space="preserve">
+    <value>JSON 数据</value>
+  </data>
+  <data name="DataProvider.Name.GoogleSheetsData" xml:space="preserve">
+    <value>Google 表格数据</value>
+  </data>
+  <data name="DataProvider.Name.NDIMonitor" xml:space="preserve">
+    <value>NDI 监视器</value>
+  </data>
+  <data name="DataProvider.Name.FileSystemData" xml:space="preserve">
+    <value>文件系统数据</value>
+  </data>
+  <data name="DataProvider.Name.WeatherData" xml:space="preserve">
+    <value>天气数据</value>
   </data>
   <data name="DataProvider.Excel.FilePath" xml:space="preserve">
     <value>文件路径</value>

@@ -104,7 +104,7 @@
                                                                     <TextBlock Visibility="{Binding SelectedValue.XPath, ElementName=Func, Converter={wpfc:StringNullOrEmptyToInverseVisibilityConverter}}">* </TextBlock>
                                                                 </TextBlock>
                                                             </Label>
-                                                            <ComboBox x:Name="Func" Grid.Row="1" IsEditable="True" SelectedItem="{Binding Action, Mode=TwoWay}" DisplayMemberPath="Function" ItemsSource="{Binding Main.NewFunctions, Source={StaticResource Locator}}" PreviewKeyDown="Func_PreviewKeyDown">
+                                                            <ComboBox x:Name="Func" Grid.Row="1" IsEditable="True" SelectedItem="{Binding Action, Mode=TwoWay}" ItemsSource="{Binding Main.NewFunctions, Source={StaticResource Locator}}" PreviewKeyDown="Func_PreviewKeyDown">
                                                                 <ComboBox.ItemsPanel>
                                                                     <ItemsPanelTemplate>
                                                                         <VirtualizingStackPanel/>
@@ -113,8 +113,12 @@
                                                                 <ComboBox.ItemContainerStyle>
                                                                     <Style TargetType="ComboBoxItem">
                                                                         <Style.Setters>
-                                                                            <Setter Property="ToolTip" Value="{Binding Description}"/>
+                                                                            <Setter Property="ToolTip" Value="{Binding TooltipText}"/>
                                                                             <Setter Property="ContentTemplateSelector" Value="{x:Null}"/>
+                                                                            <!-- Show the command tooltip faster: the WPF default InitialShowDelay is 1000 ms,
+                                                                                 and a larger BetweenShowDelay keeps subsequent items instant while browsing the list. -->
+                                                                            <Setter Property="ToolTipService.InitialShowDelay" Value="300"/>
+                                                                            <Setter Property="ToolTipService.BetweenShowDelay" Value="3000"/>
                                                                         </Style.Setters>
                                                                     </Style>
                                                                 </ComboBox.ItemContainerStyle>
@@ -172,6 +176,9 @@
                                                                 </Button>
                                                             </Grid>
 
+                                                            <Label x:Name="NameLabel" Content="{loc:Loc Key=ScriptEditor.Field.Name}"/>
+                                                            <TextBox x:Name="Name" TextWrapping="Wrap" Style="{StaticResource WidgetTextBox}" Text="{Binding SelectedName, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
                                                             <Label x:Name="DurationLabel" Content="{loc:Loc Key=ScriptEditor.Field.Duration}"/>
                                                             <TextBox x:Name="Duration" TextWrapping="Wrap" Style="{StaticResource WidgetTextBox}" Text="{Binding Duration, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
 
@@ -190,6 +197,10 @@
                                                             <DataTrigger Binding="{Binding SelectedValue.HasIndex, ElementName=Func, FallbackValue=False}" Value="False">
                                                                 <Setter TargetName="IndexLabel" Property="Visibility" Value="Collapsed"/>
                                                                 <Setter TargetName="Index" Property="Visibility" Value="Collapsed"/>
+                                                            </DataTrigger>
+                                                            <DataTrigger Binding="{Binding SelectedValue.HasSelectedName, ElementName=Func, FallbackValue=False}" Value="False">
+                                                                <Setter TargetName="NameLabel" Property="Visibility" Value="Collapsed"/>
+                                                                <Setter TargetName="Name" Property="Visibility" Value="Collapsed"/>
                                                             </DataTrigger>
                                                             <DataTrigger Binding="{Binding SelectedValue.HasInput, ElementName=Func, FallbackValue=False}" Value="False">
                                                                 <Setter TargetName="InputLabel" Property="Visibility" Value="Collapsed"/>

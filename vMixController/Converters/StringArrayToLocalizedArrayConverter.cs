@@ -26,7 +26,11 @@ namespace vMixController.Converters
         {
             if (value is string[] array && parameter is string p)
             {
-                return array.Select(x=> new LocalizedItem() { Original = x, Localized = vMixControllerSkin.Localization.LocalizationManager.Instance[$"{p}.{x}"] }).ToArray();
+                return array.Select(x => new LocalizedItem()
+                {
+                    Original = x,
+                    Localized = vMixControllerSkin.Localization.LocalizationManager.Instance.GetLocalizedOrOriginal($"{p}.{x}", x)
+                }).ToArray();
             }
             return null;
         }

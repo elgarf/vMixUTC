@@ -140,6 +140,13 @@ namespace vMixController.Widgets
 
         protected override void Dispose(bool managed)
         {
+            if (managed)
+            {
+                // _connector is static and shared by every widget instance, so failing to
+                // unsubscribe here keeps each disposed widget alive and lets it receive
+                // ghost callbacks from the device.
+                _connector.OnStreamDeckEvent -= _connector_OnStreamDeckEvent;
+            }
             base.Dispose(managed);
         }
 

@@ -23,7 +23,7 @@ namespace vMixController.Converters
                 // Нам не важно значение values[1] (культура), 
                 // сам факт его изменения вызовет этот метод.
                 string key = $"{p}.{enumValue}";
-                return vMixControllerSkin.Localization.LocalizationManager.Instance[key];
+                return vMixControllerSkin.Localization.LocalizationManager.Instance.GetLocalizedOrOriginal(key, enumValue.ToString());
             }
             return string.Empty;
         }

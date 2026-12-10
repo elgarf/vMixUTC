@@ -111,6 +111,17 @@ namespace vMixController.Widgets
         }
 
         public virtual string Type { get; }
+
+        /// <summary>
+        /// Localized display name for <see cref="Type"/>, used in undo messages and overlay
+        /// labels. <see cref="Type"/> itself stays language-independent because it is also
+        /// used as a fallback identifier; only the display path is translated.
+        /// Falls back to the raw type name when no translation exists.
+        /// </summary>
+        [XmlIgnore]
+        public string LocalizedType =>
+            vMixControllerSkin.Localization.LocalizationManager.Instance
+                .GetLocalizedOrOriginal($"WidgetType.{Type}", Type);
         public virtual bool IsResizeableVertical { get { return false; } }
 
         public virtual int MaxCount => -1;
@@ -971,7 +982,7 @@ namespace vMixController.Widgets
 
             if (items != null && items.Length > 1 && found != null)
                 SetValueByPath(found, items.Skip(1).Aggregate((x, y) => x + "." + y), value);
-            else if (found_prop != null && found_prop.PropertyType == value.GetType())
+            else if (found_prop != null && value != null && found_prop.PropertyType == value.GetType())
                 Dispatcher.Invoke(() => found_prop.SetValue(obj, value));
         }
 
@@ -1174,6 +1185,12 @@ namespace vMixController.Widgets
 
             if (managed)
             {
+                // Detach from the current State: otherwise the State keeps a reference to
+                // this widget (preventing GC) and keeps firing ghost sync callbacks into it.
+                var state = State;
+                if (state != null)
+                    state.OnStateSynced -= VMixControl_Updated;
+
                 //_shadowUpdate.Tick -= ShadowUpdate_Tick;
                 GC.SuppressFinalize(this);
                 _disposed = true;

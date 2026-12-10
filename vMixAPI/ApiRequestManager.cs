@@ -189,9 +189,11 @@ namespace vMixAPI
         private readonly CancellationTokenSource _disposeCts = new CancellationTokenSource();
 
         /// <summary>
-        /// Текущее адаптивное время жизни кэша. volatile для безопасного чтения из разных потоков.
+        /// Current adaptive cache lifetime. Accessed via Volatile.Read and
+        /// Interlocked.CompareExchange for safe cross-thread access. Not declared
+        /// volatile because the Interlocked ref parameter would trigger CS0420.
         /// </summary>
-        private volatile int _adaptiveCacheDurationMs;
+        private int _adaptiveCacheDurationMs;
 
         private readonly ConcurrentDictionary<string, (string Response, long Timestamp)> _cache = new ConcurrentDictionary<string, (string, long)>();
 
@@ -329,14 +331,14 @@ namespace vMixAPI
                 string cacheKey = address.GetLeftPart(UriPartial.Path);
 
                 if (_cache.TryGetValue(cacheKey, out var cachedItem)
-                    && (GetTimestampMs() - cachedItem.Timestamp) < _adaptiveCacheDurationMs)
+                    && (GetTimestampMs() - cachedItem.Timestamp) < Volatile.Read(ref _adaptiveCacheDurationMs))
                 {
                     _logger.Debug($"Return cached response from: {cacheKey}");
                     callback?.Invoke(cachedItem.Response, null);
                     OnDownloadCompleted?.Invoke(cachedItem.Response, null, address);
 
                     if (Interlocked.Increment(ref _cacheHitCount) % PurgeEveryNHits == 0)
-                        Task.Run(() => PurgeExpiredCacheEntries());
+                        _ = Task.Run(() => PurgeExpiredCacheEntries());
 
                     return Task.FromResult(cachedItem.Response);
                 }

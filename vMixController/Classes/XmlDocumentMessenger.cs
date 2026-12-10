@@ -13,7 +13,6 @@ using System.Threading.Tasks;
 using System.Windows;
 using System.Xml;
 using vMixAPI;
-using vMixController.Classes.vMixController.Classes;
 using vMixController.Widgets;
 
 namespace vMixController.Classes

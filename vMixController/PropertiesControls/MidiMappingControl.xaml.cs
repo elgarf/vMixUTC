@@ -31,11 +31,22 @@ namespace vMixController.PropertiesControls
         nameof(Midis),
         typeof(ObservableCollection<Widgets.MidiInterfaceKey>),
         typeof(MidiMappingControl),
-        new PropertyMetadata(new ObservableCollection<Widgets.MidiInterfaceKey>()));
+        new PropertyMetadata(null));
 
         public ObservableCollection<Widgets.MidiInterfaceKey> Midis
         {
-            get => (ObservableCollection<Widgets.MidiInterfaceKey>)GetValue(MidisProperty);
+            get
+            {
+                var v = (ObservableCollection<Widgets.MidiInterfaceKey>)GetValue(MidisProperty);
+                if (v == null)
+                {
+                    // Create a per-instance collection so multiple controls never share the
+                    // DP default instance. SetCurrentValue keeps any binding intact.
+                    v = new ObservableCollection<Widgets.MidiInterfaceKey>();
+                    SetCurrentValue(MidisProperty, v);
+                }
+                return v;
+            }
             set => SetValue(MidisProperty, value);
         }
 

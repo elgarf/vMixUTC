@@ -461,7 +461,8 @@ namespace UTCNDIMonitorDataProvider
                     ?? (_playInput = new RelayCommand<string>(
                     p =>
                     {
-                        _values[Convert.ToInt32(p) - 1] = "@[cmd]Function=QuickPlay&Input={0}";
+                        if (int.TryParse(p, out int index) && index >= 1 && index <= _values.Length)
+                            _values[index - 1] = "@[cmd]Function=QuickPlay&Input={0}";
                     }));
             }
         }

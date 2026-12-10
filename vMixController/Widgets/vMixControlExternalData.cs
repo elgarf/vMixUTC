@@ -83,6 +83,52 @@ namespace vMixController.Widgets
             }
         }
 
+        private string _selectionSourceName = "";
+
+        /// <summary>
+        /// Sets and gets the SelectionSourceName property.
+        /// Changes to that property's value raise the PropertyChanged event. 
+        /// </summary>
+        public string SelectionSourceName
+        {
+            get
+            {
+                return _selectionSourceName;
+            }
+
+            set
+            {
+                if (_selectionSourceName == value)
+                {
+                    return;
+                }
+
+                _selectionSourceName = value;
+                RaisePropertyChanged(nameof(SelectionSourceName));
+            }
+        }
+
+        /// <summary>
+        /// Names of the widgets that can act as a selection source. Used by the property
+        /// editor to offer a dropdown instead of a free-text field, which previously made
+        /// typo-based silent failures easy. Recomputed each time it is read (panel open).
+        /// </summary>
+        [XmlIgnore]
+        public IList<string> AvailableSources
+        {
+            get
+            {
+                try
+                {
+                    return Singleton<SharedData>.Instance.GetDataSources() ?? new List<string>();
+                }
+                catch
+                {
+                    return new List<string>();
+                }
+            }
+        }
+
         public vMixControlExternalData()
         {
             Data = new ObservableCollection<string>();
@@ -156,7 +202,15 @@ namespace vMixController.Widgets
                     return;
                 }
 
+                var previous = _dataProvider;
                 _dataProvider = value;
+
+                // Dispose the replaced provider. This control owns the instance (it is never
+                // shared), so switching its type must stop the old instance's timer. Done after
+                // assignment so a throwing Dispose cannot leave the property pointing at a
+                // disposed instance.
+                (previous as IDisposable)?.Dispose();
+
                 RaisePropertyChanged(nameof(DataProvider));
             }
         }
@@ -251,8 +305,11 @@ namespace vMixController.Widgets
                 {
                     if (File.Exists(value))
                     {
-                        if (DataProvider != null && DataProvider is IDisposable)
-                            ((IDisposable)DataProvider).Dispose();
+                        // Drop the reference so InitializeDataProvider recreates the provider
+                        // even when the new one has the same type. Otherwise we would keep
+                        // using the already disposed instance (its timer stopped, values frozen).
+                        // The setter disposes the replaced instance.
+                        DataProvider = null;
 
                         DataProviderContent = Convert.ToBase64String(File.ReadAllBytes(value));
                         InitializeDataProvider(File.ReadAllBytes(value));
@@ -279,11 +336,21 @@ namespace vMixController.Widgets
 
                     if (!File.Exists(_dataProviderPath))
                     {
+                        // Write the provider bytes to a temp file just to read its assembly
+                        // name, then remove it. Without this the temp file leaks on every
+                        // load of a provider whose file was moved or missing.
                         string fn = Path.GetTempFileName();
-                        using (var fs = new FileStream(fn, FileMode.Create))
-                        using (var sw = new BinaryWriter(fs))
-                            sw.Write(value);
-                        name = AssemblyName.GetAssemblyName(fn);
+                        try
+                        {
+                            using (var fs = new FileStream(fn, FileMode.Create))
+                            using (var sw = new BinaryWriter(fs))
+                                sw.Write(value);
+                            name = AssemblyName.GetAssemblyName(fn);
+                        }
+                        finally
+                        {
+                            File.Delete(fn);
+                        }
                     }
                     else
                         name = AssemblyName.GetAssemblyName(_dataProviderPath);
@@ -342,11 +409,19 @@ namespace vMixController.Widgets
                         if (State == null)
                             return;
 
+                        int offset = 0;
+                        if (!string.IsNullOrWhiteSpace(SelectionSourceName))
+                        {
+                            var listWidget = Singleton<SharedData>.Instance.GetDataSource(SelectionSourceName) as vMixControlList;
+                            if (listWidget != null && listWidget.SelectedIndex >= 0)
+                                offset = listWidget.SelectedIndex;
+                        }
+
                         for (int i = 0; i < pathsSnapshot.Length; i++)
                         {
                             var item = pathsSnapshot[i];
-                            var value = values[i % values.Length];
-                            if (!_restartData && i >= values.Length)
+                            var value = values[(offset + i) % values.Length] ?? "";
+                            if (!_restartData && offset + i >= values.Length)
                                 value = "";
 
                             if (value.StartsWith("@[cmd]"))

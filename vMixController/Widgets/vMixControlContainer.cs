@@ -109,7 +109,9 @@ namespace vMixController.Widgets
             if (!string.IsNullOrWhiteSpace(FilePath))
             {
                 _controls.Clear();
-                var loaded = Utils.LoadController(FilePath, null, out MainWindowSettings _tmp).OrderBy(x => x.Top);
+                var loaded = Utils.LoadController(FilePath, null, out MainWindowSettings _tmp).OrderBy(x => x.Top).ToList();
+                if (loaded.Count == 0)
+                    return;
                 var minx = loaded.Select(x => x.Left).Min();
                 var miny = loaded.Select(x => x.Top).Min();
                 var w = loaded.Select(x => x.Left + x.Width).Max();

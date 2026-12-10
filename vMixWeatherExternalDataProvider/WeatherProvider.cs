@@ -15,49 +15,74 @@ namespace WeatherExternalDataProvider
         public object LostFocus { get; set; }
 
         List<string> data = new List<string>();
-        bool _retrivingData = false;
+        bool _retrievingData = false;
+        private readonly object _dataSync = new object();
 
         public string[] Values
         {
             get
             {
+                try
+                {
+                    WebRequest req = WebRequest.Create(string.Format("http://export.yandex.ru/weather-ng/forecasts/{0}.xml", _city));
+                    req.Timeout = 10000;
+                    if (!string.IsNullOrWhiteSpace(_apiKey))
+                        req.Headers.Add("X-Yandex-API-Key", _apiKey);
+                    if (!_retrievingData)
+                    {
+                        // Set the flag BEFORE issuing the request so the per-second poll cannot
+                        // start another concurrent request until this one completes.
+                        _retrievingData = true;
+                        req.BeginGetResponse(new AsyncCallback(BeginGetResponseCallback), req);
+                    }
+                }
+                catch (Exception)
+                {
+                    // Invalid ApiKey / malformed URL: reset the flag so a later poll can retry,
+                    // and fall back to the current (possibly empty) data.
+                    _retrievingData = false;
+                }
 
-                
-                WebRequest req = WebRequest.Create(string.Format("http://export.yandex.ru/weather-ng/forecasts/{0}.xml", _city));
-                if (!_retrivingData)
-                    req.BeginGetResponse(new AsyncCallback(BeginGetResponseCallback), req);
-
-                return data.ToArray();
+                lock (_dataSync)
+                    return data.ToArray();
             }
         }
 
         private void BeginGetResponseCallback(IAsyncResult ar)
         {
-
-            _retrivingData = true;
-            data.Clear();
             try
             {
                 XmlDocument doc = new XmlDocument();
 
-                doc.Load((ar.AsyncState as WebRequest).EndGetResponse(ar).GetResponseStream());
+                using (var response = (ar.AsyncState as WebRequest).EndGetResponse(ar))
+                using (var stream = response.GetResponseStream())
+                    doc.Load(stream);
+
                 XmlNamespaceManager ns = new XmlNamespaceManager(doc.NameTable);
                 ns.AddNamespace("yandex", "http://weather.yandex.ru/forecast");
 
                 var nodes = doc.SelectNodes("//yandex:day_part[@typeid=5]", ns);
-                foreach (var day in nodes.OfType<XmlElement>())
+                lock (_dataSync)
                 {
-                    data.Add(day.SelectSingleNode("yandex:temperature", ns).InnerText);
-                    data.Add(day.SelectSingleNode("yandex:weather_type", ns).InnerText);
-                    data.Add(string.Format("http://yandex.st/weather/1.1.78/i/icons/48x48/{0}.png", day.SelectSingleNode("yandex:image-v3", ns).InnerText));
+                    // Clear only after successful parsing so a failed request keeps the last data.
+                    data.Clear();
+                    foreach (var day in nodes.OfType<XmlElement>())
+                    {
+                        data.Add(day.SelectSingleNode("yandex:temperature", ns).InnerText);
+                        data.Add(day.SelectSingleNode("yandex:weather_type", ns).InnerText);
+                        data.Add(string.Format("http://yandex.st/weather/1.1.78/i/icons/48x48/{0}.png", day.SelectSingleNode("yandex:image-v3", ns).InnerText));
+                    }
                 }
             }
             catch (Exception)
             {
 
             }
-            _retrivingData = false;
-
+            finally
+            {
+                // Always reset so the poll can start again even after a timeout or parse failure.
+                _retrievingData = false;
+            }
         }
 
         public string Country
@@ -112,17 +137,33 @@ namespace WeatherExternalDataProvider
             (d as WeatherProvider)._city = (string)e.NewValue;
         }
 
+        private string _apiKey = "";
+
+        /// <summary>
+        /// Yandex Weather API key, sent as the X-Yandex-API-Key request header.
+        /// </summary>
+        public string ApiKey
+        {
+            get { return _apiKey; }
+            set
+            {
+                if (_apiKey == value) return;
+                _apiKey = value;
+            }
+        }
+
         public List<object> GetProperties()
         {
-            return new List<object>() { Country, City };
+            return new List<object>() { Country, City, ApiKey };
         }
 
         public void SetProperties(List<object> props)
         {
-            if (props != null && props.Count == 2)
+            if (props != null && props.Count >= 2)
             {
                 Country = (string)props[0];
                 City = (string)props[1];
+                ApiKey = props.Count > 2 ? props[2] as string ?? "" : "";
             }
         }
 

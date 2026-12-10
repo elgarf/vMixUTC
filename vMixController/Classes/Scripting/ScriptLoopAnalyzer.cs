@@ -342,8 +342,8 @@ namespace vMixController.Widgets
             if (widget == null)
                 return "Unknown";
 
-            var name = string.IsNullOrWhiteSpace(widget.Name) ? widget.Type : widget.Name;
-            return $"{name} [{widget.Type}]";
+            var name = string.IsNullOrWhiteSpace(widget.Name) ? widget.LocalizedType : widget.Name;
+            return $"{name} [{widget.LocalizedType}]";
         }
 
         private static void ApplyWarning(vMixControl widget, bool warning, string participants)

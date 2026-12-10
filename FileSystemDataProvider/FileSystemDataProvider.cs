@@ -14,7 +14,7 @@ using vMixControllerSkin;
 
 namespace FileSystemDataProviderNs
 {
-    public class FileSystemDataProvider : DependencyObject, IvMixDataProviderTextInput, INotifyPropertyChanged
+    public class FileSystemDataProvider : DependencyObject, IvMixDataProviderTextInput, INotifyPropertyChanged, IDisposable
     {
         #region Properties & Commands
 
@@ -184,6 +184,22 @@ namespace FileSystemDataProviderNs
             };
             _refreshTimer.Tick += RefreshTimer_Tick;
             _refreshTimer.Start();
+        }
+
+        private bool _disposed;
+
+        /// <summary>
+        /// Stops the refresh timer. Without this the DispatcherTimer keeps ticking after the
+        /// provider is dropped, keeping it alive and re-scanning the directory forever.
+        /// </summary>
+        public void Dispose()
+        {
+            if (_disposed)
+                return;
+
+            _refreshTimer.Stop();
+            _refreshTimer.Tick -= RefreshTimer_Tick;
+            _disposed = true;
         }
 
         public event PropertyChangedEventHandler PropertyChanged;

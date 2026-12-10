@@ -222,34 +222,43 @@ namespace XmlDataProviderNs
                     }
                 }
 
-                // 6. Используем XPathSelectElements из LINQ to XML
-                var nodes = (IEnumerable<object>)doc.XPathEvaluate(XPath, nsManager);
+                // 6. XPathEvaluate returns either a node set (IEnumerable<XObject>)
+                // or a scalar (double/string/bool) for count()/string()/number()/boolean().
+                // Handle both so scalar XPath expressions do not throw InvalidCastException.
+                var xpathResult = doc.XPathEvaluate(XPath, nsManager);
                 var groupBy = GroupBy;
                 var maxItems = 100 * (groupBy <= 0 ? 1 : groupBy);
                 var extracted = new List<string>(maxItems);
 
-                foreach (var node in nodes.OfType<XObject>())
+                if (xpathResult is IEnumerable<object> nodes)
                 {
-                    if (extracted.Count >= maxItems)
+                    foreach (var node in nodes.OfType<XObject>())
                     {
-                        break;
-                    }
+                        if (extracted.Count >= maxItems)
+                        {
+                            break;
+                        }
 
-                    switch (node.NodeType)
-                    {
-                        case XmlNodeType.Element:
-                            extracted.Add(((XElement)node).Value);
-                            break;
-                        case XmlNodeType.Text:
-                            extracted.Add(((XText)node).Value);
-                            break;
-                        case XmlNodeType.Attribute:
-                            extracted.Add(((XAttribute)node).Value);
-                            break;
-                        default:
-                            extracted.Add(string.Empty);
-                            break;
+                        switch (node.NodeType)
+                        {
+                            case XmlNodeType.Element:
+                                extracted.Add(((XElement)node).Value);
+                                break;
+                            case XmlNodeType.Text:
+                                extracted.Add(((XText)node).Value);
+                                break;
+                            case XmlNodeType.Attribute:
+                                extracted.Add(((XAttribute)node).Value);
+                                break;
+                            default:
+                                extracted.Add(string.Empty);
+                                break;
+                        }
                     }
+                }
+                else
+                {
+                    extracted.Add(xpathResult?.ToString() ?? string.Empty);
                 }
 
                 List<string> newData;

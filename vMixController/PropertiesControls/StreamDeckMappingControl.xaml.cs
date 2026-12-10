@@ -31,11 +31,22 @@ namespace vMixController.PropertiesControls
         nameof(Keys),
         typeof(ObservableCollection<Widgets.StreamDeckKey>),
         typeof(StreamDeckMappingControl),
-        new PropertyMetadata(new ObservableCollection<Widgets.StreamDeckKey>()));
+        new PropertyMetadata(null));
 
         public ObservableCollection<Widgets.StreamDeckKey> Keys
         {
-            get => (ObservableCollection<Widgets.StreamDeckKey>)GetValue(KeysProperty);
+            get
+            {
+                var v = (ObservableCollection<Widgets.StreamDeckKey>)GetValue(KeysProperty);
+                if (v == null)
+                {
+                    // Create a per-instance collection so multiple controls never share the
+                    // DP default instance. SetCurrentValue keeps any binding intact.
+                    v = new ObservableCollection<Widgets.StreamDeckKey>();
+                    SetCurrentValue(KeysProperty, v);
+                }
+                return v;
+            }
             set => SetValue(KeysProperty, value);
         }
 

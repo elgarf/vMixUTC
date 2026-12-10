@@ -82,7 +82,11 @@
                                                                         <Style.Setters>
                                                                             <Setter Property="Foreground" Value="{Binding Color, Converter={conv:ColorToSolidBrushConverter}}"/>
                                                                             <Setter Property="ContentTemplateSelector" Value="{x:Null}"/>
-                                                                            <Setter Property="ToolTip" Value="{Binding Description}"/>
+                                                                            <Setter Property="ToolTip" Value="{Binding TooltipText}"/>
+                                                                            <!-- Show the command tooltip faster: the WPF default InitialShowDelay is 1000 ms,
+                                                                                 and a larger BetweenShowDelay keeps subsequent items instant while browsing the list. -->
+                                                                            <Setter Property="ToolTipService.InitialShowDelay" Value="300"/>
+                                                                            <Setter Property="ToolTipService.BetweenShowDelay" Value="3000"/>
                                                                         </Style.Setters>
                                                                         <Style.Triggers>
                                                                             <DataTrigger Binding ="{Binding IsGroup}" Value="True">

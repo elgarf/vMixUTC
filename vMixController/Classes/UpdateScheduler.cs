@@ -2,7 +2,6 @@
 using System.Collections.Concurrent;
 using System.Threading;
 using System.Threading.Tasks;
-using vMixController.Classes.vMixController.Classes;
 
 namespace vMixController.Classes
 {
@@ -53,8 +52,12 @@ namespace vMixController.Classes
                 finally
                 {
                     Interlocked.Exchange(ref state.Running, 0);
-                    if (Interlocked.Exchange(ref state.Pending, 0) == 1 &&
-                        Interlocked.CompareExchange(ref state.Running, 1, 0) == 0)
+                    // If work arrived while the loop was winding down, restart it. We must NOT
+                    // re-claim Running here (the old CompareExchange did that and then the
+                    // recursive ScheduleLatest saw Running already == 1, returned early, and left
+                    // the key permanently stuck with no worker thread). Running is already 0 now,
+                    // so the recursive call can claim it and start a fresh worker loop.
+                    if (Interlocked.Exchange(ref state.Pending, 0) == 1)
                     {
                         ScheduleLatest(key, state.LatestWork);
                     }

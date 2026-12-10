@@ -67,16 +67,26 @@ namespace vMixController.Widgets
                 BindingOperations.ClearBinding(this, TextProperty);
                 var globalSettings = ((ViewModelLocator)App.Current.FindResource("Locator"))?.GlobalSettings;
                 Binding b = new Binding("B");
-                foreach (var variable in globalSettings.Variables)
-                    if (variable.A == _variable)
-                        b.Source = variable;
+                if (globalSettings != null)
+                    foreach (var variable in globalSettings.Variables)
+                        if (variable.A == _variable)
+                            b.Source = variable;
                 BindingOperations.SetBinding(this, TextProperty, b);
 
                 RaisePropertyChanged(VariablePropertyName);
             }
         }
 
-        public List<string> VariableList { get => ((ViewModelLocator)App.Current.FindResource("Locator"))?.GlobalSettings.Variables.Select(x => x.A).ToList(); }
+        public List<string> VariableList
+        {
+            get
+            {
+                var globalSettings = ((ViewModelLocator)App.Current.FindResource("Locator"))?.GlobalSettings;
+                if (globalSettings?.Variables == null)
+                    return new List<string>();
+                return globalSettings.Variables.Select(x => x.A).ToList();
+            }
+        }
 
         public override string Type
         {
